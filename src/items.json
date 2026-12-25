@@ -1,0 +1,92 @@
+[
+  {
+    "title": "350W 功率闭环焊台 T12-C115-210-245-470",
+    "channel": "OSHWHUB",
+    "author": "nokia82",
+    "time": "2025-11-27T02:45:12Z",
+    "desc": "350W 功率闭环的多协议焊台，T12/C115/JBC210/245/470 手柄通吃，立创广场 34 万浏览的明星工程",
+    "url": "https://oshwhub.com/nokia82/t12-jbc210-245-470-han-tai",
+    "tags": ["焊台", "电源", "PCB"]
+  },
+  {
+    "title": "T12_JBC470-245-210通用焊台",
+    "channel": "OSHWHUB",
+    "author": "mosquiteuw",
+    "time": "2024-08-05T05:31:28Z",
+    "desc": "约 ¥40 复刻成本的 T12/JBC210/245/470 通用焊台，硬件固件全开源，1300+ 收藏",
+    "url": "https://oshwhub.com/mosquiteuw/t12_jbc210_jbc245-tong-yong-han-tai",
+    "tags": ["焊台", "复刻", "PCB"]
+  },
+  {
+    "title": "单体翻页时钟",
+    "channel": "OSHWHUB",
+    "author": "daqolee",
+    "time": "2023-06-20T02:21:18Z",
+    "desc": "用单体翻页模块做的机械翻页时钟，桌面摆件向的小而美项目",
+    "url": "https://oshwhub.com/daqolee/dan-tfan-ye-shi-zhong",
+    "tags": ["时钟", "显示", "PCB"]
+  },
+  {
+    "title": "LogicPi双通道FPGA数字示波器(基于立创逻辑派开发板)",
+    "channel": "OSHWHUB",
+    "author": "greentor",
+    "time": "2025-04-08T07:02:24Z",
+    "desc": "基于立创逻辑派开发板的双通道 FPGA 数字示波器，V1 浏览近 9 万，V2 更强",
+    "url": "https://oshwhub.com/greentor/logicpi-dual-channel-digital-osc",
+    "tags": ["示波器", "仪器", "FPGA"]
+  },
+  {
+    "title": "ESP32C3电压电流表",
+    "channel": "OSHWHUB",
+    "author": "bhr13151022",
+    "time": "2026-01-16T08:34:00Z",
+    "desc": "ESP32-C3 的桌面 USB 电压电流表，约 ¥38 物料成本，入门测量仪器首选",
+    "url": "https://oshwhub.com/bhr13151022/esp32c3-zhuo-mian-qi-xiang-zhan",
+    "tags": ["ESP32", "仪器", "测量"]
+  },
+  {
+    "title": "多功能电子负载仪",
+    "channel": "OSHWHUB",
+    "author": "yyds8051",
+    "time": "2025-06-26T02:28:53Z",
+    "desc": "100W 多功能可编程电子负载，约 ¥60 物料成本，测试电源的必备件",
+    "url": "https://oshwhub.com/yyds8051/multi-function-electronic-load-m",
+    "tags": ["仪器", "电源", "测量"]
+  },
+  {
+    "title": "4S锂电池可用200W纯正弦波逆变器",
+    "channel": "OSHWHUB",
+    "author": "alum",
+    "time": "2025-08-06T05:05:37Z",
+    "desc": "4S 锂电池供电的 200W 纯正弦波逆变器，约 ¥90 物料，户外供电方案",
+    "url": "https://oshwhub.com/alum/12v-300w-inverter",
+    "tags": ["电源", "逆变器", "PCB"]
+  },
+  {
+    "title": "ATC_MiThermometer",
+    "channel": "GITHUB",
+    "author": "atc1441",
+    "time": "2026-11-15T09:43:51Z",
+    "desc": "小米温湿度计 LYWSD03MMC 刷自定义固件，网页直连 USB 串口烧录，蓝牙直读数据",
+    "url": "https://github.com/atc1441/ATC_MiThermometer",
+    "tags": ["固件", "传感器", "蓝牙"]
+  },
+  {
+    "title": "meshtastic/firmware",
+    "channel": "GITHUB",
+    "author": "meshtastic",
+    "time": "2026-12-25T04:13:39Z",
+    "desc": "开源离网 LoRa mesh 通讯固件，ESP32/LilyGo 等常见硬件直接刷，8700+ 星",
+    "url": "https://github.com/meshtastic/firmware",
+    "tags": ["ESP32", "LoRa", "通讯"]
+  },
+  {
+    "title": "opendps",
+    "channel": "GITHUB",
+    "author": "kanflo",
+    "time": "2026-09-02T18:41:37Z",
+    "desc": "给 DPS5005 可调电源换上开源固件，USB/OTG 全程可编程，桌面电源升级方案",
+    "url": "https://github.com/kanflo/opendps",
+    "tags": ["固件", "电源", "仪器"]
+  }
+]
