@@ -6,7 +6,35 @@
     "time": "2025-11-27T02:45:12Z",
     "desc": "350W 功率闭环的多协议焊台，T12/C115/JBC210/245/470 手柄通吃，立创广场 34 万浏览的明星工程",
     "url": "https://oshwhub.com/nokia82/t12-jbc210-245-470-han-tai",
-    "tags": ["焊台", "电源", "PCB"]
+    "tags": [
+      "焊台",
+      "电源",
+      "PCB"
+    ],
+    "slug": "t12-jbc210-245-470-han-tai",
+    "summary": "多发热芯兼容焊台，内部48V电源最大功率300W（鉴于发热芯，以JBC210、JBC245、JBC470标准功率分别为40W、130W、250W），优点全程功率闭环控制，不惧内阻差异导致功率超限！",
+    "images": [
+      "/media/t12-jbc210-245-470-han-tai/cover.jpg",
+      "/media/t12-jbc210-245-470-han-tai/img-2.jpg",
+      "/media/t12-jbc210-245-470-han-tai/img-3.jpg",
+      "/media/t12-jbc210-245-470-han-tai/img-4.jpg",
+      "/media/t12-jbc210-245-470-han-tai/img-5.jpg",
+      "/media/t12-jbc210-245-470-han-tai/img-6.jpg"
+    ],
+    "stats": {
+      "views": "34.5万",
+      "comments": "249"
+    },
+    "meta": {
+      "cost": null,
+      "license": "CC BY-NC-SA 4.0",
+      "updated": "2026-11-06"
+    },
+    "siteTags": [
+      "32位单片机",
+      "DIY设计"
+    ],
+    "gh": null
   },
   {
     "title": "T12_JBC470-245-210通用焊台",
@@ -15,7 +43,35 @@
     "time": "2024-08-05T05:31:28Z",
     "desc": "约 ¥40 复刻成本的 T12/JBC210/245/470 通用焊台，硬件固件全开源，1300+ 收藏",
     "url": "https://oshwhub.com/mosquiteuw/t12_jbc210_jbc245-tong-yong-han-tai",
-    "tags": ["焊台", "复刻", "PCB"]
+    "tags": [
+      "焊台",
+      "复刻",
+      "PCB"
+    ],
+    "slug": "t12-jbc210-jbc245-tong-yong-han-tai",
+    "summary": "JBC210(支持24V) JBC245 T12通用，JBC470 48V。",
+    "images": [
+      "/media/t12-jbc210-jbc245-tong-yong-han-tai/cover.jpg",
+      "/media/t12-jbc210-jbc245-tong-yong-han-tai/img-2.jpg",
+      "/media/t12-jbc210-jbc245-tong-yong-han-tai/img-3.jpg",
+      "/media/t12-jbc210-jbc245-tong-yong-han-tai/img-4.jpg",
+      "/media/t12-jbc210-jbc245-tong-yong-han-tai/img-5.jpg",
+      "/media/t12-jbc210-jbc245-tong-yong-han-tai/img-6.jpg"
+    ],
+    "stats": {
+      "views": "20.3万",
+      "comments": "1700"
+    },
+    "meta": {
+      "cost": "40",
+      "license": "GPL 3.0 (未经作者授权，禁止转载)",
+      "updated": "2026-06-08"
+    },
+    "siteTags": [
+      "DIY设计",
+      "消费电子"
+    ],
+    "gh": null
   },
   {
     "title": "单体翻页时钟",
@@ -24,7 +80,36 @@
     "time": "2023-06-20T02:21:18Z",
     "desc": "用单体翻页模块做的机械翻页时钟，桌面摆件向的小而美项目",
     "url": "https://oshwhub.com/daqolee/dan-tfan-ye-shi-zhong",
-    "tags": ["时钟", "显示", "PCB"]
+    "tags": [
+      "时钟",
+      "显示",
+      "PCB"
+    ],
+    "slug": "dan-tfan-ye-shi-zhong",
+    "summary": "这是一个基于ESP32-PICO-D4设计的单体翻页时钟，其主要特点是采用电机内置结构，体积小巧、并且结\n构件大部分都采用PCB，整体没有用到一条线，十分简洁。",
+    "images": [
+      "/media/dan-tfan-ye-shi-zhong/cover.jpg",
+      "/media/dan-tfan-ye-shi-zhong/img-2.jpg",
+      "/media/dan-tfan-ye-shi-zhong/img-3.jpg",
+      "/media/dan-tfan-ye-shi-zhong/img-4.jpg",
+      "/media/dan-tfan-ye-shi-zhong/img-5.jpg",
+      "/media/dan-tfan-ye-shi-zhong/img-6.jpg"
+    ],
+    "stats": {
+      "views": "3.3万",
+      "comments": "35"
+    },
+    "meta": {
+      "cost": null,
+      "license": "GPL 3.0",
+      "updated": "2023-08-30"
+    },
+    "siteTags": [
+      "ESP系列",
+      "DIY设计",
+      "星火计划2023"
+    ],
+    "gh": null
   },
   {
     "title": "LogicPi双通道FPGA数字示波器(基于立创逻辑派开发板)",
@@ -33,7 +118,36 @@
     "time": "2025-04-08T07:02:24Z",
     "desc": "基于立创逻辑派开发板的双通道 FPGA 数字示波器，V1 浏览近 9 万，V2 更强",
     "url": "https://oshwhub.com/greentor/logicpi-dual-channel-digital-osc",
-    "tags": ["示波器", "仪器", "FPGA"]
+    "tags": [
+      "示波器",
+      "仪器",
+      "FPGA"
+    ],
+    "slug": "logicpi-dual-channel-digital-osc",
+    "summary": "LogicPi双通道数字示波器，基于立创开发板逻辑派G1",
+    "images": [
+      "/media/logicpi-dual-channel-digital-osc/cover.jpg",
+      "/media/logicpi-dual-channel-digital-osc/img-2.jpg",
+      "/media/logicpi-dual-channel-digital-osc/img-3.jpg",
+      "/media/logicpi-dual-channel-digital-osc/img-4.jpg",
+      "/media/logicpi-dual-channel-digital-osc/img-5.jpg",
+      "/media/logicpi-dual-channel-digital-osc/img-6.jpg"
+    ],
+    "stats": {
+      "views": "8.9万",
+      "comments": "143"
+    },
+    "meta": {
+      "cost": null,
+      "license": "LGPL 3.0",
+      "updated": "2026-03-10"
+    },
+    "siteTags": [
+      "FPGA",
+      "测量仪表",
+      "星火计划2025"
+    ],
+    "gh": null
   },
   {
     "title": "ESP32C3电压电流表",
@@ -42,7 +156,36 @@
     "time": "2026-01-16T08:34:00Z",
     "desc": "ESP32-C3 的桌面 USB 电压电流表，约 ¥38 物料成本，入门测量仪器首选",
     "url": "https://oshwhub.com/bhr13151022/esp32c3-zhuo-mian-qi-xiang-zhan",
-    "tags": ["ESP32", "仪器", "测量"]
+    "tags": [
+      "ESP32",
+      "仪器",
+      "测量"
+    ],
+    "slug": "esp32c3-zhuo-mian-qi-xiang-zhan",
+    "summary": "使用ESP32C3主控，INA228传感器的1.14寸小型USB电流表\n同时支持INA226采样，烧录附件对应尾缀的固件即可",
+    "images": [
+      "/media/esp32c3-zhuo-mian-qi-xiang-zhan/cover.jpg",
+      "/media/esp32c3-zhuo-mian-qi-xiang-zhan/img-2.jpg",
+      "/media/esp32c3-zhuo-mian-qi-xiang-zhan/img-3.jpg",
+      "/media/esp32c3-zhuo-mian-qi-xiang-zhan/img-4.jpg",
+      "/media/esp32c3-zhuo-mian-qi-xiang-zhan/img-5.jpg",
+      "/media/esp32c3-zhuo-mian-qi-xiang-zhan/img-6.jpg"
+    ],
+    "stats": {
+      "views": "12.1万",
+      "comments": "84"
+    },
+    "meta": {
+      "cost": "38",
+      "license": "CC-BY-SA-4.0",
+      "updated": "2026-08-31"
+    },
+    "siteTags": [
+      "ESP系列",
+      "消费电子",
+      "测量仪表"
+    ],
+    "gh": null
   },
   {
     "title": "多功能电子负载仪",
@@ -51,7 +194,36 @@
     "time": "2025-06-26T02:28:53Z",
     "desc": "100W 多功能可编程电子负载，约 ¥60 物料成本，测试电源的必备件",
     "url": "https://oshwhub.com/yyds8051/multi-function-electronic-load-m",
-    "tags": ["仪器", "电源", "测量"]
+    "tags": [
+      "仪器",
+      "电源",
+      "测量"
+    ],
+    "slug": "multi-function-electronic-load-m",
+    "summary": "该设计集成了1A锂电池充电电路和100W电子负载仪两部分功能，主要用于锂电池充放电测试、管理和相关数据采集，可实现精确的电池电量管理和显示功能。",
+    "images": [
+      "/media/multi-function-electronic-load-m/cover.jpg",
+      "/media/multi-function-electronic-load-m/img-2.jpg",
+      "/media/multi-function-electronic-load-m/img-3.jpg",
+      "/media/multi-function-electronic-load-m/img-4.jpg",
+      "/media/multi-function-electronic-load-m/img-5.jpg",
+      "/media/multi-function-electronic-load-m/img-6.jpg"
+    ],
+    "stats": {
+      "views": "1万",
+      "comments": "26"
+    },
+    "meta": {
+      "cost": "60",
+      "license": "GPL 3.0",
+      "updated": "2025-07-14"
+    },
+    "siteTags": [
+      "STC单片机",
+      "DIY设计",
+      "星火计划2025"
+    ],
+    "gh": null
   },
   {
     "title": "4S锂电池可用200W纯正弦波逆变器",
@@ -60,7 +232,35 @@
     "time": "2025-08-06T05:05:37Z",
     "desc": "4S 锂电池供电的 200W 纯正弦波逆变器，约 ¥90 物料，户外供电方案",
     "url": "https://oshwhub.com/alum/12v-300w-inverter",
-    "tags": ["电源", "逆变器", "PCB"]
+    "tags": [
+      "电源",
+      "逆变器",
+      "PCB"
+    ],
+    "slug": "12v-300w-inverter",
+    "summary": "简单的200W逆变器，可使用4S锂电池供电。",
+    "images": [
+      "/media/12v-300w-inverter/cover.jpg",
+      "/media/12v-300w-inverter/img-2.jpg",
+      "/media/12v-300w-inverter/img-3.jpg",
+      "/media/12v-300w-inverter/img-4.jpg",
+      "/media/12v-300w-inverter/img-5.jpg",
+      "/media/12v-300w-inverter/img-6.jpg"
+    ],
+    "stats": {
+      "views": "5900",
+      "comments": "10"
+    },
+    "meta": {
+      "cost": "90",
+      "license": "CC BY-NC-SA 3.0 (未经作者授权，禁止转载)",
+      "updated": "2025-09-25"
+    },
+    "siteTags": [
+      "电力电子",
+      "消费电子"
+    ],
+    "gh": null
   },
   {
     "title": "ATC_MiThermometer",
@@ -69,7 +269,29 @@
     "time": "2026-11-15T09:43:51Z",
     "desc": "小米温湿度计 LYWSD03MMC 刷自定义固件，网页直连 USB 串口烧录，蓝牙直读数据",
     "url": "https://github.com/atc1441/ATC_MiThermometer",
-    "tags": ["固件", "传感器", "蓝牙"]
+    "tags": [
+      "固件",
+      "传感器",
+      "蓝牙"
+    ],
+    "slug": "atc-mithermometer",
+    "summary": "Custom firmware for the Xiaomi Thermometer LYWSD03MMC and Telink Flasher via USB to Serial converter",
+    "images": [
+      "/media/atc-mithermometer/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 3371,
+      "forks": 657,
+      "language": "C",
+      "topics": [],
+      "homepage": null
+    }
   },
   {
     "title": "meshtastic/firmware",
@@ -78,7 +300,37 @@
     "time": "2026-12-25T04:13:39Z",
     "desc": "开源离网 LoRa mesh 通讯固件，ESP32/LilyGo 等常见硬件直接刷，8700+ 星",
     "url": "https://github.com/meshtastic/firmware",
-    "tags": ["ESP32", "LoRa", "通讯"]
+    "tags": [
+      "ESP32",
+      "LoRa",
+      "通讯"
+    ],
+    "slug": "meshtastic-firmware",
+    "summary": "The official firmware for Meshtastic, an open-source, off-grid mesh communication system.",
+    "images": [
+      "/media/meshtastic-firmware/logo.png"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 8773,
+      "forks": 3036,
+      "language": "C++",
+      "topics": [
+        "esp32",
+        "lora",
+        "mesh",
+        "off-grid",
+        "nrf52",
+        "rp2040",
+        "stm32"
+      ],
+      "homepage": "https://meshtastic.org"
+    }
   },
   {
     "title": "opendps",
@@ -87,6 +339,34 @@
     "time": "2026-09-02T18:41:37Z",
     "desc": "给 DPS5005 可调电源换上开源固件，USB/OTG 全程可编程，桌面电源升级方案",
     "url": "https://github.com/kanflo/opendps",
-    "tags": ["固件", "电源", "仪器"]
+    "tags": [
+      "固件",
+      "电源",
+      "仪器"
+    ],
+    "slug": "opendps",
+    "summary": "Give your DPS5005 the upgrade it deserves",
+    "images": [
+      "/media/opendps/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 956,
+      "forks": 136,
+      "language": "C",
+      "topics": [
+        "dps5005",
+        "dps5015",
+        "esp8266",
+        "stm32",
+        "wifi"
+      ],
+      "homepage": null
+    }
   }
 ]

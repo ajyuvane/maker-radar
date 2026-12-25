@@ -13,7 +13,7 @@ const channels = [...new Set(sorted.map(i => i.channel))];
 
 function idx(n: number) { return String(n + 1).padStart(3, '0'); }
 function dataText(it: (typeof items)[number]) {
-  return [it.title, it.desc, it.author, it.channel, ...it.tags].join(' ').toLowerCase();
+  return [it.title, it.desc, it.summary ?? '', it.author, it.channel, ...it.tags].join(' ').toLowerCase();
 }
 ---
 <!doctype html>
@@ -128,7 +128,13 @@ function dataText(it: (typeof items)[number]) {
     .badge.oshwhub { color: var(--green); border-color: var(--green); background: rgba(74,240,74,.08); }
     .badge.github { color: var(--amber); border-color: var(--amber); background: rgba(255,179,71,.08); }
     .item h2 { font-size: 1rem; font-weight: 600; min-width: 0; overflow-wrap: anywhere; }
-    .item h2 a::after { content: " ↗"; color: var(--dim); font-size: .85em; }
+    .item h2 a:hover { text-decoration: underline; text-decoration-color: var(--green); }
+    .item .row { display: flex; gap: .9rem; align-items: flex-start; }
+    .item .thumb { flex: none; width: 128px; border: 1px solid var(--line-hi); background: var(--bg); transition: border-color .12s ease; }
+    .item .thumb:hover { border-color: var(--green); }
+    .item .thumb img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+    .item .body { min-width: 0; flex: 1; }
+    @media (max-width: 560px) { .item .thumb { width: 92px; } }
     .meta { font-size: .75rem; color: var(--dim); margin-top: .3rem; display: flex; gap: .5rem; flex-wrap: wrap; align-items: baseline; }
     .meta .tbtn {
       font: inherit; font-size: .75rem; color: var(--dim); background: none; border: 0; cursor: pointer; padding: 0;
@@ -171,7 +177,7 @@ function dataText(it: (typeof items)[number]) {
       </div>
     </div>
     <p class="sub">&gt; 创意 DIY 项目雷达 <span class="hl">//</span> ESP32 · 单片机 · PCB · 创客 DIY</p>
-    <p class="headline">&gt; 每条都是真实开源工程，链接逐条人工核验后收录。点标题直达原页。</p>
+    <p class="headline">&gt; 每条都是真实开源工程，链接逐条人工核验后收录。点标题或图进详情页，原页链接在卡片底部。</p>
 
     <div class="toolbar">
       <label class="search">
@@ -193,18 +199,29 @@ function dataText(it: (typeof items)[number]) {
           data-tags={it.tags.join('|')}
           data-text={dataText(it)}
         >
-          <div class="top">
-            <span class="no">[{idx(i)}]</span>
-            <span class={`badge ${it.channel.toLowerCase()}`}>{it.channel}</span>
-            <h2><a href={it.url} target="_blank" rel="noopener noreferrer">{it.title}</a></h2>
+          <div class="row">
+            {it.images?.[0] && (
+              <a class="thumb" href={`/item/${it.slug}/`} tabindex="-1" aria-hidden="true">
+                <img src={it.images[0]} alt="" loading="lazy" decoding="async" />
+              </a>
+            )}
+            <div class="body">
+              <div class="top">
+                <span class="no">[{idx(i)}]</span>
+                <span class={`badge ${it.channel.toLowerCase()}`}>{it.channel}</span>
+                <h2><a href={`/item/${it.slug}/`}>{it.title}</a></h2>
+              </div>
+              <div class="meta">
+                <span>作者 <span style="color:var(--fg)">{it.author}</span></span>
+                <span>· {it.time.slice(0, 10)}</span>
+                {it.stats?.views && <span>· 浏览 <span style="color:var(--green)">{it.stats.views}</span></span>}
+                {it.gh && <span>· ★ <span style="color:var(--amber)">{it.gh.stars.toLocaleString('en-US')}</span></span>}
+                {it.tags.map(t => <button class="tbtn" data-set-tag={t}>#{t}</button>)}
+              </div>
+              <p class="desc">{it.desc}</p>
+              <p class="src">└─ {hosts[i]} <a href={`/item/${it.slug}/`}>[详情]</a> <a href={it.url} target="_blank" rel="noopener noreferrer">[打开原页 ↗]</a></p>
+            </div>
           </div>
-          <div class="meta">
-            <span>作者 <span style="color:var(--fg)">{it.author}</span></span>
-            <span>· {it.time.slice(0, 10)}</span>
-            {it.tags.map(t => <button class="tbtn" data-set-tag={t}>#{t}</button>)}
-          </div>
-          <p class="desc">{it.desc}</p>
-          <p class="src">└─ {hosts[i]} <a href={it.url} target="_blank" rel="noopener noreferrer">[打开原页]</a></p>
         </article>
       ))}
     </div>

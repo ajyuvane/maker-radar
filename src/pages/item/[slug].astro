@@ -1,0 +1,208 @@
+---
+import items from '../../items.json';
+
+export function getStaticPaths() {
+  return items.map((it) => ({ params: { slug: it.slug }, props: { it } }));
+}
+
+const { it } = Astro.props;
+const cover = it.images?.[0] ?? null;
+const gallery = it.images ?? [];
+const allTags = [...new Set([...it.tags, ...(it.siteTags ?? [])])];
+const gh = it.gh ?? null;
+const stats = it.stats ?? null;
+const meta = it.meta ?? null;
+const host = (() => { try { return new URL(it.url).host.replace(/^www\./, ''); } catch { return ''; } })();
+---
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{it.title} — MAKER·RADAR</title>
+  <meta name="description" content={(it.summary || it.desc).slice(0, 160)} />
+  {cover && <meta property="og:image" content={cover} />}
+  <meta property="og:title" content={it.title} />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%230b0f0c'/%3E%3Crect x='3' y='3' width='6' height='10' fill='%234af04a'/%3E%3Crect x='11' y='9' width='3' height='4' fill='%23ffb347'/%3E%3C/svg%3E" />
+  <style>
+    :root {
+      --bg: #0b0f0c; --bg2: #0e1410; --fg: #c9d6c9; --dim: #6e7f6e;
+      --green: #4af04a; --green-hi: #7dff7d; --amber: #ffb347;
+      --line: #1d2b1f; --line-hi: #2b4430;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { background: var(--bg); }
+    body {
+      font-family: ui-monospace, "JetBrains Mono", "Fira Code", "Cascadia Code", Menlo, Consolas, "Liberation Mono", monospace;
+      background: var(--bg); color: var(--fg); line-height: 1.6; min-height: 100vh;
+    }
+    .crt {
+      position: fixed; inset: 0; pointer-events: none; z-index: 50;
+      background:
+        repeating-linear-gradient(0deg, rgba(0,0,0,.14) 0 1px, transparent 1px 3px),
+        radial-gradient(ellipse at center, transparent 55%, rgba(0, 20, 5, .35) 100%);
+    }
+    a { color: var(--green); text-decoration: none; }
+    a:hover { color: var(--green-hi); text-decoration: underline; }
+
+    .statusbar {
+      position: sticky; top: 0; z-index: 40; display: flex; gap: .6rem; align-items: center; flex-wrap: wrap;
+      padding: .45rem 1rem; font-size: .78rem; color: var(--dim);
+      background: color-mix(in srgb, var(--bg) 85%, transparent);
+      backdrop-filter: blur(4px); border-bottom: 1px solid var(--line);
+    }
+    .statusbar .brand { color: var(--green); font-weight: 700; }
+    .statusbar .cursor { display: inline-block; width: .55em; height: 1em; background: var(--green); vertical-align: -0.15em; animation: blink 1.1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    .statusbar .dot { color: var(--green); animation: pulse 2s ease-in-out infinite; }
+    @keyframes pulse { 50% { opacity: .35; } }
+    .statusbar .sp { flex: 1; }
+    .statusbar b { color: var(--fg); font-weight: 600; }
+    .statusbar a { color: var(--dim); }
+    .statusbar a:hover { color: var(--green-hi); }
+
+    .wrap { max-width: 56rem; margin: 0 auto; padding: 2rem 1rem 4rem; }
+
+    .crumb { font-size: .78rem; color: var(--dim); margin-bottom: 1.2rem; overflow-wrap: anywhere; }
+    .crumb b { color: var(--green); font-weight: 400; }
+
+    .head { border: 1px solid var(--line); background: var(--bg2); padding: 1.1rem 1.2rem; }
+    .head .top { display: flex; align-items: baseline; gap: .6rem; flex-wrap: wrap; }
+    .badge { font-size: .68rem; padding: .05rem .45rem; border: 1px solid; letter-spacing: .08em; white-space: nowrap; }
+    .badge.oshwhub { color: var(--green); border-color: var(--green); background: rgba(74,240,74,.08); }
+    .badge.github { color: var(--amber); border-color: var(--amber); background: rgba(255,179,71,.08); }
+    h1 { font-size: clamp(1.05rem, 3.4vw, 1.45rem); font-weight: 700; color: var(--fg); margin-top: .5rem; overflow-wrap: anywhere; text-shadow: 0 0 12px rgba(74,240,74,.15); }
+    .meta { font-size: .78rem; color: var(--dim); margin-top: .55rem; display: flex; gap: .55rem; flex-wrap: wrap; align-items: baseline; }
+    .meta .v { color: var(--fg); }
+    .tagrow { display: flex; gap: .4rem; flex-wrap: wrap; margin-top: .7rem; }
+    .tag { font-size: .72rem; color: var(--dim); border: 1px solid var(--line-hi); padding: .05rem .5rem; background: rgba(74,240,74,.04); }
+    .tagrow .tag:first-child { color: var(--green); border-color: var(--line-hi); }
+
+    .statline {
+      display: flex; gap: 1.1rem; flex-wrap: wrap; margin-top: .75rem; padding-top: .7rem;
+      border-top: 1px dashed var(--line); font-size: .78rem; color: var(--dim);
+    }
+    .statline b { color: var(--green); font-weight: 600; }
+    .statline .amber { color: var(--amber); }
+
+    section.blk { margin-top: 1.4rem; }
+    section.blk > h2 {
+      font-size: .8rem; color: var(--dim); font-weight: 600; letter-spacing: .1em; margin-bottom: .6rem;
+    }
+    section.blk > h2::before { content: "// "; color: var(--green); }
+    .summary { font-size: .92rem; white-space: pre-line; overflow-wrap: anywhere; }
+    .summary .placeholder { color: var(--dim); }
+
+    .gallery { display: grid; grid-template-columns: 1fr 1fr; gap: .7rem; }
+    .gallery figure { border: 1px solid var(--line); background: var(--bg2); overflow: hidden; margin: 0; }
+    .gallery figure.wide { grid-column: 1 / -1; }
+    .gallery img { display: block; width: 100%; height: auto; }
+    .gallery figcaption { font-size: .68rem; color: var(--dim); padding: .25rem .5rem; border-top: 1px solid var(--line); }
+    @media (min-width: 640px) {
+      .gallery figure:not(.wide) img { height: 240px; object-fit: cover; }
+    }
+    @media (max-width: 639px) { .gallery { grid-template-columns: 1fr; } }
+
+    .facts { display: flex; gap: .5rem 1.4rem; flex-wrap: wrap; font-size: .8rem; color: var(--dim); }
+    .facts b { color: var(--fg); font-weight: 600; }
+
+    .actions { display: flex; gap: .6rem; flex-wrap: wrap; margin-top: 1.6rem; }
+    .btn {
+      font: inherit; font-size: .85rem; padding: .45rem 1rem; cursor: pointer;
+      border: 1px solid var(--green); color: var(--green); background: rgba(74,240,74,.07);
+      text-decoration: none;
+    }
+    .btn:hover { background: var(--green); color: #061006; text-decoration: none; box-shadow: 0 0 14px rgba(74,240,74,.3); }
+    .btn.ghost { border-color: var(--line-hi); color: var(--dim); background: transparent; }
+    .btn.ghost:hover { border-color: var(--green); color: var(--green-hi); background: transparent; box-shadow: none; }
+
+    footer { margin-top: 3rem; color: var(--dim); font-size: .75rem; border-top: 1px solid var(--line); padding-top: 1rem; }
+    footer .rule { color: var(--line-hi); margin-bottom: .5rem; }
+    footer a { color: var(--dim); text-decoration: underline dotted; }
+    footer a:hover { color: var(--green-hi); }
+  </style>
+</head>
+<body>
+  <div class="crt" aria-hidden="true"></div>
+
+  <div class="statusbar">
+    <span class="brand">MAKER-RADAR v1.0<span class="cursor"></span></span>
+    <span>ITEM DETAIL</span>
+    <span class="sp"></span>
+    <a href="/">← 返回雷达列表</a>
+    <span><span class="dot">●</span> ONLINE</span>
+  </div>
+
+  <div class="wrap">
+    <p class="crumb">&gt; ~/radar/<b>{it.slug}</b> · 来源 <b>{host}</b></p>
+
+    <div class="head">
+      <div class="top">
+        <span class={`badge ${it.channel.toLowerCase()}`}>{it.channel}</span>
+        <span class="meta" style="margin-top:0">作者 <span class="v">{it.author}</span> · 收录 {it.time.slice(0, 10)}</span>
+      </div>
+      <h1>{it.title}</h1>
+      <div class="tagrow">
+        {allTags.map(t => <span class="tag">#{t}</span>)}
+      </div>
+      <div class="statline">
+        {stats?.views && <span>👁 <b>{stats.views}</b> 浏览</span>}
+        {stats?.comments && <span>💬 <b>{stats.comments}</b> 评论</span>}
+        {gh && <span class="amber">★ <b>{gh.stars.toLocaleString('en-US')}</b> stars</span>}
+        {gh && <span>⑂ <b>{gh.forks.toLocaleString('en-US')}</b> forks</span>}
+        {gh?.language && <span>语言 <b>{gh.language}</b></span>}
+      </div>
+    </div>
+
+    <section class="blk">
+      <h2>简介 SUMMARY</h2>
+      <p class="summary">{it.summary || it.desc || '暂无简介'}</p>
+    </section>
+
+    {gallery.length > 0 && (
+      <section class="blk">
+        <h2>图片 GALLERY × {gallery.length}</h2>
+        <div class="gallery">
+          {gallery.map((src, i) => (
+            <figure class={i === 0 ? 'wide' : ''}>
+              <img src={src} alt={`${it.title} 图 ${i + 1}`} loading={i === 0 ? 'eager' : 'lazy'} decoding="async" />
+              <figcaption>img[{i + 1}] — 本地缓存 /media/{it.slug}/</figcaption>
+            </figure>
+          ))}
+        </div>
+      </section>
+    )}
+
+    {meta && (meta.cost || meta.license || meta.updated) && (
+      <section class="blk">
+        <h2>工程信息 META</h2>
+        <div class="facts">
+          {meta.cost && <span>复刻成本 <b>￥{meta.cost}</b></span>}
+          {meta.license && <span>开源协议 <b>{meta.license}</b></span>}
+          {meta.updated && <span>上游更新 <b>{meta.updated}</b></span>}
+        </div>
+      </section>
+    )}
+
+    {gh?.topics && gh.topics.length > 0 && (
+      <section class="blk">
+        <h2>GITHUB TOPICS</h2>
+        <div class="tagrow">
+          {gh.topics.map(t => <span class="tag">{t}</span>)}
+        </div>
+      </section>
+    )}
+
+    <div class="actions">
+      <a class="btn" href={it.url} target="_blank" rel="noopener noreferrer">打开原页 ↗</a>
+      <a class="btn ghost" href="/">← 返回列表</a>
+    </div>
+
+    <footer>
+      <div class="rule">═══════════════════════ EOL ═══════════════════════</div>
+      <p>MAKER-RADAR · 图片已缓存至本站 /media/{it.slug}/ · 内容归原作者所有</p>
+      <p>原始页面：<a href={it.url} target="_blank" rel="noopener noreferrer">{host}</a> · 仓库：<a href="https://github.com/ajyuvane/maker-radar" target="_blank" rel="noopener noreferrer">github.com/ajyuvane/maker-radar</a></p>
+    </footer>
+  </div>
+</body>
+</html>
