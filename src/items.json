@@ -1,5 +1,257 @@
 [
   {
+    "title": "梅花签：摇一摇就起卦的 PCB 竹签",
+    "channel": "GITHUB",
+    "author": "Annenm",
+    "time": "2026-12-25T13:30:13Z",
+    "desc": "一块会按梅花易数起卦的红色 PCB 竹签（CH592F + 8×16 点阵）：摇动时用 ADC 噪声真随机加农历时间起卦，依次显示本卦、互卦、变卦和签等，手机碰一下线圈弹出结果网页；USB 先烧录后焊电池，低电量闪电池图标，还藏着「否极泰来」倒转竹签下下变上上这类彩蛋；固件 0.2 已可玩，在线起卦页已上线，PCB 打样中",
+    "url": "https://github.com/Annenm/meihua-stick",
+    "tags": [
+      "PCB",
+      "点阵屏",
+      "趣味制作"
+    ],
+    "slug": "meihua-stick",
+    "summary": "A red PCB fortune stick (CH592F + 8x16 LED matrix) that casts I Ching hexagrams from ADC-noise entropy and lunar time; tap your phone on the coil to open the result page. Online casting demo live, PCB in fab.",
+    "images": [
+      "/media/meihua-stick/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 2,
+      "forks": 0,
+      "language": "C",
+      "topics": [
+        "ch592",
+        "firmware",
+        "i-ching",
+        "led-matrix"
+      ],
+      "homepage": "https://annenm.github.io/meihua-stick/"
+    }
+  },
+  {
+    "title": "P4CAN Link：ESP32-P4 接管特斯拉 Model Y 的三路 CAN",
+    "channel": "GITHUB",
+    "author": "HalfBilt",
+    "time": "2026-12-25T00:07:29Z",
+    "desc": "面向 2022 款 Model Y 定制的 CAN 扩展项目：ESP32-P4 + C6（32MB Flash）接入车身 BODY/CHASSIS/PARTY 三路 CAN，配网页后台和 Android/iOS 双通道 App，能做车控、座椅调节、抓包诊断和无限距离召唤；GPL-3.0 开源，带浏览器在线演示（模拟数据），作者反复强调仅限封闭场地和台架测试、风险自负",
+    "url": "https://github.com/HalfBilt/P4CAN-Link",
+    "tags": [
+      "ESP32-P4",
+      "CAN",
+      "汽车电子"
+    ],
+    "slug": "p4can-link",
+    "summary": "Tesla Model Y (2022) CAN extension on ESP32-P4+C6: three vehicle CAN buses, web dashboard plus Android/iOS apps, packet-capture diagnostics and summon features; GPL-3.0 with an in-browser demo.",
+    "images": [
+      "/media/p4can-link/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 2,
+      "forks": 1,
+      "language": "C",
+      "topics": [],
+      "homepage": null
+    }
+  },
+  {
+    "title": "用 Pico 给 Laserdisc 电视叠回 Line-21 字幕",
+    "channel": "GITHUB",
+    "author": "cyanopsis",
+    "time": "2026-12-25T12:48:22Z",
+    "desc": "Raspberry Pi Pico 做的 Laserdisc Line-21 字幕解码叠加器，经 SCART 接电视，把模拟影碟里隐藏的 CC 字幕重新显示出来；仓库有逐级装配照片（元件面/焊接面）、PCB 和完整文档，复古影音 DIY 的少见题材",
+    "url": "https://github.com/cyanopsis/line21",
+    "tags": [
+      "Raspberry Pi Pico",
+      "复古影音",
+      "显示"
+    ],
+    "slug": "pico-laserdisc-line21",
+    "summary": "A Raspberry Pi Pico Line-21 subtitle decoder/overlay for Laserdisc playback over SCART, with step-by-step assembly photos, PCB files and docs in the repo.",
+    "images": [
+      "/media/pico-laserdisc-line21/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 1,
+      "forks": 0,
+      "language": "C",
+      "topics": [],
+      "homepage": null
+    }
+  },
+  {
+    "title": "榨干 ST7789 隐藏显存当环形缓冲",
+    "channel": "GITHUB",
+    "author": "tuwimek",
+    "time": "2026-12-25T14:42:35Z",
+    "desc": "TTGO T-Display 的 ST7789 屏其实藏了 88,800 字节未用显存，作者把它挖出来当环形缓冲用，附测试照片和示例代码，小屏幕上的小而美技巧",
+    "url": "https://github.com/tuwimek/TTGO_Hidden_GRAM",
+    "tags": [
+      "显示",
+      "ESP32",
+      "技巧"
+    ],
+    "slug": "ttgo-hidden-gram",
+    "summary": "88,800 bytes of unused ST7789 GRAM on the TTGO T-Display repurposed as a circular buffer — a small trick with test photos and example code.",
+    "images": [
+      "/media/ttgo-hidden-gram/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 2,
+      "forks": 0,
+      "language": "C++",
+      "topics": [],
+      "homepage": null
+    }
+  },
+  {
+    "title": "轮腿桌面机器人：Pi Zero 2W + ESP32 会蹲会站",
+    "channel": "GITHUB",
+    "author": "tonypham-hp",
+    "time": "2026-12-25T08:04:55Z",
+    "desc": "桌面级轮腿机器人：Raspberry Pi Zero 2 W 当大脑、ESP32 管电机，两轮带弹性腿能自蹲自站；仓库给全 3D 打印件、原理图和装配说明，MIT + CERN-OHL-P-2.0 双许可，文档是越南语但图文齐全，还留了 AI agent 扩展位",
+    "url": "https://github.com/tonypham-hp/wheel-legged-desk-robot",
+    "tags": [
+      "机器人",
+      "Raspberry Pi",
+      "3D 打印"
+    ],
+    "slug": "wheel-legged-desk-robot",
+    "summary": "A wheel-legged desktop robot balancing on two wheels with springy legs — Pi Zero 2 W + ESP32, fully 3D-printable, schematics and build docs included (Vietnamese), MIT/CERN-OHL licensed.",
+    "images": [
+      "/media/wheel-legged-desk-robot/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 1,
+      "forks": 0,
+      "language": "C++",
+      "topics": [
+        "3d-printing",
+        "ai-agents",
+        "esp32",
+        "open-source"
+      ],
+      "homepage": null
+    }
+  },
+  {
+    "title": "ESP32-P4 桌面 AI 伴侣：10.1 寸屏 + 毫米波雷达 + 本地 7B",
+    "channel": "GITHUB",
+    "author": "gtr868",
+    "time": "2026-12-25T08:05:33Z",
+    "desc": "装在 ESP32-P4 上的多模态桌面 AI 伴侣：10.1 寸 LVGL 界面、毫米波雷达感应人在场自动唤醒，配 PC 端 AI Agent 网关，可切本地 7B 模型（SFT+DPO LoRA 微调脚本齐全）；UI 截图、硬件接线和射频调试照片都在仓库里",
+    "url": "https://github.com/gtr868/esp32-p4-ai-agent",
+    "tags": [
+      "ESP32-P4",
+      "AI 硬件",
+      "语音"
+    ],
+    "slug": "esp32-p4-ai-agent",
+    "summary": "Multimodal desktop AI companion on ESP32-P4: 10.1-inch LVGL UI, mmWave radar presence detection, PC agent gateway with local 7B LoRA (SFT+DPO) fallback — UI shots and wiring photos in repo.",
+    "images": [
+      "/media/esp32-p4-ai-agent/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 2,
+      "forks": 0,
+      "language": "C",
+      "topics": [],
+      "homepage": null
+    }
+  },
+  {
+    "title": "ESP32 遥控小车保姆级教程：从选零件到五键手柄",
+    "channel": "GITHUB",
+    "author": "miaoyu795-web",
+    "time": "2026-12-25T10:37:54Z",
+    "desc": "手把手 ESP32 Wi-Fi 遥控小车教程：选购清单、四驱底盘组装、接线图（含外壳开孔模板）、烧录调试，支持五键实体手柄和手机网页两种控制；中英法西日韩六语文档加双端源码，新手友好",
+    "url": "https://github.com/miaoyu795-web/ESP32-RC-Car-Tutorial",
+    "tags": [
+      "ESP32",
+      "小车",
+      "教程"
+    ],
+    "slug": "esp32-rc-car-tutorial",
+    "summary": "A step-by-step ESP32 Wi-Fi RC car tutorial (parts list, assembly, wiring diagrams, five-button gamepad + web control), six-language docs and dual-platform source code.",
+    "images": [
+      "/media/esp32-rc-car-tutorial/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 3,
+      "forks": 0,
+      "language": "C++",
+      "topics": [],
+      "homepage": null
+    }
+  },
+  {
+    "title": "VIEWE DeskNob：$50 的 ESP32-S31 智能旋钮",
+    "channel": "CNX",
+    "author": "VIEWE",
+    "time": "2026-12-26T04:00:00Z",
+    "desc": "$50 智能旋钮新品：ESP32-S31 主控，2.1 寸触摸屏，Wi-Fi 6 + Zigbee + Thread 三协议齐全，定位音乐播放、温控、计时、天气一类的桌面控制中心，带 Thread 的消费级旋钮少见",
+    "url": "https://www.cnx-software.com/2026/12/26/viewe-desknob-a-50-esp32-s31-smart-rotary-knob-with-a-2-1-inch-touchscreen-wi-fi-6-zigbee-and-thread/",
+    "tags": [
+      "ESP32-S31",
+      "智能家居",
+      "旋钮"
+    ],
+    "slug": "viewe-desknob",
+    "summary": "VIEWE DeskNob: a $50 ESP32-S31 smart rotary knob with a 2.1-inch touchscreen, Wi-Fi 6, Zigbee and Thread — desktop control for music, temperature, timers and weather.",
+    "images": [
+      "/media/viewe-desknob/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": null
+  },
+  {
     "title": "esp32-space-observatory：6 美元板子听卫星和基站",
     "channel": "GITHUB",
     "author": "Keven-Crick",
