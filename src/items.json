@@ -1906,5 +1906,100 @@
       ],
       "homepage": null
     }
+  },
+  {
+    "title": "CAN-FiveBar：双电机五杆绘图机，触屏选点就能画",
+    "channel": "GITHUB",
+    "author": "2576172800yy-png",
+    "time": "2026-12-26T15:17:09Z",
+    "desc": "两台减速电机通过四根连杆带动画笔的五杆绘图机：i.MX6ULL 触屏选点规划笔尖路径，CAN 总线把两轴目标下发到 STM32F407，编码器反馈重建实际轨迹；仓库带 PCB 原理图、实机绘图视频（33 秒首绘 + 2 分 24 秒全程）、装配与调试图集、在线运动学仿真，重庆工商大学嵌入式课设，全部开源可复现。",
+    "url": "https://github.com/2576172800yy-png/CAN-FiveBar",
+    "tags": [
+      "绘图机",
+      "CAN",
+      "STM32",
+      "机器人"
+    ],
+    "slug": "can-fivebar",
+    "summary": "两台固定在底座上的电机，通过四根活动连杆带动画笔。在触屏上选点，由 i.MX6ULL 规划笔尖路径，经 CAN 把两轴目标送到 STM32F407，再用编码器反馈重建运动轨迹。含电路图、实机演示、运动学仿真与可复现实验。",
+    "images": [
+      "/media/can-fivebar/cover.jpg"
+    ]
+  },
+  {
+    "title": "Pi Reader：Pico 2 W 墨水屏阅读器，PC 预渲染、小板只翻页",
+    "channel": "GITHUB",
+    "author": "bjorngluck",
+    "time": "2026-12-26T14:32:59Z",
+    "desc": "树莓派 Pico 2 W + 7.5 寸 Waveshare 墨水屏的自制电子书阅读器：PC 或网关侧先把 EPUB/PDF/文本逐页预渲染成图片，Pico 只从 SD 卡解码显示，MicroPython 固件 MIT 开源；31 个打印外壳 STL（含 SD 托盘、按键柱塞、zip 绑线锚点）、渲染网关、mkdocs wiki 与测试全套刚开源，作者宣称一晚即可装出一台。",
+    "url": "https://github.com/bjorngluck/pi-reader",
+    "tags": [
+      "树莓派Pico",
+      "墨水屏",
+      "3D打印",
+      "阅读器"
+    ],
+    "slug": "pi-reader",
+    "summary": "A DIY e-ink book reader on a Raspberry Pi Pico 2 W and a 7.5\" Waveshare panel. A PC or gateway pre-renders EPUB/PDF/text into pages, so the Pico just decodes and shows them from SD. 3D-printable case, MicroPython, MIT.",
+    "images": [
+      "/media/pi-reader/cover.jpg"
+    ]
+  },
+  {
+    "title": "MusicBox：插卡放歌的幼儿音乐盒，树莓派 Zero 2 W 亲手造",
+    "channel": "GITHUB",
+    "author": "KLaci",
+    "time": "2026-12-26T14:46:21Z",
+    "desc": "给小孩的无屏音乐盒：插一张 NFC 卡播一首歌、拔卡就停，没有菜单没有推荐，纯离线可用。硬件全是现成品——树莓派 Zero 2 W + RC522 读卡器 + 宜家音箱 + 充电宝，外壳自己打印（chassis/lid/tub/all-parts 四件 STL），仓库按取件、打印、烧 SD、接线、装机五步给出图文指南和一键安装脚本，复制 8 根线的接线就能开。",
+    "url": "https://github.com/KLaci/musicbox",
+    "tags": [
+      "树莓派",
+      "音频",
+      "3D打印",
+      "NFC"
+    ],
+    "slug": "musicbox",
+    "summary": "A music player for small children, without a screen. Drop a card in and its song plays; take the card out and it stops. Built from a Raspberry Pi Zero 2 W, a card reader, an IKEA speaker and a power bank in a case you print yourself.",
+    "images": [
+      "/media/musicbox/cover.jpg"
+    ]
+  },
+  {
+    "title": "RD60xx 电源 Wi-Fi 加密狗：ESP32-S3 SuperMini 载板，gerbers 直接打样",
+    "channel": "GITHUB",
+    "author": "petzah",
+    "time": "2026-12-09T13:58:44Z",
+    "desc": "把 Riden RD60xx 系列可调电源变成 Wi-Fi/HA 设备的加密狗：ESP32-S3 Super Mini 载板 KiCad 全套（原理图 PDF、gerbers、JLCPCB BOM/CPL）可直接下单，ESPHome 固件自带 Web 控制台（控制/预设/设置/调试、签名 OTA、断网热点配网），Home Assistant 集成可报电压电流功率温度；另有 XIAO 与 S3 Mini 两种板型变体，Lectronz 已上架成品。12 月 9 日建仓，今天刚加入 SuperMini 载板变体。",
+    "url": "https://github.com/petzah/esp32s3-riden",
+    "tags": [
+      "PCB",
+      "ESP32",
+      "电源",
+      "ESPHome"
+    ],
+    "slug": "riden-esp32s3-dongle",
+    "summary": "ESPHome firmware + web UI for a Riden RD6030 with an ESP32-S3 Super Mini dongle. Local control, presets, signed OTA updates, Home Assistant integration; three PCB variants with fab-ready KiCad files.",
+    "images": [
+      "/media/riden-esp32s3-dongle/cover.jpg"
+    ]
+  },
+  {
+    "title": "声音不出门：把旧 Echo Dot 2 改成本地语音 + 云端大脑的 AI 音箱",
+    "channel": "BLOG",
+    "author": "nakaji3",
+    "time": "2026-12-26T14:28:05Z",
+    "desc": "把二手 Echo Dot 2 代改造成\"音声不出家门\"的 AI 音箱：拾音与播报交给家中树莓派（Piper 日语合成约 0.3 秒、SenseVoice 识别约 1.1 秒），只把文字送往云端大模型，隐私留在局域网内；note 图文记录了从事前调查、Home Assistant 试运行到对话链路、实测，最后一步才改写 Echo 本体的五阶段推进法，附月 30–110 日元的费用测算。",
+    "url": "https://note.com/nakaji3/n/ncdb9db611ed2",
+    "tags": [
+      "树莓派",
+      "AI音箱",
+      "隐私",
+      "改造"
+    ],
+    "slug": "echo-dot-pi-speaker",
+    "summary": "古いEcho Dot第2世代を作り替え。聞き取りと読み上げは自宅のRaspberry Pi（Piper 合成約0.3秒、SenseVoice 認識約1.1秒）、考える部分だけクラウド。音声は家の中に留まり、外へ出るのは文字だけ。",
+    "images": [
+      "/media/echo-dot-pi-speaker/cover.jpg"
+    ]
   }
 ]
