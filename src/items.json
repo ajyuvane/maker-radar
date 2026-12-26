@@ -1,5 +1,59 @@
 [
   {
+    "title": "CYD 杂牌黄屏体检工具，刷一次固件查型号、出硬件报告",
+    "channel": "GITHUB",
+    "author": "HenrysCat",
+    "time": "2026-07-19T15:16:26Z",
+    "desc": "买来的 ESP32-2432S028 小黄屏（Cheap Yellow Display）到底是哪一款？刷入这套开源固件就能识别具体型号，逐项自检并生成完整硬件报告。仓库提供 PlatformIO 工程，采用 MIT 协议。",
+    "url": "https://github.com/HenrysCat/ESP32-2432S028-CYD-Diagnostic-Tool",
+    "tags": [
+      "ESP32",
+      "显示屏",
+      "诊断工具",
+      "DIY"
+    ],
+    "slug": "cyd-diagnostic-tool",
+    "images": [
+      "/media/cyd-diagnostic-tool.jpg"
+    ]
+  },
+  {
+    "title": "Spark 让旧安卓手机当上桌面机器人的脸和大脑",
+    "channel": "GITHUB",
+    "author": "AYproject",
+    "time": "2026-12-25T05:40:22Z",
+    "desc": "吃灰的安卓手机装上 Spark，就能通过 BLE 遥控 Seeed XIAO Robot Kit，屏幕负责做表情，手机还管语音交互。Kotlin/Compose 安卓 App 和 ESP32-S3 固件都开源，附中文 README。",
+    "url": "https://github.com/AYproject/XIAO-Robot-Lab",
+    "tags": [
+      "ESP32-S3",
+      "机器人",
+      "安卓",
+      "BLE"
+    ],
+    "slug": "xiao-robot-lab",
+    "images": [
+      "/media/xiao-robot-lab.jpg"
+    ]
+  },
+  {
+    "title": "摇一摇就换卡，自己做一张彩色墨水屏宝可梦卡",
+    "channel": "INSTRUCTABLES",
+    "author": "zeroshot",
+    "time": "2026-12-17T00:00:00Z",
+    "desc": "想把两万张宝可梦卡装进口袋？把 ESP32 直接焊在自制 PCB 上，接上彩色电子纸和锂电池，摇一摇就能从两万张里抽出一张。9 步教程详解整张电子收藏卡的制作过程。",
+    "url": "https://www.instructables.com/Electronic-E-ink-Pokemon-Card/",
+    "tags": [
+      "ESP32",
+      "ePaper",
+      "PCB",
+      "宝可梦"
+    ],
+    "slug": "e-ink-pokemon-card",
+    "images": [
+      "/media/e-ink-pokemon-card.jpg"
+    ]
+  },
+  {
     "title": "复古瑞士 PTT 壁挂转盘电话，改成摘机才收音的本地语音助手",
     "channel": "GITHUB",
     "author": "drjazz2099",
