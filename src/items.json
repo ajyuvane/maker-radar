@@ -1,5 +1,231 @@
 [
   {
+    "title": "ELV1：让 ESP32-S3 纯软件稳放 24 帧电影的自制编解码器",
+    "channel": "GITHUB",
+    "author": "emresurucu",
+    "time": "2026-12-24T12:54:41Z",
+    "desc": "自写视频编解码器+PC 编码器+播放器三件套：ESP32-S3 无任何视频硬件，纯软件解码 800×448@24fps 且屏显音频全开（官方 esp_h264 库同片源只有 9.1fps 还不含显示），同等画质比 H.264 High 再省 6% 码率；SD 卡放整部电影（1 小时约 195MB），触摸控制、拖动进度、实时帧率统计，MIT 协议，微雪 7 寸触控板实测 60 秒零迟帧",
+    "url": "https://github.com/emresurucu/ELV1",
+    "tags": [
+      "ESP32-S3",
+      "视频",
+      "编解码"
+    ],
+    "slug": "elv1-esp32-s3-video",
+    "summary": "A from-scratch codec/encoder/player that plays full-motion 800x448 film at 24 fps on an ESP32-S3 in software — with screen and audio decoding on — beating H.264 High by 6% bitrate; SD-card full films, touch seeking, MIT.",
+    "images": [
+      "/media/elv1-esp32-s3-video/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 34,
+      "forks": 3,
+      "language": "C",
+      "topics": [
+        "embedded",
+        "esp-idf",
+        "esp32",
+        "esp32-s3",
+        "microcontroller",
+        "simd",
+        "video-codec",
+        "video-player"
+      ],
+      "homepage": null
+    }
+  },
+  {
+    "title": "Kanto Lab：七美元 Pico 2 W 当宝可梦对手，还能触发通信进化",
+    "channel": "GITHUB",
+    "author": "minaru-C",
+    "time": "2026-12-26T03:55:01Z",
+    "desc": "树莓派 Pico 2 W 插进 Game Boy 联机线就是对面训练家：每次出招前在芯片上推演最多 3000 局对战（蒙特卡洛树搜索，约 1 秒），不偷看你的按键和游戏随机数，模拟对战里对只看当前回合的 AI 胜率 69%-77%，难度四档可调；还能走正常交易流程传宝可梦，鬼斯通过去变耿鬼，不用第二台 Game Boy；真机 Game Boy Color 和 Analogue Pocket 都验证过，游戏卡带零改动",
+    "url": "https://github.com/minaru-C/kanto-lab",
+    "tags": [
+      "Raspberry Pi Pico",
+      "游戏",
+      "复古掌机"
+    ],
+    "slug": "kanto-lab",
+    "summary": "A $7 Raspberry Pi Pico 2 W that plays and trades with real Gen 1 Pokemon cartridges over the link cable, running Monte Carlo tree search (up to 3,000 simulated battles) on-chip with four difficulty levels; no cartridge or console modification.",
+    "images": [
+      "/media/kanto-lab/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 1,
+      "forks": 0,
+      "language": "Python",
+      "topics": [
+        "ai",
+        "game-boy",
+        "link-cable",
+        "micropython",
+        "pokemon",
+        "raspberry-pi-pico"
+      ],
+      "homepage": null
+    }
+  },
+  {
+    "title": "WayDial：ESP32-S3 小圆屏重绘 Waze 车载导航",
+    "channel": "GITHUB",
+    "author": "trungtranchplay",
+    "time": "2026-12-26T04:34:50Z",
+    "desc": "越南作者的车载小圆屏导航：安卓手机上的 Waze Mod 通过蓝牙 HLP/1 协议把车速、限速、转向和路牌推给 ESP32-S3（R8/16MB Flash），配套后台 App 拉取 GPS 和周边地图自绘成 16 色小图，GC9A01 1.28 寸圆屏把地图随车头方向旋转重绘，还能显示时间和音乐；浏览器直接刷固件的安装页 + 按芯片分级的兼容表（S2/P4/8266 明确不支持），文档相当细",
+    "url": "https://github.com/trungtranchplay/waydial-source",
+    "tags": [
+      "ESP32-S3",
+      "车载",
+      "显示"
+    ],
+    "slug": "waydial",
+    "summary": "A Vietnamese ESP32-S3 + GC9A01 1.28-inch round display dash unit that redraws Waze Mod map/turn/speed data over Bluetooth with an Android companion app; browser-based flashing and a detailed per-chip compatibility matrix.",
+    "images": [
+      "/media/waydial/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 2,
+      "forks": 0,
+      "language": "Rust",
+      "topics": [
+        "android",
+        "esp32",
+        "rust",
+        "waydial"
+      ],
+      "homepage": "https://trungtranchplay.github.io/waydial-web/"
+    }
+  },
+  {
+    "title": "露营车日落灯：一个开关管七种日落的 Nano 小夜灯",
+    "channel": "HACKADAY",
+    "author": "Sentouka008",
+    "time": "2026-12-26T06:00:00Z",
+    "desc": "Hackaday 今天报道的 3D 打印灯：露营车剪影前一轮会升起的落日，Arduino Nano 驱动 35 灯 WS2812B 环，一个 MX 轴体开关全搞定——单击换 7 种模式（日落/篝火/小夜灯/圣诞/公路旅行/极光/月光）、双击三档亮度、三击 30 分钟睡眠定时、长按让太阳落山再升起，模式存 EEPROM；仓库带完整接线图、3D 打印件、固件和 MakerWorld 页面",
+    "url": "https://hackaday.com/2026/12/25/sunset-vibes-with-a-camper-van-night-light/",
+    "tags": [
+      "3D打印",
+      "WS2812B",
+      "灯"
+    ],
+    "slug": "camper-van-sunset-lamp",
+    "summary": "A 3D-printed camper-van silhouette lamp with a rising sun on a WS2812B ring driven by an Arduino Nano; one key switch handles 7 light modes, brightness, a 30-minute sleep timer and manual sunset/rise, with schematics and print files in the repo.",
+    "images": [
+      "/media/camper-van-sunset-lamp/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 2,
+      "forks": 0,
+      "language": "C++",
+      "topics": [
+        "3d-printing",
+        "arduino",
+        "arduino-nano",
+        "camper",
+        "diy",
+        "fastled",
+        "lamp",
+        "led",
+        "led-lamp",
+        "night-light",
+        "ws2812b"
+      ],
+      "homepage": "https://sentouka008.github.io/camper-van-sunset-lamp/"
+    }
+  },
+  {
+    "title": "龙娘 Reset 卡：能直接送去打样的沉金收藏 PCB 卡",
+    "channel": "GITHUB",
+    "author": "sus66618",
+    "time": "2026-12-26T01:54:22Z",
+    "desc": "银行卡大小（85.60×53.98mm、0.8mm 双层 FR-4）的主题收藏 PCB 卡：墨绿暗纹和龙娘用嘉立创 EDA 双面彩色丝印表现，徽标、标题和部分龙鳞走阻焊开窗露出沉金，转动卡片能看到金属反光；仓库直接给嘉立创下单包 Gerber，白色阻焊+沉金+双面彩印参数都列好，作者声明纯个人收藏作品、非 OpenAI 官方、严禁商用",
+    "url": "https://github.com/sus66618/GPT-Reset-Card",
+    "tags": [
+      "PCB",
+      "收藏",
+      "趣味制作"
+    ],
+    "slug": "gpt-reset-card",
+    "summary": "A bank-card-sized collectible PCB art card (ENIG gold + colour silkscreen artwork) with a ready-to-order JLC-format Gerber package from JLCEDA; personal non-commercial project.",
+    "images": [
+      "/media/gpt-reset-card/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 1,
+      "forks": 0,
+      "language": null,
+      "topics": [],
+      "homepage": null
+    }
+  },
+  {
+    "title": "s3games：AI 写的 MicroPython 游戏和表盘，跑在 ESP32-S3 屏上",
+    "channel": "GITHUB",
+    "author": "russhughes",
+    "time": "2026-12-26T03:51:09Z",
+    "desc": "s3lcd 库作者 russhughes 的新实验场，让 AI agent 在 ESP32-S3 上写 MicroPython：Byte Run 贪吃蛇竞速（MicroPython 蛇躲 C++/PHP/JS/Go，8 种屏幕布局×3 迷宫，支持 Xbox BLE 手柄）加一款圆屏手表（14 个表盘 + .watch 自定义格式，240/480 圆方屏都支持，还有动画蛇指针彩蛋）；也是给 s3lcd API 摸边界的压力测试",
+    "url": "https://github.com/russhughes/s3games",
+    "tags": [
+      "ESP32-S3",
+      "MicroPython",
+      "显示"
+    ],
+    "slug": "s3games",
+    "summary": "russhughes (s3lcd author) experiments with AI-agent-written MicroPython on ESP32-S3 displays: a Byte Run maze-chase game across 8 display layouts and a round watch with 14 faces and a custom .watch format.",
+    "images": [
+      "/media/s3games/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 1,
+      "forks": 0,
+      "language": "Python",
+      "topics": [
+        "agentic-programming",
+        "esp32-s3",
+        "games",
+        "micropython",
+        "s3lcd",
+        "watch-faces"
+      ],
+      "homepage": null
+    }
+  },
+  {
     "title": "梅花签：摇一摇就起卦的 PCB 竹签",
     "channel": "GITHUB",
     "author": "Annenm",
