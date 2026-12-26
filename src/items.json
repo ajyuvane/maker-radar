@@ -1716,5 +1716,123 @@
       "topics": [],
       "homepage": null
     }
+  },
+  {
+    "title": "LinTOS：ESP32-S3 反射屏开源掌机，一台机器装下文曲星和仙剑",
+    "channel": "GITHUB",
+    "author": "LinIT-L",
+    "time": "2026-12-26T12:55:00Z",
+    "desc": "ESP32-S3 + 4.2 寸 ST7305 反射屏（400×300 单色）的开源掌机系统 LinTOS：十类模拟器共用一套固件，BBK 4980 电子词典、文曲星 LavaX、GB/GBC、NES、Mega Drive、SMS/Game Gear、ArduBoy、暴龙机、仙剑奇侠传；四套硬件方案 PCB/原理图/BOM 全开源，不想打板可刷微雪现成板，网页在线刷机插 TF 卡即玩；内置 Lua 5.5 应用商店和无线探测、频谱仪等掌上运维工具，73★。",
+    "url": "https://github.com/LinIT-L/ESP32-S3-RLCD-BBK",
+    "tags": [
+      "ESP32-S3",
+      "掌机",
+      "模拟器",
+      "反射屏"
+    ],
+    "slug": "lintos-rlcd-handheld",
+    "summary": "Open-source ESP32-S3 handheld OS on a 4.2\" reflective LCD: ten emulators in one firmware (BBK dictionary, LavaX, GB/GBC, NES, Mega Drive, ArduBoy, Chinese RPG), fully open PCB/BOM hardware plans, Lua app store, web flasher.",
+    "images": [
+      "/media/lintos-rlcd-handheld/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 73,
+      "forks": 13,
+      "language": "C",
+      "topics": [],
+      "homepage": null
+    }
+  },
+  {
+    "title": "AirUSB：一块 $5 ESP32-S3，让老打印机扫描仪集体上 Wi-Fi",
+    "channel": "GITHUB",
+    "author": "M-Abozaid",
+    "time": "2026-12-04T15:52:55Z",
+    "desc": "ESPHome 开源固件（GPL-3.0，250★）把 ESP32-S3 变成 USB/IP 服务器：设备插小板，同一 Wi-Fi 的 Windows/Linux 电脑当本地 USB 挂载、原厂驱动直用，打印扫描都不丢；实测爱普生 L3210 打印+扫描、Xprinter 热敏标签机、USB 声卡耳机和低速 HID 鼠标/UPS，全速档 400–700 KB/s，另附实验性 AirPrint/AirPlay 音频；需要 8 线 PSRAM 的 N16R8 板加 USB-A 母座。",
+    "url": "https://github.com/M-Abozaid/airusb",
+    "tags": [
+      "ESP32-S3",
+      "ESPHome",
+      "USB/IP",
+      "打印机"
+    ],
+    "slug": "airusb-esp32s3-usbip",
+    "summary": "ESPHome firmware turns a ~$5 ESP32-S3 into a USB/IP server: printers, scanners, label printers and USB audio keep their native drivers over Wi-Fi, tested at 400–700 KB/s full-speed.",
+    "images": [
+      "/media/airusb-esp32s3-usbip/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 250,
+      "forks": 31,
+      "language": "C++",
+      "topics": [
+        "esp32-s3",
+        "esphome",
+        "printer",
+        "usb-over-ip",
+        "usbip"
+      ],
+      "homepage": ""
+    }
+  },
+  {
+    "title": "AIOCgate：一台宝峰手台 + AIOC + ESP32-S3，攒个独立 APRS iGate",
+    "channel": "GITHUB",
+    "author": "s1lviu",
+    "time": "2026-12-24T11:00:00Z",
+    "desc": "把模拟 FM 手台变成 1200-baud 独立 APRS iGate：ESP32-S3 本地解码 AX.25，Wi-Fi 上报 APRS-IS，支持双向 digipeater、消息、KISS TCP、遥测信标、Web 仪表盘与实时台站地图、签名 OTA；参考配置是宝峰 DM-1701 + skuep/AIOC USB 声码接口（音频+PTT），装好后可拔掉电脑长期独立运行，MIT 开源。",
+    "url": "https://github.com/s1lviu/aiocgate",
+    "tags": [
+      "ESP32-S3",
+      "APRS",
+      "业余无线电"
+    ],
+    "slug": "aiocgate-aprs-igate",
+    "summary": "Standalone 1200-baud APRS iGate: an ESP32-S3 decodes AX.25 from a handheld FM radio through an AIOC interface and gates traffic to APRS-IS over Wi-Fi, with digipeating, KISS TCP, live station map and signed OTA (MIT).",
+    "images": [
+      "/media/aiocgate-aprs-igate/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 3,
+      "forks": 0,
+      "language": "C",
+      "topics": [
+        "afsk",
+        "aioc",
+        "amateur-radio",
+        "aprs",
+        "aprs-is",
+        "ax25",
+        "digipeater",
+        "esp-idf",
+        "esp32",
+        "esp32-s3",
+        "ham-radio",
+        "igate",
+        "kiss-tnc",
+        "mdns",
+        "packet-radio",
+        "usb-audio"
+      ],
+      "homepage": null
+    }
   }
 ]
