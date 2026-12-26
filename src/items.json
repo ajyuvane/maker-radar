@@ -2091,5 +2091,37 @@
     "images": [
       "/media/echo-dot-pi-speaker/cover.jpg"
     ]
+  },
+  {
+    "title": "figOS：给圆屏 ESP32-S3 的开源小系统，表盘启动器通知全带",
+    "channel": "GITHUB",
+    "author": "lcoutodemos",
+    "time": "2026-12-15T04:07:11Z",
+    "desc": "给圆形触摸屏 ESP32-S3 设备的开源操作系统：Wear OS/Material 3 风格的表盘、应用启动器、通知、快捷设置，自带 11 个参考应用（计时器、番茄钟、2048、水平仪、天气、笔记）开箱能玩；支持微雪 ESP32-S3-Touch-AMOLED-1.75C（32MB Flash）和 Elecrow CrowPanel 1.2 两块板，整套系统还有桌面模拟器，没买板也能先在电脑上把玩；应用用 C 对着 figos.h 一个头文件写，或打包成 WebAssembly 走 USB 装入不用重刷固件，figOS Link 局域网直连电脑、数据不出门；Apache-2.0，0.1 开发者预览暂无 OTA 和蓝牙（今天 X 中文圈开推，217 星）。",
+    "url": "https://github.com/lcoutodemos/figOS",
+    "tags": [
+      "ESP32-S3",
+      "圆屏",
+      "操作系统",
+      "AMOLED"
+    ],
+    "slug": "figos",
+    "summary": "An open-source Wear OS-style OS for round ESP32-S3 touchscreens: launcher, watchfaces, notifications, quick settings, 11 demo apps, a desktop simulator and WebAssembly app installs.",
+    "images": [
+      "/media/figos/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 217,
+      "forks": 25,
+      "language": "C",
+      "topics": [],
+      "homepage": null
+    }
   }
 ]
