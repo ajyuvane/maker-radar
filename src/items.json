@@ -1,5 +1,344 @@
 [
   {
+    "title": "openai-live-esp32：实时语音塞进 ESP32-S3",
+    "channel": "GITHUB",
+    "author": "openai",
+    "time": "2026-12-26T02:11:35Z",
+    "desc": "OpenAI 实验性 Live API SDK，一块 ESP32-S3 小板连 Wi-Fi 直接和 GPT-Live 实时对话，适配微雪 1.8 寸 AMOLED、M5Stack CoreS3 LITE、StackChan；注意语音约 $0.05/分钟，成本在话费不在板子",
+    "url": "https://github.com/openai/openai-live-esp32",
+    "tags": [
+      "语音",
+      "AI",
+      "ESP32-S3"
+    ],
+    "slug": "openai-live-esp32",
+    "summary": "Experimental Live API SDK for ESP32-S3 with a Waveshare voice app. Not officially supported by OpenAI.",
+    "images": [
+      "/media/openai-live-esp32/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 266,
+      "forks": 35,
+      "language": "C",
+      "topics": [],
+      "homepage": null
+    }
+  },
+  {
+    "title": "snap-arm：卡扣拼装的 3D 打印桌面机械臂",
+    "channel": "GITHUB",
+    "author": "Nrico",
+    "time": "2026-12-26T00:03:48Z",
+    "desc": "6 个打印件 + 4 个 SG90 舵机卡扣拼装的小机械臂，ESP32-C3 带拇指小屏，自带 Wi-Fi 手机直接控、不装 app；README 很诚实：仿真里已会抓软木塞，真舵机还没上电验证",
+    "url": "https://github.com/Nrico/snap-arm-esp32",
+    "tags": [
+      "机械臂",
+      "3D打印",
+      "ESP32-C3"
+    ],
+    "slug": "snap-arm-esp32",
+    "summary": "A 3D-printed desk robot arm that snaps together: four SG90 servos, an ESP32-C3 with a tiny screen, and phone control",
+    "images": [
+      "/media/snap-arm-esp32/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C",
+      "topics": [
+        "3d-printing",
+        "esp32",
+        "esp32-c3",
+        "pca9685",
+        "platformio",
+        "robot-arm",
+        "servo"
+      ],
+      "homepage": null
+    }
+  },
+  {
+    "title": "六色圆墨水屏圣诞挂球，一块电池撑整个假期",
+    "channel": "HACKADAY",
+    "author": "Carl Bugeja",
+    "time": "2026-12-25T21:00:07Z",
+    "desc": "[Carl Bugeja] 给收藏控老婆做的圣诞挂球：六色圆形墨水屏靠抖动显示十二色，休眠仅 97µA、每 30 分钟醒一次换照片，双路稳压把屏幕和 MCU 分开供电，赶在圣诞前做完交付",
+    "url": "https://hackaday.com/2026/12/25/its-a-christmas-e-ink-bauble-miracle/",
+    "tags": [
+      "墨水屏",
+      "低功耗",
+      "圣诞"
+    ],
+    "slug": "christmas-eink-bauble",
+    "summary": "Six-colour round e-ink bauble that sleeps at 97 µA and wakes every 30 minutes to rotate photos, dual regulators letting the display be fully powered down between updates.",
+    "images": [
+      "/media/christmas-eink-bauble/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": null
+  },
+  {
+    "title": "Egg Boy Color：GBA 卡带大小的真·Game Boy 掌机",
+    "channel": "HACKADAY",
+    "author": "Leggo My Froggo",
+    "time": "2026-12-25T15:00:49Z",
+    "desc": "CNC 铝壳（阳极氧化葡萄紫）的迷你 Game Boy Color，多层自制 PCB 上焊的是从 GBC 母板拆出的原装 CPU/RAM，屏驱动用 RP2040——不是模拟器，是真机芯塞进卡带体积",
+    "url": "https://hackaday.com/2026/12/25/egg-boy-color-was-designed-to-crack-a-smile-no-matter-the-size/",
+    "tags": [
+      "掌机",
+      "Game Boy",
+      "自制硬件"
+    ],
+    "slug": "egg-boy-color",
+    "summary": "A GBA-cartridge-sized Game Boy Color in machined anodized aluminum, built around a salvaged GBC CPU and RAM on a custom multi-layer PCB with an RP2040 driving the LCD.",
+    "images": [
+      "/media/egg-boy-color/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": null
+  },
+  {
+    "title": "meshtastic/firmware",
+    "channel": "GITHUB",
+    "author": "meshtastic",
+    "time": "2026-12-25T04:13:39Z",
+    "desc": "开源离网 LoRa mesh 通讯固件，ESP32/LilyGo 等常见硬件直接刷，8700+ 星",
+    "url": "https://github.com/meshtastic/firmware",
+    "tags": [
+      "ESP32",
+      "LoRa",
+      "通讯"
+    ],
+    "slug": "meshtastic-firmware",
+    "summary": "The official firmware for Meshtastic, an open-source, off-grid mesh communication system.",
+    "images": [
+      "/media/meshtastic-firmware/logo.png"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 8773,
+      "forks": 3036,
+      "language": "C++",
+      "topics": [
+        "esp32",
+        "lora",
+        "mesh",
+        "off-grid",
+        "nrf52",
+        "rp2040",
+        "stm32"
+      ],
+      "homepage": "https://meshtastic.org"
+    }
+  },
+  {
+    "title": "newmodem：ESP32-S3 裸跑 Rust 5G",
+    "channel": "GITHUB",
+    "author": "HeroesLament",
+    "time": "2026-12-20T22:19:14Z",
+    "desc": "几十块的 ESP32-S3 不加基带芯片，用 Rust 从零写 5G NR 用户端，屏蔽房连自建基站 10/10 全通、空中切换小区也通了；NoModem 的迭代版，这几天在 X 上刷屏",
+    "url": "https://github.com/HeroesLament/newmodem",
+    "tags": [
+      "5G",
+      "ESP32-S3",
+      "Rust"
+    ],
+    "slug": "newmodem",
+    "summary": "Rust 5G NR phone (UE) for the ESP32-S3, an iteration on NoModem",
+    "images": [
+      "/media/newmodem/cover.jpg",
+      "/media/newmodem/img-2.jpg",
+      "/media/newmodem/img-3.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 418,
+      "forks": 76,
+      "language": "Rust",
+      "topics": [],
+      "homepage": null
+    }
+  },
+  {
+    "title": "ESP32-C3 上的 Pi-hole：537 万域名哈希去广告",
+    "channel": "GITHUB",
+    "author": "M-Abozaid",
+    "time": "2026-12-11T06:49:42Z",
+    "desc": "$2 的 ESP32-C3（无 PSRAM）跑 Pi-hole 级 DNS 去广告，53.7 万域名存成 40-bit FNV-1a 哈希塞 flash 二分查找，UDP sinkhole + web 面板；Hackaday 今天刚报道（https://hackaday.com/2026/12/25/esp8266-dns-blocker-makes-a-hash-of-ads/）",
+    "url": "https://github.com/M-Abozaid/esp32-c3-adblock",
+    "tags": [
+      "DNS",
+      "去广告",
+      "ESP32-C3"
+    ],
+    "slug": "esp32-c3-adblock",
+    "summary": "Pi-hole-class DNS ad-blocker on a $2 ESP32-C3 (no PSRAM): 537k domains as 40-bit FNV-1a hashes in flash, binary-searched. UDP DNS sinkhole + web dashboard.",
+    "images": [
+      "/media/esp32-c3-adblock/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 3842,
+      "forks": 454,
+      "language": "C++",
+      "topics": [
+        "adblocker",
+        "arduino",
+        "dns",
+        "dns-sinkhole",
+        "esp32",
+        "esp32-c3",
+        "iot",
+        "pi-hole",
+        "platformio"
+      ],
+      "homepage": ""
+    }
+  },
+  {
+    "title": "ATC_MiThermometer",
+    "channel": "GITHUB",
+    "author": "atc1441",
+    "time": "2026-11-15T09:43:51Z",
+    "desc": "小米温湿度计 LYWSD03MMC 刷自定义固件，网页直连 USB 串口烧录，蓝牙直读数据",
+    "url": "https://github.com/atc1441/ATC_MiThermometer",
+    "tags": [
+      "固件",
+      "传感器",
+      "蓝牙"
+    ],
+    "slug": "atc-mithermometer",
+    "summary": "Custom firmware for the Xiaomi Thermometer LYWSD03MMC and Telink Flasher via USB to Serial converter",
+    "images": [
+      "/media/atc-mithermometer/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 3371,
+      "forks": 657,
+      "language": "C",
+      "topics": [],
+      "homepage": null
+    }
+  },
+  {
+    "title": "opendps",
+    "channel": "GITHUB",
+    "author": "kanflo",
+    "time": "2026-09-02T18:41:37Z",
+    "desc": "给 DPS5005 可调电源换上开源固件，USB/OTG 全程可编程，桌面电源升级方案",
+    "url": "https://github.com/kanflo/opendps",
+    "tags": [
+      "固件",
+      "电源",
+      "仪器"
+    ],
+    "slug": "opendps",
+    "summary": "Give your DPS5005 the upgrade it deserves",
+    "images": [
+      "/media/opendps/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 956,
+      "forks": 136,
+      "language": "C",
+      "topics": [
+        "dps5005",
+        "dps5015",
+        "esp8266",
+        "stm32",
+        "wifi"
+      ],
+      "homepage": null
+    }
+  },
+  {
+    "title": "ESP32C3电压电流表",
+    "channel": "OSHWHUB",
+    "author": "bhr13151022",
+    "time": "2026-01-16T08:34:00Z",
+    "desc": "ESP32-C3 的桌面 USB 电压电流表，约 ¥38 物料成本，入门测量仪器首选",
+    "url": "https://oshwhub.com/bhr13151022/esp32c3-zhuo-mian-qi-xiang-zhan",
+    "tags": [
+      "ESP32",
+      "仪器",
+      "测量"
+    ],
+    "slug": "esp32c3-zhuo-mian-qi-xiang-zhan",
+    "summary": "使用ESP32C3主控，INA228传感器的1.14寸小型USB电流表\n同时支持INA226采样，烧录附件对应尾缀的固件即可",
+    "images": [
+      "/media/esp32c3-zhuo-mian-qi-xiang-zhan/cover.jpg",
+      "/media/esp32c3-zhuo-mian-qi-xiang-zhan/img-2.jpg",
+      "/media/esp32c3-zhuo-mian-qi-xiang-zhan/img-3.jpg",
+      "/media/esp32c3-zhuo-mian-qi-xiang-zhan/img-4.jpg",
+      "/media/esp32c3-zhuo-mian-qi-xiang-zhan/img-5.jpg",
+      "/media/esp32c3-zhuo-mian-qi-xiang-zhan/img-6.jpg"
+    ],
+    "stats": {
+      "views": "12.1万",
+      "comments": "84"
+    },
+    "meta": {
+      "cost": "38",
+      "license": "CC-BY-SA-4.0",
+      "updated": "2026-08-31"
+    },
+    "siteTags": [
+      "ESP系列",
+      "消费电子",
+      "测量仪表"
+    ],
+    "gh": null
+  },
+  {
     "title": "350W 功率闭环焊台 T12-C115-210-245-470",
     "channel": "OSHWHUB",
     "author": "nokia82",
@@ -33,6 +372,119 @@
     "siteTags": [
       "32位单片机",
       "DIY设计"
+    ],
+    "gh": null
+  },
+  {
+    "title": "4S锂电池可用200W纯正弦波逆变器",
+    "channel": "OSHWHUB",
+    "author": "alum",
+    "time": "2025-08-06T05:05:37Z",
+    "desc": "4S 锂电池供电的 200W 纯正弦波逆变器，约 ¥90 物料，户外供电方案",
+    "url": "https://oshwhub.com/alum/12v-300w-inverter",
+    "tags": [
+      "电源",
+      "逆变器",
+      "PCB"
+    ],
+    "slug": "12v-300w-inverter",
+    "summary": "简单的200W逆变器，可使用4S锂电池供电。",
+    "images": [
+      "/media/12v-300w-inverter/cover.jpg",
+      "/media/12v-300w-inverter/img-2.jpg",
+      "/media/12v-300w-inverter/img-3.jpg",
+      "/media/12v-300w-inverter/img-4.jpg",
+      "/media/12v-300w-inverter/img-5.jpg",
+      "/media/12v-300w-inverter/img-6.jpg"
+    ],
+    "stats": {
+      "views": "5900",
+      "comments": "10"
+    },
+    "meta": {
+      "cost": "90",
+      "license": "CC BY-NC-SA 3.0 (未经作者授权，禁止转载)",
+      "updated": "2025-09-25"
+    },
+    "siteTags": [
+      "电力电子",
+      "消费电子"
+    ],
+    "gh": null
+  },
+  {
+    "title": "多功能电子负载仪",
+    "channel": "OSHWHUB",
+    "author": "yyds8051",
+    "time": "2025-06-26T02:28:53Z",
+    "desc": "100W 多功能可编程电子负载，约 ¥60 物料成本，测试电源的必备件",
+    "url": "https://oshwhub.com/yyds8051/multi-function-electronic-load-m",
+    "tags": [
+      "仪器",
+      "电源",
+      "测量"
+    ],
+    "slug": "multi-function-electronic-load-m",
+    "summary": "该设计集成了1A锂电池充电电路和100W电子负载仪两部分功能，主要用于锂电池充放电测试、管理和相关数据采集，可实现精确的电池电量管理和显示功能。",
+    "images": [
+      "/media/multi-function-electronic-load-m/cover.jpg",
+      "/media/multi-function-electronic-load-m/img-2.jpg",
+      "/media/multi-function-electronic-load-m/img-3.jpg",
+      "/media/multi-function-electronic-load-m/img-4.jpg",
+      "/media/multi-function-electronic-load-m/img-5.jpg",
+      "/media/multi-function-electronic-load-m/img-6.jpg"
+    ],
+    "stats": {
+      "views": "1万",
+      "comments": "26"
+    },
+    "meta": {
+      "cost": "60",
+      "license": "GPL 3.0",
+      "updated": "2025-07-14"
+    },
+    "siteTags": [
+      "STC单片机",
+      "DIY设计",
+      "星火计划2025"
+    ],
+    "gh": null
+  },
+  {
+    "title": "LogicPi双通道FPGA数字示波器(基于立创逻辑派开发板)",
+    "channel": "OSHWHUB",
+    "author": "greentor",
+    "time": "2025-04-08T07:02:24Z",
+    "desc": "基于立创逻辑派开发板的双通道 FPGA 数字示波器，V1 浏览近 9 万，V2 更强",
+    "url": "https://oshwhub.com/greentor/logicpi-dual-channel-digital-osc",
+    "tags": [
+      "示波器",
+      "仪器",
+      "FPGA"
+    ],
+    "slug": "logicpi-dual-channel-digital-osc",
+    "summary": "LogicPi双通道数字示波器，基于立创开发板逻辑派G1",
+    "images": [
+      "/media/logicpi-dual-channel-digital-osc/cover.jpg",
+      "/media/logicpi-dual-channel-digital-osc/img-2.jpg",
+      "/media/logicpi-dual-channel-digital-osc/img-3.jpg",
+      "/media/logicpi-dual-channel-digital-osc/img-4.jpg",
+      "/media/logicpi-dual-channel-digital-osc/img-5.jpg",
+      "/media/logicpi-dual-channel-digital-osc/img-6.jpg"
+    ],
+    "stats": {
+      "views": "8.9万",
+      "comments": "143"
+    },
+    "meta": {
+      "cost": null,
+      "license": "LGPL 3.0",
+      "updated": "2026-03-10"
+    },
+    "siteTags": [
+      "FPGA",
+      "测量仪表",
+      "星火计划2025"
     ],
     "gh": null
   },
@@ -110,263 +562,5 @@
       "星火计划2023"
     ],
     "gh": null
-  },
-  {
-    "title": "LogicPi双通道FPGA数字示波器(基于立创逻辑派开发板)",
-    "channel": "OSHWHUB",
-    "author": "greentor",
-    "time": "2025-04-08T07:02:24Z",
-    "desc": "基于立创逻辑派开发板的双通道 FPGA 数字示波器，V1 浏览近 9 万，V2 更强",
-    "url": "https://oshwhub.com/greentor/logicpi-dual-channel-digital-osc",
-    "tags": [
-      "示波器",
-      "仪器",
-      "FPGA"
-    ],
-    "slug": "logicpi-dual-channel-digital-osc",
-    "summary": "LogicPi双通道数字示波器，基于立创开发板逻辑派G1",
-    "images": [
-      "/media/logicpi-dual-channel-digital-osc/cover.jpg",
-      "/media/logicpi-dual-channel-digital-osc/img-2.jpg",
-      "/media/logicpi-dual-channel-digital-osc/img-3.jpg",
-      "/media/logicpi-dual-channel-digital-osc/img-4.jpg",
-      "/media/logicpi-dual-channel-digital-osc/img-5.jpg",
-      "/media/logicpi-dual-channel-digital-osc/img-6.jpg"
-    ],
-    "stats": {
-      "views": "8.9万",
-      "comments": "143"
-    },
-    "meta": {
-      "cost": null,
-      "license": "LGPL 3.0",
-      "updated": "2026-03-10"
-    },
-    "siteTags": [
-      "FPGA",
-      "测量仪表",
-      "星火计划2025"
-    ],
-    "gh": null
-  },
-  {
-    "title": "ESP32C3电压电流表",
-    "channel": "OSHWHUB",
-    "author": "bhr13151022",
-    "time": "2026-01-16T08:34:00Z",
-    "desc": "ESP32-C3 的桌面 USB 电压电流表，约 ¥38 物料成本，入门测量仪器首选",
-    "url": "https://oshwhub.com/bhr13151022/esp32c3-zhuo-mian-qi-xiang-zhan",
-    "tags": [
-      "ESP32",
-      "仪器",
-      "测量"
-    ],
-    "slug": "esp32c3-zhuo-mian-qi-xiang-zhan",
-    "summary": "使用ESP32C3主控，INA228传感器的1.14寸小型USB电流表\n同时支持INA226采样，烧录附件对应尾缀的固件即可",
-    "images": [
-      "/media/esp32c3-zhuo-mian-qi-xiang-zhan/cover.jpg",
-      "/media/esp32c3-zhuo-mian-qi-xiang-zhan/img-2.jpg",
-      "/media/esp32c3-zhuo-mian-qi-xiang-zhan/img-3.jpg",
-      "/media/esp32c3-zhuo-mian-qi-xiang-zhan/img-4.jpg",
-      "/media/esp32c3-zhuo-mian-qi-xiang-zhan/img-5.jpg",
-      "/media/esp32c3-zhuo-mian-qi-xiang-zhan/img-6.jpg"
-    ],
-    "stats": {
-      "views": "12.1万",
-      "comments": "84"
-    },
-    "meta": {
-      "cost": "38",
-      "license": "CC-BY-SA-4.0",
-      "updated": "2026-08-31"
-    },
-    "siteTags": [
-      "ESP系列",
-      "消费电子",
-      "测量仪表"
-    ],
-    "gh": null
-  },
-  {
-    "title": "多功能电子负载仪",
-    "channel": "OSHWHUB",
-    "author": "yyds8051",
-    "time": "2025-06-26T02:28:53Z",
-    "desc": "100W 多功能可编程电子负载，约 ¥60 物料成本，测试电源的必备件",
-    "url": "https://oshwhub.com/yyds8051/multi-function-electronic-load-m",
-    "tags": [
-      "仪器",
-      "电源",
-      "测量"
-    ],
-    "slug": "multi-function-electronic-load-m",
-    "summary": "该设计集成了1A锂电池充电电路和100W电子负载仪两部分功能，主要用于锂电池充放电测试、管理和相关数据采集，可实现精确的电池电量管理和显示功能。",
-    "images": [
-      "/media/multi-function-electronic-load-m/cover.jpg",
-      "/media/multi-function-electronic-load-m/img-2.jpg",
-      "/media/multi-function-electronic-load-m/img-3.jpg",
-      "/media/multi-function-electronic-load-m/img-4.jpg",
-      "/media/multi-function-electronic-load-m/img-5.jpg",
-      "/media/multi-function-electronic-load-m/img-6.jpg"
-    ],
-    "stats": {
-      "views": "1万",
-      "comments": "26"
-    },
-    "meta": {
-      "cost": "60",
-      "license": "GPL 3.0",
-      "updated": "2025-07-14"
-    },
-    "siteTags": [
-      "STC单片机",
-      "DIY设计",
-      "星火计划2025"
-    ],
-    "gh": null
-  },
-  {
-    "title": "4S锂电池可用200W纯正弦波逆变器",
-    "channel": "OSHWHUB",
-    "author": "alum",
-    "time": "2025-08-06T05:05:37Z",
-    "desc": "4S 锂电池供电的 200W 纯正弦波逆变器，约 ¥90 物料，户外供电方案",
-    "url": "https://oshwhub.com/alum/12v-300w-inverter",
-    "tags": [
-      "电源",
-      "逆变器",
-      "PCB"
-    ],
-    "slug": "12v-300w-inverter",
-    "summary": "简单的200W逆变器，可使用4S锂电池供电。",
-    "images": [
-      "/media/12v-300w-inverter/cover.jpg",
-      "/media/12v-300w-inverter/img-2.jpg",
-      "/media/12v-300w-inverter/img-3.jpg",
-      "/media/12v-300w-inverter/img-4.jpg",
-      "/media/12v-300w-inverter/img-5.jpg",
-      "/media/12v-300w-inverter/img-6.jpg"
-    ],
-    "stats": {
-      "views": "5900",
-      "comments": "10"
-    },
-    "meta": {
-      "cost": "90",
-      "license": "CC BY-NC-SA 3.0 (未经作者授权，禁止转载)",
-      "updated": "2025-09-25"
-    },
-    "siteTags": [
-      "电力电子",
-      "消费电子"
-    ],
-    "gh": null
-  },
-  {
-    "title": "ATC_MiThermometer",
-    "channel": "GITHUB",
-    "author": "atc1441",
-    "time": "2026-11-15T09:43:51Z",
-    "desc": "小米温湿度计 LYWSD03MMC 刷自定义固件，网页直连 USB 串口烧录，蓝牙直读数据",
-    "url": "https://github.com/atc1441/ATC_MiThermometer",
-    "tags": [
-      "固件",
-      "传感器",
-      "蓝牙"
-    ],
-    "slug": "atc-mithermometer",
-    "summary": "Custom firmware for the Xiaomi Thermometer LYWSD03MMC and Telink Flasher via USB to Serial converter",
-    "images": [
-      "/media/atc-mithermometer/cover.jpg"
-    ],
-    "stats": {
-      "views": null,
-      "comments": null
-    },
-    "meta": null,
-    "siteTags": [],
-    "gh": {
-      "stars": 3371,
-      "forks": 657,
-      "language": "C",
-      "topics": [],
-      "homepage": null
-    }
-  },
-  {
-    "title": "meshtastic/firmware",
-    "channel": "GITHUB",
-    "author": "meshtastic",
-    "time": "2026-12-25T04:13:39Z",
-    "desc": "开源离网 LoRa mesh 通讯固件，ESP32/LilyGo 等常见硬件直接刷，8700+ 星",
-    "url": "https://github.com/meshtastic/firmware",
-    "tags": [
-      "ESP32",
-      "LoRa",
-      "通讯"
-    ],
-    "slug": "meshtastic-firmware",
-    "summary": "The official firmware for Meshtastic, an open-source, off-grid mesh communication system.",
-    "images": [
-      "/media/meshtastic-firmware/logo.png"
-    ],
-    "stats": {
-      "views": null,
-      "comments": null
-    },
-    "meta": null,
-    "siteTags": [],
-    "gh": {
-      "stars": 8773,
-      "forks": 3036,
-      "language": "C++",
-      "topics": [
-        "esp32",
-        "lora",
-        "mesh",
-        "off-grid",
-        "nrf52",
-        "rp2040",
-        "stm32"
-      ],
-      "homepage": "https://meshtastic.org"
-    }
-  },
-  {
-    "title": "opendps",
-    "channel": "GITHUB",
-    "author": "kanflo",
-    "time": "2026-09-02T18:41:37Z",
-    "desc": "给 DPS5005 可调电源换上开源固件，USB/OTG 全程可编程，桌面电源升级方案",
-    "url": "https://github.com/kanflo/opendps",
-    "tags": [
-      "固件",
-      "电源",
-      "仪器"
-    ],
-    "slug": "opendps",
-    "summary": "Give your DPS5005 the upgrade it deserves",
-    "images": [
-      "/media/opendps/cover.jpg"
-    ],
-    "stats": {
-      "views": null,
-      "comments": null
-    },
-    "meta": null,
-    "siteTags": [],
-    "gh": {
-      "stars": 956,
-      "forks": 136,
-      "language": "C",
-      "topics": [
-        "dps5005",
-        "dps5015",
-        "esp8266",
-        "stm32",
-        "wifi"
-      ],
-      "homepage": null
-    }
   }
 ]
