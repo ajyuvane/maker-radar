@@ -1,5 +1,77 @@
 [
   {
+    "title": "口袋 Game Boy 全自制：Luckfox Pico 主板 + 自写模拟器 + 3D 打印壳",
+    "channel": "GITHUB",
+    "author": "Trion",
+    "time": "2026-12-26T13:49:20Z",
+    "desc": "RV1103 小板做的口袋掌机：KiCad 板开源、自带能出声的模拟器跑自制游戏、3D 打印外壳带十字键和 A/B 键，从板子到壳子复刻一台全流程齐活。",
+    "url": "https://github.com/Trion/retro-pocket",
+    "tags": [
+      "Luckfox",
+      "掌机",
+      "KiCad",
+      "复古游戏"
+    ],
+    "slug": "retro-pocket",
+    "images": [
+      "/media/retro-pocket.jpg"
+    ]
+  },
+  {
+    "title": "PicoCalc 灌进 CRT 风 AI 终端：桌宠、agent 对话、语音播报全塞进键盘小掌机",
+    "channel": "GITHUB",
+    "author": "fwz233-RE",
+    "time": "2026-12-26T10:22:21Z",
+    "desc": "Pi Zero 2 W 驱动 ClockworkPi PicoCalc：CRT 绿屏 UI、本机 agent 对话 + AI Bash、拼音输入、流式 TTS 语音播报和定时提醒，repo 带装机脚本和真机九宫格演示，PicoCalc 用户跑个脚本就能复刻。",
+    "url": "https://github.com/fwz233-RE/PicoCalc-Dafeiyu-Pi",
+    "tags": [
+      "树莓派",
+      "PicoCalc",
+      "AI 终端",
+      "掌机"
+    ],
+    "slug": "picocalc-dafeiyu-pi",
+    "images": [
+      "/media/picocalc-dafeiyu-pi.jpg"
+    ]
+  },
+  {
+    "title": "立创 ESP32-S3 变双站雷达：脉冲压缩、距离多普勒、空口对时全套开源",
+    "channel": "GITHUB",
+    "author": "scarletcola8-cmd",
+    "time": "2026-12-23T13:14:18Z",
+    "desc": "把 Wi-Fi 射频当雷达用：raw IQ 软件无线电 + 双站 LFM 雷达实时脉冲压缩、range-Doppler 实拍图、空口双向时间频率传递，作者全套实验数据和脚本开源，30 块钱的立创板就能复刻。",
+    "url": "https://github.com/scarletcola8-cmd/esp32-s3-rf-experiments",
+    "tags": [
+      "ESP32-S3",
+      "雷达",
+      "SDR",
+      "射频"
+    ],
+    "slug": "esp32-s3-rf-experiments",
+    "images": [
+      "/media/esp32-s3-rf-experiments.jpg"
+    ]
+  },
+  {
+    "title": "把 ESP32 刷成一张 eSIM 卡：freeEUICC-HW 跑通 SGP.26，手机蓝牙就能下套餐",
+    "channel": "GITHUB",
+    "author": "cyyself",
+    "time": "2026-11-29T17:10:47Z",
+    "desc": "用 Rust 把 ESP32-S3 变成一张真 eSIM（SGP.26）：开发板接 SIM 转接板，手机装 NekokoLPA 走 BLE 下载和启用运营商配置文件，写卡、抓包、搭测试基站的成本一下打下来，284★ 今天在 X 上被翻出来热传。",
+    "url": "https://github.com/cyyself/freeEUICC-HW",
+    "tags": [
+      "ESP32-S3",
+      "eSIM",
+      "Rust",
+      "射频"
+    ],
+    "slug": "freeeuicc-hw",
+    "images": [
+      "/media/freeeuicc-hw.jpg"
+    ]
+  },
+  {
     "title": "口袋 Tailscale 出口站：RecoveryGateway 给 ESP32-S3 电视棒加 LCD 状态屏",
     "channel": "GITHUB",
     "author": "Mattboxx",
