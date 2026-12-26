@@ -1,5 +1,191 @@
 [
   {
+    "title": "esp32-space-observatory：6 美元板子听卫星和基站",
+    "channel": "GITHUB",
+    "author": "Keven-Crick",
+    "time": "2026-12-25T23:05:16Z",
+    "desc": "在 ESPARGOS ESP-SDR（GPL-3.0）基础上扩展的仅接收射电观测站：XIAO ESP32-C6 加贴纸天线架在窗边，解码 1.9–2.7GHz 的 LTE/5G NR 广播（MIB/SIB1）、Starlink D2C 直连手机小区消息（SIB1 会报卫星名）和 2.33GHz 卫星广播载波，还能靠多普勒加区号在没有 GPS 的情况下估位置；11GHz 星链宽带和 GPS 明说超 tuning 范围收不了，附带零硬件 demo 模式和合成录音，声明克制、引用了 Starlink 定位的正式论文",
+    "url": "https://github.com/Keven-Crick/esp32-space-observatory",
+    "tags": [
+      "ESP32-C6",
+      "SDR",
+      "卫星"
+    ],
+    "slug": "esp32-space-observatory",
+    "summary": "Receive-only ESP-SDR extension: a $6 XIAO ESP32-C6 decodes LTE/5G NR broadcasts, Starlink Direct-to-Cell cells and 2.33GHz satellite radio carriers; hardware-free demo mode included.",
+    "images": [
+      "/media/esp32-space-observatory/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 17,
+      "forks": 6,
+      "language": "C",
+      "topics": [],
+      "homepage": null
+    }
+  },
+  {
+    "title": "LED 世界地图墙饰：天气地震昼夜实时点亮",
+    "channel": "GITHUB",
+    "author": "fatihak",
+    "time": "2026-12-25T17:45:08Z",
+    "desc": "300 颗 WS2812B 在墙上贴出世界地图，ESP32 起本地网页控制：昼夜分界、全球气温、天气现象、空气质量、地震、人口密度等数据图层，外加极光/火焰/烟花等 19 种动画和自己涂鸦模式；材料只要 ESP32 开发板、两条 150 灯珠灯带和 5V 22A 电源，免焊 Wago 接头，作者配了完整制作视频",
+    "url": "https://github.com/fatihak/LedWorldMap",
+    "tags": [
+      "WS2812B",
+      "ESP32",
+      "氛围灯"
+    ],
+    "slug": "ledworldmap",
+    "summary": "A DIY LED world map (300 WS2812B + ESP32) showing live day/night, weather, earthquakes and air quality, with a local web UI and a full build video.",
+    "images": [
+      "/media/ledworldmap/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 3,
+      "forks": 0,
+      "language": "C++",
+      "topics": [],
+      "homepage": null
+    }
+  },
+  {
+    "title": "AtomS3R 离线语音助手：断网也能日语对话",
+    "channel": "GITHUB",
+    "author": "afjk",
+    "time": "2026-12-25T14:09:42Z",
+    "desc": "M5Stack AtomS3R（K147 套件，8MiB flash + 8MiB PSRAM）上完全离线的日语语音对话：chibi-ASR 识别、StackChan 对话模型 298 万参数（3bit 重量化塞进 flash）、Koyori-TTS 合成，不用 Wi-Fi、云 API 和 PC；画面有表情动画、口型跟语音同步，可切文字模式；作者 X 上连更进展（昨晚刚加上脸部动画），仓库也在持续推",
+    "url": "https://github.com/afjk/atoms3r-offline-voice",
+    "tags": [
+      "M5Stack",
+      "离线语音",
+      "ESP32-S3"
+    ],
+    "slug": "atoms3r-offline-voice",
+    "summary": "Fully offline Japanese voice chat on an M5Stack AtomS3R: chibi-ASR + a 2.98M-param StackChan dialog model + Koyori-TTS, no Wi-Fi/cloud/PC needed, animated face with lip sync.",
+    "images": [
+      "/media/atoms3r-offline-voice/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 6,
+      "forks": 0,
+      "language": "C++",
+      "topics": [],
+      "homepage": null
+    }
+  },
+  {
+    "title": "Shuniu 枢纽：分体键盘中间塞一块触屏接收器",
+    "channel": "GITHUB",
+    "author": "Ivan-Malinovski",
+    "time": "2026-12-25T11:23:39Z",
+    "desc": "4.3 寸 ESP32-S3 触屏（Guition JC4827W543）当 ZMK 分体键盘的蓝牙中枢：夹在两半中间收按键，屏上显示当前层和电量，还能直接当 USB 多点触控板给电脑用；配 Rust 常驻伴侣可显示时钟/系统信息，内置渲染模拟器和猫咪动效预览；作者注明只在 Lily58 加单台 Linux 上实机验证过，无通用固件镜像",
+    "url": "https://github.com/Ivan-Malinovski/shuniu",
+    "tags": [
+      "ZMK",
+      "键盘",
+      "ESP32-S3"
+    ],
+    "slug": "shuniu",
+    "summary": "A 4.3-inch ESP32-S3 touchscreen acting as the Bluetooth central for a split ZMK keyboard: shows layer/battery, doubles as a USB multitouch trackpad, Rust companion included.",
+    "images": [
+      "/media/shuniu/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 7,
+      "forks": 1,
+      "language": "C",
+      "topics": [],
+      "homepage": null
+    }
+  },
+  {
+    "title": "ChipCell：一颗 ESP32-S31 当 LTE 基站",
+    "channel": "GITHUB",
+    "author": "whstudio123",
+    "time": "2026-12-21T10:00:52Z",
+    "desc": "同一颗 ESP32-S31 完成射频发送、测试 SIM 鉴权和网页服务：LTE Band 41（2500MHz，5MHz TDD），屏蔽实验室里 iPhone 16 和 vivo S17t 都注册上 LTE 并打开了板载页面，不接外部 SDR 也不接核心网；还逆向了 S31 发射 RC 滤波器的寄存器对，两种模式各实测 17 档带宽；README 警告写得很重——上电就可能开始发射，只能在授权屏蔽环境里玩（GitHub 七日热榜，1200+ 星）",
+    "url": "https://github.com/whstudio123/ChipCell",
+    "tags": [
+      "ESP32-S31",
+      "LTE",
+      "基站"
+    ],
+    "slug": "chipcell",
+    "summary": "A single-chip LTE base station on ESP32-S31: authenticates a test SIM and serves a web page over Band 41; tested on iPhone 16 and vivo S17t in a shielded lab.",
+    "images": [
+      "/media/chipcell/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 1203,
+      "forks": 240,
+      "language": "C",
+      "topics": [],
+      "homepage": null
+    }
+  },
+  {
+    "title": "estima-eva-dash：EVA 风 OBD-II 车机仪表",
+    "channel": "GITHUB",
+    "author": "revampstudio",
+    "time": "2026-11-24T10:48:38Z",
+    "desc": "给 2002 丰田 Estima 做的 NERV 风格发动机仪表：GUITION 5 寸 ESP32-S3 屏（800×480）连 Wi-Fi ELM327 读 OBD-II，实时仪表、语音报警和板上行程记录都在跑，另有 SDL2 桌面模拟器和浏览器 WASM 模拟器；车辆协议和读头差异隔离在几个小文件里，换车换适配器照表改就行；作者今天刚发实车运行视频（0 星新仓）",
+    "url": "https://github.com/revampstudio/estima-eva-dash",
+    "tags": [
+      "ESP32-S3",
+      "OBD-II",
+      "车机"
+    ],
+    "slug": "estima-eva-dash",
+    "summary": "An Evangelion/NERV-style ESP32-S3 OBD-II dashboard for a Toyota Estima: live gauges, audio warnings and flash trip logger, with SDL2 and browser WASM simulators; adaptation guide for other cars.",
+    "images": [
+      "/media/estima-eva-dash/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C",
+      "topics": [],
+      "homepage": null
+    }
+  },
+  {
     "title": "4×4 触觉按钮板：Pico + RGB + 震动反馈",
     "channel": "GITHUB",
     "author": "LeafCutterLabs",
