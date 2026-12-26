@@ -2403,5 +2403,244 @@
       "topics": [],
       "homepage": null
     }
+  },
+  {
+    "title": "dsiCam：五颗 OV7670 拼成的 ESP32-S3 歪歪立体 GIF 相机",
+    "channel": "GITHUB",
+    "author": "Evon09",
+    "time": "2026-12-26T19:45:35Z",
+    "desc": "自制五镜头相机：按下快门五颗 OV7670 同时曝光，合成早年掌机风格的 wobbling 3D GIF，装进 3D 打印外壳直接在设备上回看，做出来的 GIF 还能在 VR 里看；ESP32-S3 主控，电路、固件、外壳、网站全开源，英葡双语文档。",
+    "url": "https://github.com/Evon09/DsCam-Wigglegrams-",
+    "tags": [
+      "ESP32-S3",
+      "相机",
+      "3D打印",
+      "GIF"
+    ],
+    "slug": "dscam-wigglegram",
+    "summary": "A homemade five-lens ESP32-S3 camera that shoots wobbling 3D GIFs with five OV7670 sensors at once.",
+    "images": [
+      "/media/dscam-wigglegram/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "topics": [],
+      "homepage": "https://evon09.github.io/DsCam-Wigglegrams-/"
+    }
+  },
+  {
+    "title": "IN12 辉光管时钟：ESP32-C3 点亮苏联 Nixie 管",
+    "channel": "GITHUB",
+    "author": "Xvertor",
+    "time": "2026-12-26T21:28:47Z",
+    "desc": "用 ESP32-C3 驱动苏联 IN12 辉光管的时钟，Wi-Fi 时间同步，USB-C 供电，仓库里三张刚拍的实机照片，老辉光管的橙色数字配上现代芯片，代码开门即用。",
+    "url": "https://github.com/Xvertor/ESP32C3_IN12_nixie_clock",
+    "tags": [
+      "辉光管",
+      "ESP32-C3",
+      "时钟",
+      "Nixie"
+    ],
+    "slug": "in12-nixie-clock",
+    "summary": "An ESP32-C3 clock driving Soviet IN12 nixie tubes with Wi-Fi time sync and USB-C power.",
+    "images": [
+      "/media/in12-nixie-clock/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "topics": [],
+      "homepage": null
+    }
+  },
+  {
+    "title": "Flight Board：把头顶飞过的航班搬上客厅电视",
+    "channel": "GITHUB",
+    "author": "MikeBengtson",
+    "time": "2026-12-26T20:49:34Z",
+    "desc": "树莓派加一根小天线接收头顶过境航班的 ADS-B 信号，在电视上滚动机场出发大屏：每行一架飞机，按航空公司涂装配机型图，带高度、方向、速度、航班号和起讫地；README 自带完整搭建指南。",
+    "url": "https://github.com/MikeBengtson/flight-board",
+    "tags": [
+      "树莓派",
+      "ADS-B",
+      "航空",
+      "大屏"
+    ],
+    "slug": "flight-board",
+    "summary": "A Raspberry Pi plus small antenna turns your TV into a live departure board for planes flying overhead.",
+    "images": [
+      "/media/flight-board/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "topics": [],
+      "homepage": null
+    }
+  },
+  {
+    "title": "CYD Companion：几十块钱的 ESP32 触摸屏变身桌面助手",
+    "channel": "GITHUB",
+    "author": "Python736",
+    "time": "2026-12-26T22:38:07Z",
+    "desc": "把 2.8 寸 CYD（ESP32 触摸屏）变成桌面副屏：时钟、PC 状态、天气、正在播放、3D 打印机状态、GIF 和触屏小玩具，88 套设计从桌面应用里随手切换，还带屏幕镜像；docs 里有实拍照片，配套桌面应用开箱即用。",
+    "url": "https://github.com/Python736/cyd-companion",
+    "tags": [
+      "CYD",
+      "ESP32",
+      "桌面副屏",
+      "状态显示"
+    ],
+    "slug": "cyd-companion",
+    "summary": "Turn a cheap 2.8-inch ESP32 touchscreen into a desk display with 88 designs, PC stats, weather and screen mirroring.",
+    "images": [
+      "/media/cyd-companion/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "topics": [
+        "cheap-yellow-display",
+        "desk-display",
+        "esp32",
+        "ili9341",
+        "pc-stats",
+        "platformio",
+        "python"
+      ],
+      "homepage": null
+    }
+  },
+  {
+    "title": "AsmoKaxa：全家共用的桌面日历盒子",
+    "channel": "GITHUB",
+    "author": "froggugugugu",
+    "time": "2026-12-26T13:47:56Z",
+    "desc": "给 Raspberry Pi 3 + 官方 7 寸触摸屏做的桌面日历：三人的 Google 日历行程在 800×480 上一屏显示月视图，名字取自巴斯克语「予定+盒子」；手机端配套 AsmoGu 应用录入，3D 打印外壳 STL 全套公开，机壳内外实拍照片齐全，MIT 协议。",
+    "url": "https://github.com/froggugugugu/AsmoKaxa",
+    "tags": [
+      "树莓派",
+      "日历",
+      "3D打印",
+      "家庭"
+    ],
+    "slug": "asmokaxa",
+    "summary": "A family shared desk calendar box on Raspberry Pi with a 7-inch display, showing three Google Calendars at once.",
+    "images": [
+      "/media/asmokaxa/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "topics": [],
+      "homepage": "https://froggugugugu.github.io/AsmoKaxa/"
+    }
+  },
+  {
+    "title": "StarTunes：放个小玩偶就响音乐的儿童八音盒",
+    "channel": "GITHUB",
+    "author": "mogrikid",
+    "time": "2026-12-26T21:59:42Z",
+    "desc": "给小朋友做的 13cm 方盒音乐盒：把小玩偶放到星星上音乐响起，拿开就暂停——孩子只需要懂这一个动作；ESP32 主控，两个大按钮当眼睛、喇叭当嘴，无云端无账号，文档里 17 张组装步骤图照着拼即可（图为组装渲染图）。",
+    "url": "https://github.com/mogrikid/startunes",
+    "tags": [
+      "ESP32",
+      "音乐盒",
+      "儿童",
+      "DIY"
+    ],
+    "slug": "startunes",
+    "summary": "A 13cm cube music box for little kids: put a figure on the star and the music starts, take it off and it pauses.",
+    "images": [
+      "/media/startunes/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "topics": [
+        "3d-printing",
+        "arduino",
+        "diy",
+        "esp32",
+        "music-box",
+        "nfc"
+      ],
+      "homepage": null
+    }
+  },
+  {
+    "title": "无单片机心跳钥匙扣：一片 LM358 的呼吸灯",
+    "channel": "GITHUB",
+    "author": "srijandas2025",
+    "time": "2026-12-26T16:31:49Z",
+    "desc": "不写代码不烧固件的纯模拟电路小制作：LM358 运放驱动 LED 平滑渐亮渐暗做出呼吸效果，爱心形洞洞板手工焊接做成钥匙扣，六张实拍图含电路图和成品各角度，电子入门第一件作品的好选择。",
+    "url": "https://github.com/srijandas2025/Heart-Shape-Led-Key-Chain-version-1.0",
+    "tags": [
+      "模拟电路",
+      "LM358",
+      "呼吸灯",
+      "钥匙扣"
+    ],
+    "slug": "heart-led-keychain",
+    "summary": "A microcontrollerless breathing-LED heart keychain built from scratch on perfboard with an LM358 op-amp.",
+    "images": [
+      "/media/heart-led-keychain/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": null,
+      "topics": [],
+      "homepage": null
+    }
   }
 ]
