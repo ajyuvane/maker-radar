@@ -1,5 +1,77 @@
 [
   {
+    "title": "VTX-BOY：XIAO ESP32S3 攒低延迟 FPV 图传，数字 OSD 加 MP4 录像全套开源",
+    "channel": "GITHUB",
+    "author": "walkunaikera",
+    "time": "2026-12-26T15:40:14Z",
+    "desc": "用 XIAO ESP32S3 / ATOM Lite 这类便宜板子搭免执照 FPV：低延迟图传、数字 OSD、MP4 录画，Android/PC 看图端刚更 v5.0.1，室内飞穿越和特技都行，固件和上位机全套开源。",
+    "url": "https://github.com/kera-fpv/vtx-boy",
+    "tags": [
+      "FPV",
+      "ESP32-S3",
+      "图传",
+      "穿越机"
+    ],
+    "slug": "vtx-boy",
+    "images": [
+      "/media/vtx-boy/cover.jpg"
+    ]
+  },
+  {
+    "title": "mame-tts 移植 ESP32：562KB 模型离线说日英，S3/P4 不联网实时合成",
+    "channel": "GITHUB",
+    "author": "kyoro353",
+    "time": "2026-12-26T14:29:50Z",
+    "desc": "把 mame-tts 用 C++ 重写塞进 ESP32-S3 / P4：RAM 269KB、模型 562KB，汉字假名混排和英文都能离线 24kHz 实时朗读，4 话者零样本换音，Arduino 库两行就能用。",
+    "url": "https://github.com/kyoro/mame-tts-esp32",
+    "tags": [
+      "ESP32-S3",
+      "ESP32-P4",
+      "TTS",
+      "离线语音"
+    ],
+    "slug": "mame-tts-esp32",
+    "images": [
+      "/media/mame-tts-esp32/cover.jpg"
+    ]
+  },
+  {
+    "title": "Pico 控制真 iPhone：USB MIDI+HID 免越狱，LLM agent 亲自点屏幕",
+    "channel": "GITHUB",
+    "author": "niw",
+    "time": "2026-12-25T16:36:56Z",
+    "desc": "RP2040 固件做成 USB MIDI+HID 复合设备，不申请任何 iOS 特权就能读屏、点按；配套 agent App 用 Anthropic/OpenAI/本地模型看着屏幕自己操作 iPhone，源码和固件全开源。",
+    "url": "https://github.com/niw/MobileAutomation",
+    "tags": [
+      "Raspberry Pi Pico",
+      "RP2040",
+      "iOS",
+      "Agent"
+    ],
+    "slug": "mobile-automation",
+    "images": [
+      "/media/mobile-automation/cover.jpg"
+    ]
+  },
+  {
+    "title": "Tessera：几十块的 ESP32 触摸屏变 Home Assistant 墙面板，2.8 到 10.1 寸都吃",
+    "channel": "GITHUB",
+    "author": "MaxGramser",
+    "time": "2026-09-12T08:05:49Z",
+    "desc": "给 Home Assistant 做的开源触摸面板：CYD、Guition、Waveshare 便宜 ESP32 屏全适配，网页编辑器拖界面，1.9k 星还在活跃更新。",
+    "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+    "tags": [
+      "Home Assistant",
+      "ESP32",
+      "触摸屏",
+      "智能家居"
+    ],
+    "slug": "tessera",
+    "images": [
+      "/media/tessera/cover.jpg"
+    ]
+  },
+  {
     "title": "口袋 Game Boy 全自制：Luckfox Pico 主板 + 自写模拟器 + 3D 打印壳",
     "channel": "GITHUB",
     "author": "Trion",
