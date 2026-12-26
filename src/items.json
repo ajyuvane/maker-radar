@@ -1,5 +1,70 @@
 [
   {
+    "title": "4×4 触觉按钮板：Pico + RGB + 震动反馈",
+    "channel": "GITHUB",
+    "author": "LeafCutterLabs",
+    "time": "2026-12-26T00:11:26Z",
+    "desc": "100×100mm 双面板 KiCad 10 工程（单面贴装，顶面无元件让硅胶垫贴平）：配 SparkFun COM-07835 硅胶按键垫，Pico GPIO 直驱 16 键无二极管 NKRO，背装 SK6812MINI-E 彩灯 + DRV2605L 震动马达；JLCPCB gerber/BOM/CPL 全套附上，ERC/DRC 零报错（作者未贴实装照片，设计文件完整可直接下单）",
+    "url": "https://github.com/LeafCutterLabs/4x4-buttons",
+    "tags": [
+      "KiCad",
+      "RP2040",
+      "按键板"
+    ],
+    "slug": "4x4-buttons",
+    "summary": "A 100x100mm KiCad PCB for a 4x4 silicone button pad: Pico NKRO keys, reverse-mount SK6812 RGB and DRV2605L haptics, JLCPCB fab pack included.",
+    "images": [
+      "/media/4x4-buttons/cover.jpg",
+      "/media/4x4-buttons/img-2.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "topics": [],
+      "homepage": null
+    }
+  },
+  {
+    "title": "C-Portify：给老设备的 USB-B 转 USB-C 改装板",
+    "channel": "GITHUB",
+    "author": "1c3d1v3r",
+    "time": "2025-12-14T13:02:26Z",
+    "desc": "一块替换穿孔 USB-B 座的转接 PCB：拆下老键盘/合成器/功放上的 USB-B，对孔焊上 C-Portify 就变 USB-C，侧面两道弧可以切掉也可以留着当固定；附 1.2mm 面板 PCB 可做装饰面盖，gerber 全开放，PCBWay 可直接下单，作者还邮 10€/3 套 DIY 散件（仅欧盟）",
+    "url": "https://github.com/1c3d1v3r/C-Portify",
+    "tags": [
+      "USB-C",
+      "PCB",
+      "改装"
+    ],
+    "slug": "c-portify",
+    "summary": "A drop-in USB-B to USB-C conversion PCB with an optional 1.2mm face-plate board; gerbers open, orderable via PCBWay.",
+    "images": [
+      "/media/c-portify/cover.jpg",
+      "/media/c-portify/img-2.jpg",
+      "/media/c-portify/img-3.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 232,
+      "forks": 13,
+      "language": null,
+      "topics": [],
+      "homepage": null
+    }
+  },
+  {
     "title": "openai-live-esp32：实时语音塞进 ESP32-S3",
     "channel": "GITHUB",
     "author": "openai",
