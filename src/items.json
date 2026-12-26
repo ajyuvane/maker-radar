@@ -1,5 +1,120 @@
 [
   {
+    "title": "WaterPAC：ESP32 无线监控 Atlantic 热泵热水器，小屏直读水温",
+    "channel": "GITHUB",
+    "author": "gabrielklein",
+    "time": "2026-12-26T21:05:43Z",
+    "desc": "Atlantic 是法国常见的热水器品牌。WaterPAC 用 ESP32 接收热泵热水器的无线信号，小屏同时显示水箱温度和四路设备状态，实拍读数为 44.7°C。网页仪表盘可查看历史曲线，还支持 MQTT over TLS 和 Home Assistant 自动发现。",
+    "url": "https://github.com/gabrielklein/waterpac-esp32",
+    "tags": [
+      "ESP32",
+      "热水器",
+      "Home Assistant",
+      "传感器"
+    ],
+    "slug": "waterpac",
+    "summary": "An ESP32 radio monitor for Atlantic heat-pump water heaters: a small display showing tank temperature and equipment status, plus a dashboard, MQTT over TLS and Home Assistant discovery.",
+    "images": [
+      "/media/waterpac/cover.jpg"
+    ]
+  },
+  {
+    "title": "Volvo HU-650 老车机加蓝牙：ESP32 伪装 CD 换碟箱走 Melbus",
+    "channel": "GITHUB",
+    "author": "Vapi27",
+    "time": "2026-12-26T20:53:08Z",
+    "desc": "ESP32 接上沃尔沃 HU-650 的 Melbus 总线，扮成 CD 换碟器，让原车机接收手机蓝牙音频。电路用到电平转换器和 DAC，固件用 Rust 编写。README 附信号流程图、面包板原型实拍和 DIN 插脚定义。新仓收录时为 0 星。",
+    "url": "https://github.com/Vapi27/volvo-hu650-bluetooth",
+    "tags": [
+      "ESP32",
+      "车机",
+      "蓝牙",
+      "Rust"
+    ],
+    "slug": "volvo-hu650-bluetooth",
+    "summary": "Bluetooth for the Volvo HU-650 head unit through its CD changer (Melbus) socket: an ESP32 pretending to be the changer, a level shifter and DAC for audio, firmware in Rust.",
+    "images": [
+      "/media/volvo-hu650-bluetooth/cover.jpg"
+    ]
+  },
+  {
+    "title": "PIPO：ESP32-S3 + Guition ESP32-P4 桌面小机器人，网页安装器直装",
+    "channel": "GITHUB",
+    "author": "lianwillss",
+    "time": "2026-12-26T17:39:00Z",
+    "desc": "这只黄眼睛的桌宠来自西语社区，实拍能看到 Guition ESP32-P4 触摸屏上的表情。主控用 ESP32-S3，电脑端可通过网页控制面板操作，还能直接用网页安装器刷入固件。项目持续更新中。",
+    "url": "https://github.com/lianwillss/pipo",
+    "tags": [
+      "ESP32-S3",
+      "ESP32-P4",
+      "桌宠",
+      "机器人"
+    ],
+    "slug": "pipo",
+    "summary": "PIPO, a Spanish-language desktop pet robot on an ESP32-S3 plus a Guition ESP32-P4 touchscreen, with a web control panel and a web installer.",
+    "images": [
+      "/media/pipo/cover.jpg"
+    ]
+  },
+  {
+    "title": "Sharingan：给 M5Stack StopWatch 圆屏整火影写轮眼，27 只会眨眼放招",
+    "channel": "GITHUB",
+    "author": "yunho7687",
+    "time": "2026-12-26T12:37:52Z",
+    "desc": "M5Stack StopWatch 用 ESP32-S3 驱动圆形 AMOLED，能演出 27 只火影里的眼睛，从三勾玉、万花筒到轮回眼都会眨眼、瞟人、转动图案。摇一摇切到斑的永恒万花筒乱跳模式，点按触发轮回眼汇聚发光。README 给每个动效都配了 GIF。",
+    "url": "https://github.com/yunho7687/sharingan",
+    "tags": [
+      "ESP32-S3",
+      "M5Stack",
+      "AMOLED",
+      "动效"
+    ],
+    "slug": "sharingan",
+    "summary": "Naruto Sharingan animations for the M5Stack StopWatch (ESP32-S3, round AMOLED): 27 eyes that blink, glance around, turn their patterns, glow, and react to shakes and taps.",
+    "images": [
+      "/media/sharingan/cover.jpg"
+    ]
+  },
+  {
+    "title": "ESPresso32：给 Rancilio Silvia 咖啡机装个 ESP32-S3 PID 温控",
+    "channel": "GITHUB",
+    "author": "OferHazut",
+    "time": "2026-12-26T11:53:19Z",
+    "desc": "给 Rancilio Silvia 半自动咖啡机加上 ESP32-S3 温控，实时仪表盘截图记录了预热、接近设定点和全 PID 锁温三个阶段。压力传感器通过三通和 4/6 mm 快插接头接入 Ulka 泵后管路，Switcher 智能插座负责远程开机。项目仍在开发中。",
+    "url": "https://github.com/OferHazut/ESPresso32",
+    "tags": [
+      "ESP32-S3",
+      "PID",
+      "咖啡机",
+      "温控"
+    ],
+    "slug": "espresso32",
+    "summary": "An ESP32-S3 PID temperature controller for the Rancilio Silvia espresso machine: live dashboard, a pressure transducer teed into the pump line, and a smart plug for remote power-on.",
+    "images": [
+      "/media/espresso32/cover.jpg"
+    ]
+  },
+  {
+    "title": "l0destar：全开源车辆追踪器，nRF9151 加 KiCad 参考设计，能自己打板复刻",
+    "channel": "GITHUB",
+    "author": "m4rkw",
+    "time": "2026-05-07T19:31:03Z",
+    "desc": "这款车辆追踪器刚获 Hackaday 报道，收录时有 49 星。Nordic nRF9151 SiP 集成 LTE-M/NB-IoT 和 GNSS，睡眠功耗低于 0.2 mW。板上用 LT8609A 降压、ASM330LHHX IMU 感知加速度唤醒，支持 CAN 和 K-Line 车辆诊断。KiCad 参考设计、外壳 CAD、固件和自托管服务端全部开源，硬件采用 CERN-OHL-P-2.0，固件采用 Apache-2.0。v2.1 至 v3.3 已打板并完成台架实测，v3.4 已完成设计。README 列出了已知缺陷和免责声明，设计灵感来自 Geolink Opentracker 和 Fortebit Polaris。",
+    "url": "https://github.com/m4rkw/l0destar",
+    "tags": [
+      "开源硬件",
+      "车辆追踪",
+      "LTE",
+      "GNSS",
+      "KiCad"
+    ],
+    "slug": "l0destar",
+    "summary": "A fully open-source vehicle tracker: Nordic nRF9151 (LTE-M/NB-IoT + GNSS), under 0.2 mW sleep, CAN + K-Line diagnostics, KiCad reference design, open enclosure CAD, firmware and self-hosted server. Boards v2.1-v3.3 built and bench tested.",
+    "images": [
+      "/media/l0destar/cover.jpg"
+    ]
+  },
+  {
     "title": "M5Stack CoreP4X 变声控挂绳终端：按键说话，回答在 ESP32-P4 本地合成",
     "channel": "GITHUB",
     "author": "kakignu",
