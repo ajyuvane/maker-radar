@@ -1,5 +1,158 @@
 [
   {
+    "title": "三百块的 ESP32-C3 也能离线说话了：Koyori-TTS Nano 合入无 FPU 支持",
+    "channel": "GITHUB",
+    "author": "yossy79",
+    "time": "2026-12-26T09:09:54Z",
+    "desc": "轻量日语离线语音合成引擎，支持 ESP32/C3/S3/P4，24kHz 16bit 输出，不需要联网也不需要 PSRAM。今天发的 v2.0.3 合入社区 PR，无 FPU 的 ESP32-C3 靠整数运算优化也能实时合成，速度约两倍实时。133★，浏览器里还能直接试。",
+    "url": "https://github.com/yossy79/Koyori-TTS-Nano",
+    "tags": [
+      "ESP32",
+      "TTS",
+      "Audio"
+    ],
+    "slug": "koyori-tts-nano",
+    "images": [
+      "/media/koyori-tts-nano.jpg"
+    ]
+  },
+  {
+    "title": "把 ESP32-S3 的射频前端拆开用：裸机 Rust 软件无线电，80 MS/s I/Q",
+    "channel": "GITHUB",
+    "author": "offlabelsilicon",
+    "time": "2026-12-26T00:59:21Z",
+    "desc": "绕过官方 Wi-Fi/蓝牙协议栈，用裸机 Rust 直接驱动 ESP32-S3 未公开文档的 IQ 基带 DMA、模拟基带滤波器和分数-N 射频合成器，最高 80 MS/s 复数采样，可软件定义解调 Zigbee/BLE/DECT 之外的自定义非 Wi-Fi 协议。默认编译为仅接收，发射路径要显式开启。17★，附实测基准文档。",
+    "url": "https://github.com/offlabelsilicon/esp32-sdr-rs",
+    "tags": [
+      "ESP32",
+      "SDR",
+      "Rust"
+    ],
+    "slug": "esp32-sdr-rs",
+    "images": [
+      "/media/esp32-sdr-rs.jpg"
+    ]
+  },
+  {
+    "title": "给 Bosch 电助力车做块自制仪表：ESP32-S3 AMOLED 触屏读官方 LDI 接口",
+    "channel": "GITHUB",
+    "author": "ItsYouTubeTime",
+    "time": "2026-12-26T09:41:26Z",
+    "desc": "用 Waveshare ESP32-S3-Touch-AMOLED-2.41 给 Bosch smart system 电助力车做的开源替代仪表，走蓝牙读官方公开的 Live Data Interface：速度/功率/踏频/电量等 17 项数据，最多 8 页 7 种布局直接在屏上编辑，亮度跟随车上光感，无 Wi-Fi 无云无账号。beta 阶段，真车连接尚未实测，作者欢迎反馈。",
+    "url": "https://github.com/ItsYouTubeTime/ebike-live-display",
+    "tags": [
+      "ESP32",
+      "eBike",
+      "Display"
+    ],
+    "slug": "bosch-ebike-display",
+    "images": [
+      "/media/bosch-ebike-display.jpg"
+    ]
+  },
+  {
+    "title": "一根细线吊个圆盘测风速：树莓派相机 200Hz 追踪，气流里零供电部件",
+    "channel": "GITHUB",
+    "author": "Aryan-Rishi",
+    "time": "2026-12-26T00:19:10Z",
+    "desc": "UCL 传感器课程项目：50mm 圆盘用四根细线吊在风洞里，气流推它位移、重力拉它回位，位移就是风速。Pi HQ 相机在壁外 120fps 拍摄，Compute Module 5 用扩展卡尔曼滤波追踪标记点，200Hz 输出风速和不确定度，静息追踪噪声 3-5µm。附标定数据、CAD、风洞日志和报告复现脚本。",
+    "url": "https://github.com/Aryan-Rishi/Thread-Pendulum-Airspeed-Sensor",
+    "tags": [
+      "Raspberry Pi",
+      "Sensor",
+      "Instrumentation"
+    ],
+    "slug": "thread-pendulum-airspeed",
+    "images": [
+      "/media/thread-pendulum-airspeed.jpg"
+    ]
+  },
+  {
+    "title": "两块 P2.5 面板拼出 128×128：Pi Zero 2 W 跑 30-60fps 实时动画",
+    "channel": "GITHUB",
+    "author": "tabilzad",
+    "time": "2026-12-26T05:55:41Z",
+    "desc": "320×320mm 的 LED 矩阵屏，两块 P2.5 HUB75 面板加一块树莓派 Zero 2 W，numpy 实时渲染十种动画（霓虹/万花筒/火焰等），还能接收 Resolume Arena 推来的帧当舞台直播屏，ssh 一条命令切换信源，也可显示 Web API 喂的数据页，附 3D 打印外壳文件。",
+    "url": "https://github.com/tabilzad/ledmatrix",
+    "tags": [
+      "Raspberry Pi",
+      "LED Matrix",
+      "Display"
+    ],
+    "slug": "ledmatrix-zero2w",
+    "images": [
+      "/media/ledmatrix-zero2w.jpg"
+    ]
+  },
+  {
+    "title": "3D 打印水下机器人：树莓派 5 六推进器 ROV，YOLOv8 实时认鱼",
+    "channel": "GITHUB",
+    "author": "Vigneshwaran-tech",
+    "time": "2026-12-26T06:05:35Z",
+    "desc": "学生团队的低成本 ROV：四横二竖六个推进器全 3D 打印，树莓派 5 当主机，网线 tether 连手柄操控，实时视频上跑 YOLOv8 标记鱼类/海龟/鲨鱼，断联半秒自动停桨，设计深度 5 米，瞄准水产养殖和浅水巡检。CAD、硬件接线、检测文档、演示视频全开放。",
+    "url": "https://github.com/Vigneshwaran-tech/Low-cost-ROV",
+    "tags": [
+      "Raspberry Pi",
+      "ROV",
+      "YOLOv8"
+    ],
+    "slug": "low-cost-rov",
+    "images": [
+      "/media/low-cost-rov.jpg"
+    ]
+  },
+  {
+    "title": "98 克的 ESP32 穿越机：XIAO S3 飞控 + C3 遥控器，自制 KiCad 板",
+    "channel": "GITHUB",
+    "author": "vhmedofficial",
+    "time": "2026-12-26T09:48:33Z",
+    "desc": "微型四轴：Seeed XIAO ESP32-S3 当飞控、ESP32-C3 Super Mini 做手持发射机，自制 KiCad PCB 带 5V 升压，3D 打印机架从 109g 减重到 98g，ESP-NOW 通信，Betaflight 调 PID。仓库带 CAD 到打印、组装、遥控器和 PID 调参的全程图集，还有在线 3D 机架查看器。",
+    "url": "https://github.com/vhmedofficial/sky-racer-drone",
+    "tags": [
+      "ESP32",
+      "Drone",
+      "PCB"
+    ],
+    "slug": "sky-racer-micro-quad",
+    "images": [
+      "/media/sky-racer-micro-quad.jpg"
+    ]
+  },
+  {
+    "title": "17 块双面 PCB 艺术板图鉴：哈利波特魂器、我的世界、罗小黑，附嘉立创工程",
+    "channel": "GITHUB",
+    "author": "chen-zip",
+    "time": "2026-12-26T03:58:30Z",
+    "desc": "17 件双面 PCB 艺术板合集，34 个面的正反面高清图全部放出，每件附 .epro2 工程文件可直接在嘉立创 EDA 专业版打开复刻或改图，有整包下载和 SHA256 校验值。系列含哈利波特七魂器、我的世界、羊年、罗小黑等。",
+    "url": "https://github.com/chen-zip/pcb-art-boards",
+    "tags": [
+      "PCB",
+      "嘉立创EDA",
+      "Art"
+    ],
+    "slug": "pcb-art-boards",
+    "images": [
+      "/media/pcb-art-boards.jpg"
+    ]
+  },
+  {
+    "title": "给服务器机架配一只会看门的机器人：OLED 眼睛 + 灯 + 蜂鸣器报警",
+    "channel": "GITHUB",
+    "author": "foxik0070",
+    "time": "2026-12-26T06:43:40Z",
+    "desc": "树莓派 Zero 2 W 做的物理监控伴侣：OLED 上画动画眼睛，NeoPixel 灯带和蜂鸣器配合，轮询自家 Sentinel Commander 的 REST API，服务器出事故时用表情、灯光和声音报警，另带 Web UI。机架状态第一次有了个会瞪眼的实体。",
+    "url": "https://github.com/foxik0070/sentinel-hw",
+    "tags": [
+      "Raspberry Pi",
+      "Monitor",
+      "Gadget"
+    ],
+    "slug": "sentinel-hw",
+    "images": [
+      "/media/sentinel-hw.jpg"
+    ]
+  },
+  {
     "title": "宜家电子挂钟改公交到站牌：Pico 2 W 实时刷 Transperth 班次",
     "channel": "GITHUB",
     "author": "patrick-morrison",
