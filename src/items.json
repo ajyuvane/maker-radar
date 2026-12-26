@@ -1,5 +1,170 @@
 [
   {
+    "title": "Proteus：手机大小的随身树莓派 5，AR 眼镜当屏幕",
+    "channel": "GITHUB",
+    "author": "keenanhabeeb",
+    "time": "2026-12-26T16:52:41Z",
+    "desc": "作者给自己做了台红队随身工作机，外壳从 CAD 建模到 3D 打印改了 13 版。里面塞进带主动散热的 8GB 树莓派 5，靠 PiSugar 电池板和 5000mAh 电池供电，戴上 AR 眼镜、连上蓝牙键盘就能用。背板两端各装一颗摄像头，AI 摄像头的人脸识别模块还在开发，红外摄像头用来看暗处的热源。仓库附 iPhone 实拍和完整硬件清单。",
+    "url": "https://github.com/keenanhabeeb/proteus",
+    "tags": [
+      "Raspberry Pi 5",
+      "便携主机",
+      "AR眼镜",
+      "3D打印"
+    ],
+    "slug": "proteus-pocket-pi5",
+    "summary": "Proteus pairs a battery-powered Raspberry Pi 5 with AR glasses, a Bluetooth keyboard and two cameras in a phone-sized printed case.",
+    "images": [
+      "/media/proteus-pocket-pi5/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": null,
+      "topics": [],
+      "homepage": null,
+      "branch": "main"
+    }
+  },
+  {
+    "title": "RackBerry：免螺丝 3D 打印机架，四台带 PoE 的树莓派只占 1U",
+    "channel": "GITHUB",
+    "author": "mariosdemetriou",
+    "time": "2026-12-26T15:47:53Z",
+    "desc": "这款 19 英寸托架前板为 482.6×43.7mm，深 106mm，能装四台带原厂 PoE HAT 的树莓派，不适配 PoE+。所有零件都能免支撑打印，靠滑扣和插销拼起来，金属件只有固定到机架上的四颗螺栓。仓库附 OpenSCAD 源码、全套 STL（bar、ear、lockpin、filler、mount_pi3、mount_pi4）和 pictures/ 下的渲染图。",
+    "url": "https://github.com/mariosdemetriou/RackBerry",
+    "tags": [
+      "3D打印",
+      "机架",
+      "树莓派",
+      "PoE"
+    ],
+    "slug": "rackberry-1u-shelf",
+    "summary": "RackBerry fits four Raspberry Pis with original PoE HATs in 1U using support-free printed parts that slide and pin together.",
+    "images": [
+      "/media/rackberry-1u-shelf/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "OpenSCAD",
+      "topics": [],
+      "homepage": null,
+      "branch": "main"
+    }
+  },
+  {
+    "title": "20 块钱的 USB 麦克风：Pico mini + INMP441，零焊接",
+    "channel": "GITHUB",
+    "author": "Frabbit2",
+    "time": "2026-12-26T14:43:27Z",
+    "desc": "一块 RP2040 Pico mini（引脚同 waveshare_rp2040_zero）、一颗 INMP441 硅麦加六根母对母杜邦线，约 20 元就能做个语音输入麦克风。照 README 接线表接好 SD→GP4、L/R→GP2、SCK→GP5、WS→GP6，切勿接 5V。按住 BOOTSEL 接入电脑，拖入 Releases 里的 v0.2.0 UF2 即可。UAC2 在 Windows 10/11、macOS 和 Linux 上免驱，单声道 48kHz/24bit 原始直出，系统音量可调 −8 至 +32dB，还有限幅防爆音。",
+    "url": "https://github.com/Frabbit2/memic",
+    "tags": [
+      "RP2040",
+      "MEMS麦克风",
+      "I2S",
+      "UAC2"
+    ],
+    "slug": "memic-mems-mic",
+    "summary": "Six jumper wires connect an RP2040 Pico mini to an INMP441 for a solderless ¥20 USB microphone with 48 kHz, 24-bit mono output.",
+    "images": [
+      "/media/memic-mems-mic/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C",
+      "topics": [],
+      "homepage": null,
+      "branch": "main"
+    }
+  },
+  {
+    "title": "Pico Aquarium：一块 Pico + 1.14 寸屏，养一缸自己过日子的鱼",
+    "channel": "GITHUB",
+    "author": "Nrico",
+    "time": "2026-12-26T00:28:16Z",
+    "desc": "给 Raspberry Pi Pico H 插上带四颗按键的 Pimoroni Pico Display Pack，1.14 寸屏里的鱼会结群、捕食、繁殖，也会衰老、饿死，镜头自动跟拍。在电脑上用 mpy-cross 编译 MicroPython 程序，拷进 Pico 就能通电自启。仓库还带 PC 模拟器和浏览器版，build_web.py 把同一份 aquarium.py 翻译成 JS，再用相同的随机种子逐条核对两版的鱼和绘图指令。",
+    "url": "https://github.com/Nrico/pico-aquarium",
+    "tags": [
+      "Raspberry Pi Pico",
+      "MicroPython",
+      "生态模拟",
+      "Pimoroni"
+    ],
+    "slug": "pico-aquarium",
+    "summary": "A Pico H runs a self-sustaining aquarium on a 1.14-inch display, with a desktop simulator and a browser port checked against the Python simulation using identical random seeds.",
+    "images": [
+      "/media/pico-aquarium/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "topics": [],
+      "homepage": null,
+      "branch": "main"
+    }
+  },
+  {
+    "title": "离线日语语音的 Stack-chan：CoreP4X 本地 ASR + TTS，不用 Wi-Fi",
+    "channel": "GITHUB",
+    "author": "Corvelis",
+    "time": "2026-12-22T14:12:31Z",
+    "desc": "对着 M5Stack CoreP4X、CoreS3 ｽﾀｯｸﾁｬﾝ 或 StopWatch 说日语，chibi-ASR 在本地识别并把文字打到屏上，chibi-yomi 和 chibi-tts 再换个声线读出来。CoreP4X 录完约两秒就开口，烧录后无需 Wi-Fi、电脑或 microSD 卡。docs/demo 里有三段有声演示。ASR 和 TTS 已开源，给 Module LLM NPU 定制的 LFM3-VL-2B 移植尚未公开。kaimi_local 于 12 月 27 日在 X 推荐，收录时 1 星。",
+    "url": "https://github.com/Corvelis/chibi-asr-tts-esp32",
+    "tags": [
+      "M5Stack",
+      "Stack-chan",
+      "语音",
+      "ESP32-P4"
+    ],
+    "slug": "chibi-asr-tts-esp32",
+    "summary": "This offline Japanese speech demo transcribes speech on M5Stack devices and reads it back in another voice, starting about two seconds after recording ends on CoreP4X.",
+    "images": [
+      "/media/chibi-asr-tts-esp32/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 1,
+      "forks": 0,
+      "language": "C++",
+      "topics": [],
+      "homepage": null,
+      "branch": "main"
+    }
+  },
+  {
     "title": "WaterPAC：ESP32 无线监控 Atlantic 热泵热水器，小屏直读水温",
     "channel": "GITHUB",
     "author": "gabrielklein",
