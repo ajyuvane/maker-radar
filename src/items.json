@@ -1617,5 +1617,36 @@
       "星火计划2023"
     ],
     "gh": null
+  },
+  {
+    "title": "插卡音响 PCB：嘉立创工程开源，沿网络表逐段读板",
+    "channel": "GITHUB",
+    "author": "M1Chen90517",
+    "time": "2026-12-26T11:09:18Z",
+    "desc": "嘉立创 EDA 专业版工程（board.epro2）导入即可下单复刻：TF 卡、USB、AD_KEY 电阻网络按键、模拟音频、功放输出五条信号路径在 index.html 里逐段走查并带信号动画；附 parts.csv 器件表、nets.csv 网络表和 verify.py 网络表自检脚本，AC1082 与 HXJ9002 方案，板图即工程自带预览渲染",
+    "url": "https://github.com/M1Chen90517/Audio-Player-PCB",
+    "tags": [
+      "PCB",
+      "嘉立创EDA",
+      "音频"
+    ],
+    "slug": "audio-player-pcb",
+    "summary": "An open EasyEDA-Pro card-speaker board: TF-card and USB input paths, AD_KEY resistor keypad and amp output walked segment by segment in an animated index.html, with BOM/netlist CSVs and a verify.py netlist self-check.",
+    "images": [
+      "/media/audio-player-pcb/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "topics": [],
+      "homepage": null
+    }
   }
 ]
