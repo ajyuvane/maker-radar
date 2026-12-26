@@ -1,5 +1,131 @@
 [
   {
+    "title": "M5Stack CoreP4X 变声控挂绳终端：按键说话，回答在 ESP32-P4 本地合成",
+    "channel": "GITHUB",
+    "author": "kakignu",
+    "time": "2026-12-26T17:02:50Z",
+    "desc": "非官方个人作品：按住 M5Stack CoreP4X 说话向 Claude Duet / ChatGPT Dots 提问，回答用屏幕加语音返回，读出的声音在端内 ESP32-P4 本地合成，不用外部 TTS，源码已公开。",
+    "url": "https://github.com/kakignu/p4x-charm",
+    "tags": [
+      "ESP32-P4",
+      "M5Stack",
+      "语音",
+      "LLM终端"
+    ],
+    "slug": "p4x-charm",
+    "images": [
+      "/media/p4x-charm/cover.jpg"
+    ]
+  },
+  {
+    "title": "Fresnel Guard：两块 ESP32 拉一条看不见的 Wi-Fi 绊线",
+    "channel": "GITHUB",
+    "author": "adriancubasalvarez",
+    "time": "2026-12-26T11:53:06Z",
+    "desc": "两块 ESP32 隔空对射，有人跨进中间那条无形线就触发，带网页安装器点开即刷，3D 打印外壳文件齐全，英语/西语双语文档。",
+    "url": "https://github.com/adriancubasalvarez/fresnel-guard",
+    "tags": [
+      "ESP32",
+      "传感器",
+      "安防",
+      "3D打印"
+    ],
+    "slug": "fresnel-guard",
+    "images": [
+      "/media/fresnel-guard/cover.jpg"
+    ]
+  },
+  {
+    "title": "瑞士老转盘电话改语音管家：本地优先的提醒、备忘和报警助手",
+    "channel": "GITHUB",
+    "author": "drjazz2099",
+    "time": "2026-12-26T06:19:36Z",
+    "desc": "把退役的瑞士 PTT 挂墙转盘电话改成 local-first 语音提醒/备忘/报警助手，Rust 写主程序，Arduino/ESP32 桥固件管硬件，还带交互网页模拟器，先在浏览器试再上真机。",
+    "url": "https://github.com/drjazz2099/ptt-rotary-assistant",
+    "tags": [
+      "复古电话",
+      "ESP32",
+      "Rust",
+      "语音助手"
+    ],
+    "slug": "ptt-rotary-assistant",
+    "images": [
+      "/media/ptt-rotary-assistant/cover.jpg"
+    ]
+  },
+  {
+    "title": "WayDial：ESP32 小屏变 Waze 导航仪表，地图和限速牌实时上屏",
+    "channel": "GITHUB",
+    "author": "trungtranchplay",
+    "time": "2026-12-26T04:34:50Z",
+    "desc": "给摩托车用的 ESP32 导航小屏：从 Waze 手机端取地图、路线和限速/警示信息实时画上屏，固件开源，README 配了地图、导航、摩托车实装多张图。",
+    "url": "https://github.com/trungtranchplay/waydial-source",
+    "tags": [
+      "ESP32",
+      "导航",
+      "Waze",
+      "摩托车"
+    ],
+    "slug": "waydial-source",
+    "images": [
+      "/media/waydial-source/cover.jpg"
+    ]
+  },
+  {
+    "title": "Pico 插上联机线：和真 Game Boy 打宝可梦，还会预判几步",
+    "channel": "GITHUB",
+    "author": "minaru-C",
+    "time": "2026-12-26T03:55:01Z",
+    "desc": "一块 Raspberry Pi Pico 通过联机线和一代宝可梦真机对战、交换精灵，自带会往后想几步的 AI，仓里有对战/交换演示 GIF 和真机实拍。",
+    "url": "https://github.com/minaru-C/kanto-lab",
+    "tags": [
+      "Raspberry Pi Pico",
+      "Game Boy",
+      "AI",
+      "联机线"
+    ],
+    "slug": "kanto-lab",
+    "images": [
+      "/media/kanto-lab/cover.jpg"
+    ]
+  },
+  {
+    "title": "ESP32-S3 被抠出 1.84–2.79 GHz 软件电台：no_std Rust SDR 框架，OTA 实测全公开",
+    "channel": "GITHUB",
+    "author": "offlabelsilicon",
+    "time": "2026-12-26T00:59:21Z",
+    "desc": "裸机 no_std Rust SDR 框架：IQ DMA、128 位 PIE SIMD、硬 AES-128，DECT/Zigbee/BLE/雷达/实时频谱等 22 个独立固件示例，2.475 GHz 空口实测波形和基准数据全在 docs。默认只收不发，TX 要显式开。两天 23 星。",
+    "url": "https://github.com/offlabelsilicon/esp32-sdr-rs",
+    "tags": [
+      "ESP32-S3",
+      "SDR",
+      "Rust",
+      "射频"
+    ],
+    "slug": "esp32-sdr-rs",
+    "images": [
+      "/media/esp32-sdr-rs/cover.jpg"
+    ]
+  },
+  {
+    "title": "DeskNode：ESP32-S3 小屏挂桌边，CPU/GPU/磁盘/室温一眼看全",
+    "channel": "GITHUB",
+    "author": "nasbarok",
+    "time": "2026-12-24T16:19:59Z",
+    "desc": "Waveshare ESP32-S3 带 2.8 寸触摸屏，USB 连 Windows 侧 agent 显示 CPU/GPU/RAM/网络/磁盘和房间温度，兼顾环境氛围灯，浏览器直接刷固件，12-24 刚加了带悬臂和桌夹的 3D 打印外壳。",
+    "url": "https://github.com/nasbarok/desknode",
+    "tags": [
+      "ESP32-S3",
+      "桌面仪表",
+      "触摸屏",
+      "3D打印"
+    ],
+    "slug": "desknode",
+    "images": [
+      "/media/desknode/cover.jpg"
+    ]
+  },
+  {
     "title": "VTX-BOY：XIAO ESP32S3 攒低延迟 FPV 图传，数字 OSD 加 MP4 录像全套开源",
     "channel": "GITHUB",
     "author": "walkunaikera",
@@ -226,23 +352,6 @@
     "slug": "koyori-tts-nano",
     "images": [
       "/media/koyori-tts-nano.jpg"
-    ]
-  },
-  {
-    "title": "把 ESP32-S3 的射频前端拆开用：裸机 Rust 软件无线电，80 MS/s I/Q",
-    "channel": "GITHUB",
-    "author": "offlabelsilicon",
-    "time": "2026-12-26T00:59:21Z",
-    "desc": "绕过官方 Wi-Fi/蓝牙协议栈，用裸机 Rust 直接驱动 ESP32-S3 未公开文档的 IQ 基带 DMA、模拟基带滤波器和分数-N 射频合成器，最高 80 MS/s 复数采样，可软件定义解调 Zigbee/BLE/DECT 之外的自定义非 Wi-Fi 协议。默认编译为仅接收，发射路径要显式开启。17★，附实测基准文档。",
-    "url": "https://github.com/offlabelsilicon/esp32-sdr-rs",
-    "tags": [
-      "ESP32",
-      "SDR",
-      "Rust"
-    ],
-    "slug": "esp32-sdr-rs",
-    "images": [
-      "/media/esp32-sdr-rs.jpg"
     ]
   },
   {
@@ -487,23 +596,6 @@
     ]
   },
   {
-    "title": "复古瑞士 PTT 壁挂转盘电话，改成摘机才收音的本地语音助手",
-    "channel": "GITHUB",
-    "author": "drjazz2099",
-    "time": "2026-12-26T06:19:36Z",
-    "desc": "瑞士老式 PTT 胶木壁挂转盘电话（带一对铬合金机械铃）塞进 ESP32/Arduino 加树莓派上的 Rust 守护进程：摘机才供电收音、挂机即断（默认物理隐私），转盘 10PPS 脉冲拨快捷键——1 留语音备忘或自然语言提醒（自动排铃）、2 听每日简报、3 记任务、4 试铃、117 紧急事件状态；提醒到期或 POST /api/alert 触发时 H 桥以 20Hz 翻转极性敲响真铜铃，听筒走 USB 音频，Rust 本地 JSON 存储不依赖云，还带浏览器端整机模拟器可零硬件体验，MIT 协议带 CI",
-    "url": "https://github.com/drjazz2099/ptt-rotary-assistant",
-    "tags": [
-      "ESP32",
-      "语音助手",
-      "复古改造"
-    ],
-    "slug": "ptt-rotary-assistant",
-    "images": [
-      "/media/ptt-rotary-assistant/cover.jpg"
-    ]
-  },
-  {
     "title": "OZEX NEXUS：ESP32-S3 桌面互动伴侣，会瞪眼的独立小机器",
     "channel": "GITHUB",
     "author": "codebyzeroo-svg",
@@ -575,80 +667,6 @@
         "video-player"
       ],
       "homepage": null
-    }
-  },
-  {
-    "title": "Kanto Lab：七美元 Pico 2 W 当宝可梦对手，还能触发通信进化",
-    "channel": "GITHUB",
-    "author": "minaru-C",
-    "time": "2026-12-26T03:55:01Z",
-    "desc": "树莓派 Pico 2 W 插进 Game Boy 联机线就是对面训练家：每次出招前在芯片上推演最多 3000 局对战（蒙特卡洛树搜索，约 1 秒），不偷看你的按键和游戏随机数，模拟对战里对只看当前回合的 AI 胜率 69%-77%，难度四档可调；还能走正常交易流程传宝可梦，鬼斯通过去变耿鬼，不用第二台 Game Boy；真机 Game Boy Color 和 Analogue Pocket 都验证过，游戏卡带零改动",
-    "url": "https://github.com/minaru-C/kanto-lab",
-    "tags": [
-      "Raspberry Pi Pico",
-      "游戏",
-      "复古掌机"
-    ],
-    "slug": "kanto-lab",
-    "summary": "A $7 Raspberry Pi Pico 2 W that plays and trades with real Gen 1 Pokemon cartridges over the link cable, running Monte Carlo tree search (up to 3,000 simulated battles) on-chip with four difficulty levels; no cartridge or console modification.",
-    "images": [
-      "/media/kanto-lab/cover.jpg"
-    ],
-    "stats": {
-      "views": null,
-      "comments": null
-    },
-    "meta": null,
-    "siteTags": [],
-    "gh": {
-      "stars": 1,
-      "forks": 0,
-      "language": "Python",
-      "topics": [
-        "ai",
-        "game-boy",
-        "link-cable",
-        "micropython",
-        "pokemon",
-        "raspberry-pi-pico"
-      ],
-      "homepage": null
-    }
-  },
-  {
-    "title": "WayDial：ESP32-S3 小圆屏重绘 Waze 车载导航",
-    "channel": "GITHUB",
-    "author": "trungtranchplay",
-    "time": "2026-12-26T04:34:50Z",
-    "desc": "越南作者的车载小圆屏导航：安卓手机上的 Waze Mod 通过蓝牙 HLP/1 协议把车速、限速、转向和路牌推给 ESP32-S3（R8/16MB Flash），配套后台 App 拉取 GPS 和周边地图自绘成 16 色小图，GC9A01 1.28 寸圆屏把地图随车头方向旋转重绘，还能显示时间和音乐；浏览器直接刷固件的安装页 + 按芯片分级的兼容表（S2/P4/8266 明确不支持），文档相当细",
-    "url": "https://github.com/trungtranchplay/waydial-source",
-    "tags": [
-      "ESP32-S3",
-      "车载",
-      "显示"
-    ],
-    "slug": "waydial",
-    "summary": "A Vietnamese ESP32-S3 + GC9A01 1.28-inch round display dash unit that redraws Waze Mod map/turn/speed data over Bluetooth with an Android companion app; browser-based flashing and a detailed per-chip compatibility matrix.",
-    "images": [
-      "/media/waydial/cover.jpg"
-    ],
-    "stats": {
-      "views": null,
-      "comments": null
-    },
-    "meta": null,
-    "siteTags": [],
-    "gh": {
-      "stars": 2,
-      "forks": 0,
-      "language": "Rust",
-      "topics": [
-        "android",
-        "esp32",
-        "rust",
-        "waydial"
-      ],
-      "homepage": "https://trungtranchplay.github.io/waydial-web/"
     }
   },
   {
