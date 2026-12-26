@@ -1,5 +1,73 @@
 [
   {
+    "title": "宜家电子挂钟改公交到站牌：Pico 2 W 实时刷 Transperth 班次",
+    "channel": "GITHUB",
+    "author": "patrick-morrison",
+    "time": "2026-12-26T02:43:27Z",
+    "desc": "宜家 KORTLINJE 电子墨水挂钟塞进树莓派 Pico 2 W，屏幕实时显示珀斯 Transperth 910 线等班次还有几分钟到站，可选接入 Home Assistant。仓库带接线点位说明、改装照片和 pico 项目源码。",
+    "url": "https://github.com/patrick-morrison/transperth-clock-public",
+    "tags": [
+      "Raspberry Pi Pico",
+      "ePaper",
+      "IKEA改造"
+    ],
+    "slug": "transperth-ikea-clock",
+    "images": [
+      "/media/transperth-ikea-clock.jpg"
+    ]
+  },
+  {
+    "title": "16 键发光宏键盘：Pico 驱动，配桌面 App 和音乐灯效",
+    "channel": "GITHUB",
+    "author": "ConnorSawaya",
+    "time": "2026-12-26T01:08:51Z",
+    "desc": "树莓派 Pico 驱动的 16 键宏键盘：每键 RGB、快捷键映射，配 Mac/Windows 配置应用改键色和动作，音乐模式下外壳一圈灯带跟着节奏跑，3D 打印外壳文件一并给出。",
+    "url": "https://github.com/ConnorSawaya/pico-macropad",
+    "tags": [
+      "Raspberry Pi Pico",
+      "键盘",
+      "3D打印"
+    ],
+    "slug": "pico-macropad",
+    "images": [
+      "/media/pico-macropad.jpg"
+    ]
+  },
+  {
+    "title": "DECKY：把几十块的 ESP32 触摸小屏变成 PC 状态甲板",
+    "channel": "GITHUB",
+    "author": "crazyramirez",
+    "time": "2026-11-13T17:08:02Z",
+    "desc": "给 Guition JC1060P470C、JC4827W543、JC3248W535 等 ESP32 触摸屏写的一套固件：局域网内实时显示 PC 的 CPU/GPU/RAM 遥测、媒体控制、多城天气和加密行情，全程本地不连云，适配四款常见触摸屏板子。",
+    "url": "https://github.com/crazyramirez/DECKY-Firmware",
+    "tags": [
+      "ESP32",
+      "显示屏",
+      "桌面工具"
+    ],
+    "slug": "decky-esp32-deck",
+    "images": [
+      "/media/decky-esp32-deck.jpg"
+    ]
+  },
+  {
+    "title": "DOTTED：4096 颗 RGB LED 相框，手机网页直接传图",
+    "channel": "HACKADAY",
+    "author": "Arnova Sharma",
+    "time": "2026-12-24T00:00:00Z",
+    "desc": "两块 64×32 HUB75 面板拼成 64×64、共 4096 颗 RGB LED 的相框，Raspberry Pi Pico W 当大脑：手机开网页就能发照片、短视频、像素画、文字和时钟，断电后还记住最后一帧。项目页在 hackaday.io。",
+    "url": "https://hackaday.io/project/207925-dotted-a-smart-photo-frame-made-of-4-096-leds",
+    "tags": [
+      "LED矩阵",
+      "HUB75",
+      "Raspberry Pi Pico"
+    ],
+    "slug": "dotted-led-photo-frame",
+    "images": [
+      "/media/dotted-led-photo-frame.jpg"
+    ]
+  },
+  {
     "title": "CYD 杂牌黄屏体检工具，刷一次固件查型号、出硬件报告",
     "channel": "GITHUB",
     "author": "HenrysCat",
