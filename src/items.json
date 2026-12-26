@@ -1,5 +1,73 @@
 [
   {
+    "title": "口袋 Tailscale 出口站：RecoveryGateway 给 ESP32-S3 电视棒加 LCD 状态屏",
+    "channel": "GITHUB",
+    "author": "Mattboxx",
+    "time": "2026-12-24T20:17:35Z",
+    "desc": "202★ 的 RecoveryGateway：一块 ESP32-S3 电视棒当 Tailscale 出口节点，Telegram/ntfy 唤醒局域网机器、子网路由、给 IoT 续命。Paul O'Brien 的 PR 76 给带屏的电视棒加了 LCD 状态页：Home、Traffic、Tailnet、Health、Watched 一屏一块，推上带实拍图，固件从 PR 分支刷入即可。",
+    "url": "https://github.com/Mattboxx/RecoveryGateway",
+    "tags": [
+      "ESP32-S3",
+      "Tailscale",
+      "LCD"
+    ],
+    "slug": "recoverygateway-dongle-lcd",
+    "images": [
+      "/media/recoverygateway-dongle-lcd.jpg"
+    ]
+  },
+  {
+    "title": "给 Atari 2600 换芯：TIARA 从源头截走视频信号",
+    "channel": "HACKADAY",
+    "author": "Bryan Cockfield",
+    "time": "2026-12-26T12:00:00Z",
+    "desc": "2600 原机只出射频，接现代电视全靠转接堆叠。TheRetroChannel 的 TIARA 芯片直接焊在 TIA 上、从源头截走模拟视频：v1 高速缓冲偶有像素拖影，v2 换成边沿触发触发器重锁时序，输出干净得多。Hackaday 今天报道。",
+    "url": "https://hackaday.com/2026/12/26/improving-atari-video-output-by-several-decades/",
+    "tags": [
+      "Atari",
+      "Retro",
+      "Video"
+    ],
+    "slug": "atari-tiara-video",
+    "images": [
+      "/media/atari-tiara-video.jpg"
+    ]
+  },
+  {
+    "title": "1998 年的 Game Boy 给 Claude 按确认键：Wire Chat 把手柄变硬件 Buddy",
+    "channel": "BLOG",
+    "author": "James Brine",
+    "time": "2026-12-26T04:00:00Z",
+    "desc": "GBC 没蓝牙没 Wi-Fi，只有个联机口：Claude 桌面端 → 蓝牙 → ESP32-S3 → 联机电缆 → 掌机。屏上小家伙连着时干活、要权限时紧张，A 键同意 B 键拒绝，ROM 1.2 + 桥固件 1.3 已答过真实权限弹窗。协议来自 Anthropic 开源的 Hardware Buddy（anthropics/claude-desktop-buddy，2.7k★），Wire Chat 源码也已放出，博客带实机照片。",
+    "url": "https://jamesbrine.com.au/wire-chat-claude-hardware-buddy-game-boy-color/",
+    "tags": [
+      "Game Boy",
+      "ESP32-S3",
+      "Claude"
+    ],
+    "slug": "gbc-claude-buddy",
+    "images": [
+      "/media/gbc-claude-buddy.jpg"
+    ]
+  },
+  {
+    "title": "考勤第二版：rfid-attendance-pcb 把 ESP32 读卡器画成 99×99 两层板",
+    "channel": "GITHUB",
+    "author": "OnlyLej",
+    "time": "2026-12-26T07:37:32Z",
+    "desc": "菲律宾高中生的毕业式考勤板 v2：ESP32 DevKit 居中，RC522/SD 卡/OLED/蜂鸣器分区排布，DS3231 走时、1A 锂电充电、SW 拨码切换模式，KiCad 10 工程连 zip 一起开源，配套固件在 rfid-attendance-esp。两层 99×99mm，直接可下单打样。",
+    "url": "https://github.com/OnlyLej/rfid-attendance-pcb",
+    "tags": [
+      "PCB",
+      "KiCad",
+      "RFID"
+    ],
+    "slug": "rfid-attendance-pcb",
+    "images": [
+      "/media/rfid-attendance-pcb.jpg"
+    ]
+  },
+  {
     "title": "三百块的 ESP32-C3 也能离线说话了：Koyori-TTS Nano 合入无 FPU 支持",
     "channel": "GITHUB",
     "author": "yossy79",
