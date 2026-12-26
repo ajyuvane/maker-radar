@@ -1,5 +1,56 @@
 [
   {
+    "title": "复古瑞士 PTT 壁挂转盘电话，改成摘机才收音的本地语音助手",
+    "channel": "GITHUB",
+    "author": "drjazz2099",
+    "time": "2026-12-26T06:19:36Z",
+    "desc": "瑞士老式 PTT 胶木壁挂转盘电话（带一对铬合金机械铃）塞进 ESP32/Arduino 加树莓派上的 Rust 守护进程：摘机才供电收音、挂机即断（默认物理隐私），转盘 10PPS 脉冲拨快捷键——1 留语音备忘或自然语言提醒（自动排铃）、2 听每日简报、3 记任务、4 试铃、117 紧急事件状态；提醒到期或 POST /api/alert 触发时 H 桥以 20Hz 翻转极性敲响真铜铃，听筒走 USB 音频，Rust 本地 JSON 存储不依赖云，还带浏览器端整机模拟器可零硬件体验，MIT 协议带 CI",
+    "url": "https://github.com/drjazz2099/ptt-rotary-assistant",
+    "tags": [
+      "ESP32",
+      "语音助手",
+      "复古改造"
+    ],
+    "slug": "ptt-rotary-assistant",
+    "images": [
+      "/media/ptt-rotary-assistant/cover.jpg"
+    ]
+  },
+  {
+    "title": "OZEX NEXUS：ESP32-S3 桌面互动伴侣，会瞪眼的独立小机器",
+    "channel": "GITHUB",
+    "author": "codebyzeroo-svg",
+    "time": "2026-12-26T06:17:50Z",
+    "desc": "ESP32-S3 桌面互动伴侣：小屏跑表情动画（会瞪眼、有情绪的眼睛），可独立运行也能 Wi-Fi/蓝牙连线，配 Python PC bridge 把电脑侧事件推给设备组成可扩展互动生态；README 有全套装机实拍照和分模块说明，固件加 Python 桥接器都能自己复刻，作者 TikTok 有演示视频",
+    "url": "https://github.com/codebyzeroo-svg/ozex-nexus",
+    "tags": [
+      "ESP32-S3",
+      "桌面伴侣",
+      "显示"
+    ],
+    "slug": "ozex-nexus",
+    "images": [
+      "/media/ozex-nexus/cover.jpg"
+    ]
+  },
+  {
+    "title": "椰椰杯视觉循迹小车：K230 找线、STM32F407 跑差速，KiCad 载板和 Webots 仿真全套",
+    "channel": "GITHUB",
+    "author": "lqx6688",
+    "time": "2026-12-26T05:00:43Z",
+    "desc": "深圳大学椰奶队椰椰杯参赛小车全套开源：K230 跑视觉循迹（赛道边线与弯道识别叠加画面可查）、STM32F407 差速控制底盘、CI-03T1 蓝牙遥控加 ST7789 屏显，KiCad 画的 PCB 载板统一安装摄像头/主控/驱动板，Webots 五弯赛道仿真带圈速历史曲线，docs/report 按章节给出系统架构、几何标定与软件流程图，适合当视觉循迹小车的参考底盘",
+    "url": "https://github.com/lqx6688/SZU2026-YeYeCup",
+    "tags": [
+      "STM32",
+      "视觉小车",
+      "PCB"
+    ],
+    "slug": "szu2026-yeyecup",
+    "images": [
+      "/media/szu2026-yeyecup/cover.jpg"
+    ]
+  },
+  {
     "title": "ELV1：让 ESP32-S3 纯软件稳放 24 帧电影的自制编解码器",
     "channel": "GITHUB",
     "author": "emresurucu",
