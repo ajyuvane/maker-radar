@@ -2995,5 +2995,81 @@
     },
     "meta": null,
     "siteTags": []
+  },
+  {
+    "title": "Zircon：Robomov 倒闭后全开源的足球机器人主板",
+    "channel": "GITHUB",
+    "author": "Clamepending",
+    "time": "2026-12-27T04:13:06Z",
+    "desc": "足球机器人控制器整套开源：Teensy 4.1 拖三个电机，八个红外找球、三路灰度循线，KiCad 源文件、嘉立创 Gerber/BOM/CPL 和固件全给齐，五块板 95 美元直接下单。",
+    "url": "https://github.com/Clamepending/zircon-hardware",
+    "tags": [
+      "PCB",
+      "机器人",
+      "Teensy",
+      "开源硬件"
+    ],
+    "slug": "zircon-hardware",
+    "images": [
+      "/media/controller-angle.jpg"
+    ],
+    "cover": "/media/controller-angle.jpg"
+  },
+  {
+    "title": "桌面 VFD 荧光屏终端：PCB、外壳、固件全开源，人焊硬件 AI 写码",
+    "channel": "GITHUB",
+    "author": "DfFreee",
+    "time": "2026-12-27T03:35:08Z",
+    "desc": "桌上放一台 505nm 蓝绿荧光屏小终端：平时当时钟天气站，听歌同步双语歌词和 32 段频谱，还能看电脑性能曲线；GP1247AI 驱动板加双层亚克力外壳，照图文复刻指南打板就能做。",
+    "url": "https://github.com/DfFreee/ESP32-VFD-Terminal",
+    "tags": [
+      "ESP32",
+      "显示",
+      "VFD",
+      "桌面终端"
+    ],
+    "slug": "esp32-vfd-terminal",
+    "images": [
+      "/media/enclosure_preview_sheet.jpg"
+    ],
+    "cover": "/media/enclosure_preview_sheet.jpg"
+  },
+  {
+    "title": "esp32-thinks：SenseCAP Watcher 变身多模型语音 Muse",
+    "channel": "GITHUB",
+    "author": "raullenchai",
+    "time": "2026-10-12T23:47:40Z",
+    "desc": "一块 ESP32 就能当能说话的桌面语音助手：唤醒词或旋钮触发，STT、聊天、TTS 三个端点随便换脑，边生成边往外说，基于官方 muse-gadget-sdk，263 星。",
+    "url": "https://github.com/raullenchai/esp32-thinks",
+    "tags": [
+      "ESP32",
+      "AI 语音",
+      "语音助手",
+      "Muse"
+    ],
+    "slug": "esp32-thinks",
+    "images": [
+      "/media/ee7031ee-0ad3-4559-ad28-30c26c858a9c.jpg"
+    ],
+    "cover": "/media/ee7031ee-0ad3-4559-ad28-30c26c858a9c.jpg"
+  },
+  {
+    "title": "ESP32-C6 桌宠：Waveshare 触摸 AMOLED 小屏养一只电子宠物",
+    "channel": "GITHUB",
+    "author": "theroadw",
+    "time": "2026-12-27T01:47:49Z",
+    "desc": "给 Waveshare ESP32-C6-Touch-AMOLED-2.16 小屏养只桌宠：32 种眼神表情、七种心情行为，触摸和陀螺仪都有交互，翻面即睡，刷固件就能复刻。",
+    "url": "https://github.com/theroadw/ESP32-C6-PET",
+    "tags": [
+      "ESP32",
+      "桌宠",
+      "AMOLED",
+      "固件"
+    ],
+    "slug": "esp32-c6-pet",
+    "images": [
+      "/media/Eyes.jpg"
+    ],
+    "cover": "/media/Eyes.jpg"
   }
 ]
