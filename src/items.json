@@ -1,5 +1,68 @@
 [
   {
+    "title": "Round Gauge：出风口旁的圆屏车表，16 种表盘加离线地图",
+    "channel": "GITHUB",
+    "author": "zhengnanli",
+    "time": "2026-12-26T23:40:03Z",
+    "desc": "Waveshare ESP32-S3-Touch-AMOLED-1.75（466×466 圆屏）做的车载仪表：蓝牙 LE 接 OBD 适配器读实时车况（车速/转速/增压/胎压/G 值，胎压低压会告警），滑动切换 16 种表盘；SD 卡装 PMTiles 离线 OpenStreetMap 地图（北加州 227MB，附生成脚本），谷歌导航的下一个转向由安卓 app 蓝牙补充；LVGL 9.4 + ESP-IDF 6.1，模拟器 20fps、真机 14–17fps。首图是 3D 渲染合成自绘屏幕画面，作者在 README 里写明了。",
+    "url": "https://github.com/zhengnanli/round-gauge",
+    "tags": [
+      "ESP32-S3",
+      "AMOLED",
+      "OBD-II",
+      "导航",
+      "圆屏",
+      "汽车电子"
+    ],
+    "slug": "round-gauge",
+    "summary": "A round dash gauge on a Waveshare ESP32-S3 AMOLED: 16 swappable faces, live BLE OBD data, offline PMTiles maps from SD, and turn hints from an Android app.",
+    "images": [
+      "/media/round-gauge/cover.jpg"
+    ],
+    "gh": {
+      "stars": 1,
+      "forks": 0,
+      "language": "C",
+      "topics": [
+        "car-gauge",
+        "esp32-s3",
+        "lvgl",
+        "obd2",
+        "openstreetmap",
+        "pmtiles"
+      ],
+      "homepage": null,
+      "branch": "main"
+    }
+  },
+  {
+    "title": "Arduino Nano 电子琴：七键弹奏、SD 卡放歌、还能录放",
+    "channel": "GITHUB",
+    "author": "shrihari-snk16",
+    "time": "2026-12-26T05:40:15Z",
+    "desc": "ENTC 学期三 PBL 学生作品：Arduino Nano（ATmega328P）带七个按键弹 C–B 七音，DFPlayer Mini 放 SD 卡预存曲目，还能录下你弹的序列再回放；16×2 I2C LCD 菜单、无源蜂鸣器、4Ω 3W 喇叭，BOM 和接线齐全，仓库里有 12.4MB 真机演示视频。",
+    "url": "https://github.com/shrihari-snk16/Smart-Arduino-Piano-Keyboard",
+    "tags": [
+      "Arduino",
+      "音频",
+      "DIY",
+      "教程"
+    ],
+    "slug": "arduino-piano-keyboard",
+    "summary": "An Arduino Nano (ATmega328P) piano keyboard with 7 keys, DFPlayer Mini SD playback, and record-and-replay, built as a semester PBL project.",
+    "images": [
+      "/media/arduino-piano-keyboard/cover.jpg"
+    ],
+    "gh": {
+      "stars": 1,
+      "forks": 0,
+      "language": null,
+      "topics": [],
+      "homepage": null,
+      "branch": "main"
+    }
+  },
+  {
     "title": "IoT Radar：舵机扫场加毫米波，ESP32-S3 和树莓派联手看家",
     "channel": "GITHUB",
     "author": "rhdmsrb",
