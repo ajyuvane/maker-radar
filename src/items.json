@@ -3832,5 +3832,73 @@
       "星火计划2023"
     ],
     "gh": null
+  },
+  {
+    "title": "掌上电子小猫 Catode32：ESP32 手搓的拓麻歌子，几十个小游戏还会两台无线串门",
+    "channel": "GITHUB",
+    "author": "moonbench",
+    "time": "2026-02-07T14:26:31Z",
+    "desc": "SSD1306 小屏上跑的虚拟宠物掌机：Rust 写的固件，带行为/状态系统、动态天气、几十个小游戏、赚金币逛商店，全套 1-bit 像素画作者纯手绘；最妙的是两台机器凑近能无线「串门」玩 playdate。143★ 老仓今天被 X 热传，wiki 有完整组装教程，照着拼就行。",
+    "url": "https://github.com/moonbench/catode32",
+    "tags": [
+      "电子宠物",
+      "ESP32",
+      "Rust",
+      "掌机",
+      "拓麻歌子"
+    ],
+    "slug": "catode32",
+    "summary": "A Rust virtual-pet handheld for ESP32 on a SSD1306 OLED: stat tracking, dynamic weather, dozens of minigames, a store economy and wireless playdates between two devices, with hand-drawn 1-bit pixel art and a full build wiki.",
+    "images": [
+      "/media/catode32/cover.jpg"
+    ],
+    "gh": {
+      "stars": 143,
+      "forks": 21,
+      "language": "Rust",
+      "topics": [
+        "esp32",
+        "rust",
+        "tamagotchi",
+        "virtual-pet",
+        "ssd1306"
+      ],
+      "homepage": "https://moonbench.xyz/projects/catode32-introduction/",
+      "branch": "master"
+    }
+  },
+  {
+    "title": "米粒级日语 TTS：ESP32-S3 单芯片说话，52KB flash 就够，不要系统不要云",
+    "channel": "GITHUB",
+    "author": "kyoro353",
+    "time": "2026-12-27T07:12:26Z",
+    "desc": "把超小日语语音合成 kome-tts 移植到 ESP32-S3/P4：最小配置 flash 52KB / RAM 59KB 不要 PSRAM；汉字假名混排整句也只要 flash 326KB / RAM 89KB，还跑出实时 2-3 倍的合成速度。I2S 直推 MAX98357A 小功放，Arduino 和 ESP-IDF 都有接口，仓库带基准测试、架构文档和移植记录；今天建仓即发推，演示视频里开发板直接开口说话。",
+    "url": "https://github.com/kyoro/kome-tts-esp32",
+    "tags": [
+      "TTS",
+      "语音合成",
+      "ESP32-S3",
+      "ESP32-P4",
+      "日语"
+    ],
+    "slug": "kome-tts-esp32",
+    "summary": "A C++ port of kome-tts that speaks Japanese entirely on an ESP32-S3/P4: 52KB flash / 59KB RAM minimum, kanji-kana sentences at 2-3x realtime, I2S audio out, Arduino and ESP-IDF support.",
+    "images": [
+      "/media/kome-tts-esp32/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "topics": [
+        "esp32-s3",
+        "esp32-p4",
+        "tts",
+        "japanese",
+        "arduino"
+      ],
+      "homepage": null,
+      "branch": "main"
+    }
   }
 ]
