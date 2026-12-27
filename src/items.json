@@ -1,5 +1,73 @@
 [
   {
+    "title": "DaaCoo：ESP32-S3 跑实时语音 AI，100+ 模型随便换，$3 板子就能开口说话",
+    "channel": "GITHUB",
+    "author": "deepopen-com",
+    "time": "2026-12-27T10:35:14Z",
+    "desc": "ESP32-S3 上的实时语音 AI 助手方案：Opus 12kbps 低码率走安全 WebSocket，边缘函数桥接 OpenAI/Gemini/Grok/ElevenLabs/Hume 等 100+ STT/LLM/TTS 模型，免 PSRAM、整机成本 $3-5，OTA/配网/多设备管理齐全，OpenAI Cookbook 官方收录。固件 PlatformIO/Arduino 全开源，不想焊也有 $12 成品件。",
+    "url": "https://github.com/deepopen-com/daacoo",
+    "tags": [
+      "ESP32",
+      "语音 AI",
+      "OpenAI",
+      "Voice Assistant",
+      "WebSocket"
+    ],
+    "slug": "daacoo",
+    "summary": "Realtime voice AI on a $3 ESP32-S3: Opus 12kbps over secure WebSockets, 100+ STT/LLM/TTS models via edge functions, no PSRAM needed, full Arduino/PlatformIO firmware open source and featured in the OpenAI Cookbook.",
+    "images": [
+      "/media/daacoo/cover.jpg"
+    ],
+    "gh": {
+      "stars": 114,
+      "forks": 0,
+      "language": "TypeScript",
+      "topics": [],
+      "homepage": "https://daacoo.com",
+      "branch": "main"
+    }
+  },
+  {
+    "title": "espnow2mqtt：电池 ESP32 设备不上 Wi-Fi，ESP-NOW 一跳进 Home Assistant",
+    "channel": "GITHUB",
+    "author": "shakogegia",
+    "time": "2026-12-27T14:57:46Z",
+    "desc": "电池供电的 ESP32 按钮/传感器设备用 ESP-NOW 直连一个小桥接器，桥接器转 MQTT 进 Home Assistant：设备端无 IP、不存 Wi-Fi 密码、不联网，省电又安全。固件 ESP-IDF 全套开源，配 3D 打印外壳、配对流程和 HA 自定义组件（HACS），文档站齐全，作者今天刚发文开源。",
+    "url": "https://github.com/shakogegia/espnow2mqtt",
+    "tags": [
+      "ESP32",
+      "ESP-NOW",
+      "Home Assistant",
+      "MQTT",
+      "智能家居"
+    ],
+    "slug": "espnow2mqtt",
+    "summary": "A battery-friendly ESP-NOW to MQTT bridge for Home Assistant: ESP32 remotes and sensors skip Wi-Fi entirely, the bridge converts ESP-NOW to MQTT, firmware, enclosure and HACS custom component all open source.",
+    "images": [
+      "/media/espnow2mqtt/cover.jpg"
+    ],
+    "gh": {
+      "stars": 1,
+      "forks": 0,
+      "language": "C++",
+      "topics": [
+        "arduino-library",
+        "esp-now",
+        "esp32-arduino",
+        "esphome",
+        "esphome-component",
+        "home-assistant",
+        "home-automation",
+        "iot",
+        "low-power",
+        "mqtt",
+        "platformio"
+      ],
+      "homepage": "https://shakogegia.github.io/espnow2mqtt/",
+      "branch": "main"
+    }
+  },
+  {
     "title": "SL2.1A 四口 USB Hub：Type-C 进 4 路 USB-A，Gerber 照单打样就成",
     "channel": "GITHUB",
     "author": "Z-orwy",
