@@ -4883,5 +4883,73 @@
       "homepage": "https://geo-tp.github.io/ESP32-Bit-Pirate/",
       "branch": "main"
     }
+  },
+  {
+    "title": "Arc Lighter：把 Zippo 双电弧打火机改成蓝牙音箱，电弧自己会唱歌",
+    "channel": "GITHUB",
+    "author": "pythonlearner1025",
+    "time": "2026-12-27T21:51:47Z",
+    "desc": "把 Zippo 双电弧打火机的原装控制芯片换成 ESP32 Feather V2：15,625Hz PWM 驱动两路升压线圈，电弧脉冲宽度跟着音乐走，弧温热膨胀就是声源，两个电弧各出一个声道；不连手机时照常是个打火机。实拍照片、11 分钟讲解视频带字幕、3D 打印外壳 STL（迭代到 v7）、接线说明与安全须知齐。",
+    "url": "https://github.com/pythonlearner1025/arc_lighter",
+    "tags": [
+      "ESP32",
+      "音频",
+      "等离子扬声器",
+      "3D打印",
+      "DIY"
+    ],
+    "slug": "arc-lighter",
+    "summary": "2026-12-27 建仓当天即有完整实拍与讲解视频。声音原理是电弧脉冲宽度调制（28% 静息、14–45% 摆动），升压线圈瞬时上千伏；作者明确警告 USB 供电时禁触发电弧，且同款打火机板子走线有差异，动手前要先量自己的板。docs/photos 全程实拍，case/print 有打印件。",
+    "images": [
+      "/media/arc-lighter/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "topics": [],
+      "homepage": "",
+      "branch": "main"
+    }
+  },
+  {
+    "title": "Beowulf：给宝峰 UV-5RM 刷开源固件，输个邮编全美电台自己进机",
+    "channel": "GITHUB",
+    "author": "KaraZajac",
+    "time": "2026-12-27T22:08:37Z",
+    "desc": "业余无线电固件把 10,266 个中继台、5,078 个机场、1,031 个气象电台、21,445 个 FM 广播台压进 0.6MB，按位置排序直接躺在对讲机里，不用电脑不用网；机上屏幕能看附近台、谁在讲话、NOAA 气象台。Rust 写的，文档站+拆机标注图+烧录焊盘图全齐。",
+    "url": "https://github.com/KaraZajac/Beowulf",
+    "tags": [
+      "对讲机",
+      "业余无线电",
+      "固件",
+      "Rust",
+      "离线"
+    ],
+    "slug": "beowulf-uv5rm",
+    "summary": "2026-12-27 建仓，Rust 编写，配套文档站 beowulf.karazajac.io。拆机指南连电池螺丝位置、喇叭线焊死要像翻书一样开壳、五个烧录焊盘的顺序猜测（错了就交换）都写了；实拍图带 Sony ZV-1 相机 EXIF。覆盖 FRS/GMRS/业余中继/航空/NOAA 气象/FM，全程离线。0★ 新仓但文档成熟度远超热度。",
+    "images": [
+      "/media/beowulf-uv5rm/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Rust",
+      "topics": [
+        "amateur-radio",
+        "baofeng",
+        "embedded",
+        "firmware",
+        "frs",
+        "gmrs",
+        "ham-radio",
+        "noaa-weather-radio",
+        "rust",
+        "two-way-radio",
+        "uv-5rm"
+      ],
+      "homepage": "https://beowulf.karazajac.io",
+      "branch": "main"
+    }
   }
 ]
