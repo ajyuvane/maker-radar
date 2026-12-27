@@ -81,6 +81,40 @@
     }
   },
   {
+    "title": "STM32 同步升压 5V→12V 24W：Nucleo 闭环控制，洞洞板实测 86% 效率",
+    "channel": "GITHUB",
+    "author": "musacetiner",
+    "time": "2026-12-27T18:18:18Z",
+    "desc": "毕业后的功率电子练手作：STM32F303 Nucleo 经 IR2110 驱动双 IRFZ44N 做 100kHz 同步升压，闭环稳压 12V 带载实测，示波器波形、损耗拆解（寄生电阻算到 50mΩ 级）和 86±2% 实测效率全公开，报告/PLECS 仿真/固件/原理图/照片分目录齐备。",
+    "url": "https://github.com/musacetiner/stm32-synchronous-boost",
+    "tags": [
+      "STM32",
+      "电源",
+      "升压变换器",
+      "功率电子",
+      "实测"
+    ],
+    "slug": "stm32-synchronous-boost",
+    "summary": "2026-12-27 建仓，GitHub 搜索首见收录。实物是洞洞板原型，实测 13.6W 下效率 86±2%，比 PLECS 仿真的 95.5% 低的原因作者按串联电阻拆清楚了；想吃满效率要打正经 PCB 短宽铜皮。",
+    "images": [
+      "/media/stm32-synchronous-boost/cover.jpg"
+    ],
+    "gh": {
+      "stars": 1,
+      "forks": 0,
+      "language": "C",
+      "topics": [
+        "boost-converter",
+        "embedded",
+        "plecs",
+        "powerelectronics",
+        "stm32"
+      ],
+      "homepage": "",
+      "branch": "main"
+    }
+  },
+  {
     "title": "树莓派+Arduino 自制 3×3 采样机：手打节奏的 16 步音序器，代码和 STL 全开源",
     "channel": "GITHUB",
     "author": "seryio2004",
@@ -104,6 +138,34 @@
       "language": "C",
       "topics": [],
       "homepage": null,
+      "branch": "main"
+    }
+  },
+  {
+    "title": "会芬兰语聊天的暴躁机器人脑袋：树莓派 4 当脑子，眼睛跟人转、牙齿随说话发光",
+    "channel": "GITHUB",
+    "author": "Juhix83",
+    "time": "2026-12-27T20:29:10Z",
+    "desc": "3D 打印头壳里塞树莓派 4：双 GC9A01 圆屏当眼睛跟人转、兼报时钟天气，8 颗 WS2812B 当牙齿随语音闪烁，唤醒词「Kouhia」本机识别，接 Claude 答问题查天气讲笑话，还能认人认猫认狗；零件全是常见货（PAM8403+USB 麦+HC-SR501），README 有完整接线表和 config.txt 补丁。",
+    "url": "https://github.com/Juhix83/kouhia-puhuva-paa",
+    "tags": [
+      "树莓派",
+      "语音助手",
+      "机器人",
+      "3D打印",
+      "WS2812B"
+    ],
+    "slug": "kouhia-puhuva-paa",
+    "summary": "2026-12-27 建仓，GitHub 搜索首见收录。只说芬兰语，换语言要改提示词/语音/识别和唤醒词模型；摄像头选配（PS Eye），没摄像头眼睛不跟人转也不认猫狗；HA 集成可选。",
+    "images": [
+      "/media/kouhia-puhuva-paa/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "topics": [],
+      "homepage": "",
       "branch": "main"
     }
   },
@@ -4777,6 +4839,48 @@
         "ws2812b"
       ],
       "homepage": "https://www.emgi.it/2026/08/01/zucca-halloween-stregata-led-esp8266/",
+      "branch": "main"
+    }
+  },
+  {
+    "title": "ESP32 Bus Pirate：一块 ESP32-S3 顶一抽屉调试工具，24 种协议网页 CLI 直接敲",
+    "channel": "GITHUB",
+    "author": "geo-tp",
+    "time": "2026-12-27T22:00:03Z",
+    "desc": "开源固件把 ESP32-S3 变成多协议调试器：I2C 扫描读 EEPROM、SPI 读 Flash、UART 自动抓波特率、JTAG 找引脚、CAN 嗅探收发、红外万能遥控、蓝牙/Wi-Fi/Sub-GHz/RFID 全都沾，串口或网页 CLI 操作，网页一键刷固件；MIT，6638★。",
+    "url": "https://github.com/geo-tp/ESP32-Bit-Pirate",
+    "tags": [
+      "ESP32-S3",
+      "调试工具",
+      "固件",
+      "硬件调试",
+      "开源硬件"
+    ],
+    "slug": "esp32-bit-pirate",
+    "summary": "2025-07 建仓的成熟项目，被中文科技号 xiaoanlab 推荐首见收录。main 分支是老 Arduino 核心的存档版，新开发在 pioarduino 分支；只认 ESP32-S3 且闪存至少 4MB，RFID/Sub-GHz 要外接模块；配套脚本仓 ESP32-Bus-Pirate-Scripts 有现成脚本合集。",
+    "images": [
+      "/media/esp32-bit-pirate/cover.jpg"
+    ],
+    "gh": {
+      "stars": 6638,
+      "forks": 577,
+      "language": "C++",
+      "topics": [
+        "arduino",
+        "bluetooth",
+        "can-bus",
+        "debugging",
+        "esp32",
+        "hardware-hacking",
+        "i2c",
+        "jtag",
+        "rfid",
+        "spi",
+        "subghz",
+        "uart",
+        "wifi"
+      ],
+      "homepage": "https://geo-tp.github.io/ESP32-Bit-Pirate/",
       "branch": "main"
     }
   }
