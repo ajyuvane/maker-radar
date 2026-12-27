@@ -1,5 +1,94 @@
 [
   {
+    "title": "HAPanel：四寸 ESP32 触摸屏变 Home Assistant 墙面板，浏览器一键刷",
+    "channel": "GITHUB",
+    "author": "hudsonbrendon",
+    "time": "2026-12-27T05:52:06Z",
+    "desc": "把几十块的 4 寸 ESP32-S3 触摸屏变成 HA 墙面板：浏览器直接刷固件，HA 里装好配套插件后首屏按家里分区自动生成，灯光/空调/能耗/安防开箱即点；布局在 HA 网页里拖拽改、实时下发到屏，夜间自动调暗、无人休息显示大时钟；免 YAML 免 MQTT，仓库带全套真机界面截图和安装页。",
+    "url": "https://github.com/hudsonbrendon/hapanel",
+    "tags": [
+      "Home Assistant",
+      "ESP32-S3",
+      "墙面板",
+      "触摸屏"
+    ],
+    "slug": "hapanel",
+    "summary": "Flash a cheap 4-inch ESP32-S3 touch screen into a Home Assistant wall panel from the browser: screens auto-built per HA area, drag-and-drop editing in HA, no YAML or MQTT.",
+    "images": [
+      "/media/hapanel/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "topics": [
+        "dashboard",
+        "esp32",
+        "esp32-s3",
+        "home-assistant",
+        "smart-home",
+        "touchscreen",
+        "wall-panel"
+      ],
+      "homepage": "https://hudsonbrendon.github.io/hapanel/",
+      "branch": "main"
+    }
+  },
+  {
+    "title": "大肥鱼 PCB 挂件：不焊一个元件的艺术钥匙扣，免费券 0 元复刻",
+    "channel": "GITHUB",
+    "author": "LJ3456",
+    "time": "2026-12-27T05:50:44Z",
+    "desc": "无源 PCB 艺术板：异形板框+蓝色阻焊+金色露铜+白色丝印还原 Q 版「大肥鱼」，顶部 2.8mm 挂孔穿绳即成钥匙扣或包挂；嘉立创 EDA 专业版工程和拼板文件全开源，46×60.3mm 2 层板参数表直接可下单，用每月免费打样券 0 元复刻，README 有 5 连板实物照。",
+    "url": "https://github.com/LJ3456/dayufish-pcb-keychain",
+    "tags": [
+      "PCB艺术",
+      "嘉立创",
+      "挂件",
+      "无源板"
+    ],
+    "slug": "dayufish-pcb-keychain",
+    "summary": "A passive PCB art keychain shaped like a cartoon fish: blue solder mask + exposed copper + silkscreen, JLCEDA Pro project included, free to fabricate with JLCPCB monthly coupons.",
+    "images": [
+      "/media/dayufish-pcb-keychain/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": null,
+      "topics": [],
+      "homepage": null,
+      "branch": "main"
+    }
+  },
+  {
+    "title": "OpenWatch：Waveshare 圆屏手表板刷成现成手表系统，12 表盘+小游戏",
+    "channel": "GITHUB",
+    "author": "0attttt",
+    "time": "2026-12-27T05:50:03Z",
+    "desc": "给 Waveshare ESP32-S3-Touch-AMOLED-2.06（410×502 圆角 AMOLED）写的开源手表 OS：纯 C11+LVGL v9（ESP-IDF 5.5+），12 个表盘长按换、蜂窝式应用启动器、日历/计步（QMI8658）/闹钟震动/倒计时秒表，也能作 Omni OS 应用拖进 /APPS；买板即刷即用，四角安全区按硬件实测 R≈78px 留白，README 全是屏幕实拍截图。",
+    "url": "https://github.com/0attttt/esp32-OpenWatch",
+    "tags": [
+      "ESP32-S3",
+      "AMOLED",
+      "手表",
+      "LVGL"
+    ],
+    "slug": "esp32-openwatch",
+    "summary": "Ready-to-flash open-source watch OS in C11+LVGL9 for the Waveshare ESP32-S3-Touch-AMOLED-2.06: 12 watchfaces, honeycomb launcher, step counter, alarms, curved-corner safe zone engineered.",
+    "images": [
+      "/media/esp32-openwatch/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C",
+      "topics": [],
+      "homepage": null,
+      "branch": "main"
+    }
+  },
+  {
     "title": "hg6：六管辉光钟逆向出固件，原厂界面换成自己的时间源",
     "channel": "GITHUB",
     "author": "LightNetAI",
@@ -21,6 +110,33 @@
       "stars": 0,
       "forks": 0,
       "language": "C++",
+      "topics": [],
+      "homepage": null,
+      "branch": "main"
+    }
+  },
+  {
+    "title": "GBC 灯板：Girls Band Cry 五人做成沉金彩印 PCB 角色卡",
+    "channel": "GITHUB",
+    "author": "MFHRY",
+    "time": "2026-12-27T05:10:37Z",
+    "desc": "TOGENASHI TOGEARI（Girls Band Cry）五位角色做成 100×60mm 双面 PCB 艺术卡：ENIG 沉金+彩色丝印，圆角 R4mm 1.6mm FR4，每块板的 8K 渲染图和嘉立创 EDA 专业版在线工程全部公开，照参数表可直接下单打样。",
+    "url": "https://github.com/MFHRY/togenashi-togeari-pcb-cards",
+    "tags": [
+      "PCB艺术",
+      "角色卡",
+      "沉金",
+      "嘉立创EDA"
+    ],
+    "slug": "togenashi-togeari-pcb-cards",
+    "summary": "Five Girls Band Cry characters as 100x60mm ENIG + color-silkscreen PCB art cards, with 8K renders and open EasyEDA Pro projects for each board.",
+    "images": [
+      "/media/togenashi-togeari-pcb-cards/cover.jpg"
+    ],
+    "gh": {
+      "stars": 1,
+      "forks": 0,
+      "language": null,
       "topics": [],
       "homepage": null,
       "branch": "main"
@@ -79,6 +195,33 @@
     "meta": null,
     "siteTags": [],
     "gh": null
+  },
+  {
+    "title": "和弦控制器：七个键弹七个和弦，PCB、外壳、固件全开源",
+    "channel": "GITHUB",
+    "author": "vals",
+    "time": "2026-12-27T04:39:34Z",
+    "desc": "基于 Seeed XIAO nRF52840 Plus 的 MIDI 和弦控制器：七个键对应所选调式的七个和弦，另有四键切换、自带 looper，3.5mm/USB/蓝牙三路出 MIDI；KiCad rev0.3 板带 JLCPCB BOM/CPL 和 Gerber，3D 打印外壳键帽、逐图装配指南、零件清单带价全齐，第一版两处翻车（编码器飞线、电池供电）老实写在 build-notes，README 有成品实拍。",
+    "url": "https://github.com/vals/chord-controller",
+    "tags": [
+      "MIDI",
+      "音乐设备",
+      "XIAO",
+      "KiCad"
+    ],
+    "slug": "chord-controller",
+    "summary": "A small chord-playing MIDI controller on XIAO nRF52840: KiCad rev0.3 board with JLCPCB files, printed case and keycaps, step-by-step assembly guide and honest build notes.",
+    "images": [
+      "/media/chord-controller/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "topics": [],
+      "homepage": null,
+      "branch": "main"
+    }
   },
   {
     "title": "哈罗语音卫星：万代眼睛模型改 Home Assistant 音箱，唤醒词不出机身",
@@ -467,6 +610,33 @@
         "obdii",
         "st7789"
       ],
+      "homepage": null,
+      "branch": "main"
+    }
+  },
+  {
+    "title": "h0neyb0t：树莓派 5 滑出式 1U 机架壳，连 Pi 一起抽出不拆螺丝",
+    "channel": "GITHUB",
+    "author": "cr00ster",
+    "time": "2026-12-27T00:52:52Z",
+    "desc": "给 10 寸 Tecmojo 1U SBC 架子做的树莓派 5 滑出式外壳：拉出面框连 Pi 和转接板一起抽出，弹簧臂夹持架子导轨，前面板 249×43mm 露出 USB-C/HDMI/网口+四路 USB-A；STL、Bambu Studio 三板打印工程（含 AMS 条纹版）、装配说明和「先打量规做 fit-check 再装机」流程全套开源，README 带组装分层图。",
+    "url": "https://github.com/cr00ster/h0neyb0t-pi5",
+    "tags": [
+      "树莓派5",
+      "3D打印",
+      "机架",
+      "外壳"
+    ],
+    "slug": "h0neyb0t-pi5",
+    "summary": "A 1U slide-out rack case for Raspberry Pi 5 on the Tecmojo shelf: spring-arm sled pulls out with the Pi, STL files, Bambu Studio 3MF project and a print-gauge-first fit check guide.",
+    "images": [
+      "/media/h0neyb0t-pi5/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "topics": [],
       "homepage": null,
       "branch": "main"
     }
@@ -3011,6 +3181,45 @@
     "images": [
       "/media/cyd-diagnostic-tool.jpg"
     ]
+  },
+  {
+    "title": "复古航空雷达：ESPHome 把 ESP32 小屏刷成 ADS-B 航班+气象雷达桌搭",
+    "channel": "GITHUB",
+    "author": "delphicchen",
+    "time": "2026-07-05T13:13:59Z",
+    "desc": "纯 ESPHome+LVGL 打造的 ATC 风格桌面航班雷达：实时 ADS-B 航班、气象雷达降雨回波、带传感器曲线的时钟页、Home Assistant 控制页与闹钟，航管模式有目标框和速度矢量；浏览器网页即装，支持 ESP32-S3/P4 触摸屏，中英繁三语文档。今天在 X 上被热传的「几十块钱 ESP32 绿屏雷达」就是这个仓（119★，今天仍在 push）。",
+    "url": "https://github.com/delphicchen/esp32_flight_radar",
+    "tags": [
+      "ESP32",
+      "ESPHome",
+      "ADS-B",
+      "雷达"
+    ],
+    "slug": "esp32-flight-radar",
+    "summary": "Retro CRT-style flight radar in pure ESPHome+LVGL: live ADS-B aircraft, rain radar, sensor clock, HA controls and alarms for ESP32-S3/P4 touch displays, browser install.",
+    "images": [
+      "/media/esp32-flight-radar/cover.jpg"
+    ],
+    "gh": {
+      "stars": 119,
+      "forks": 9,
+      "language": "C",
+      "topics": [
+        "adsb",
+        "esp32",
+        "esp32-p4",
+        "esp32-s3",
+        "esphome",
+        "flight-radar",
+        "flight-tracker",
+        "home-assistant",
+        "lvgl",
+        "smart-home",
+        "weather-radar"
+      ],
+      "homepage": "https://delphicchen.github.io/esp32_flight_radar/install.html",
+      "branch": "main"
+    }
   },
   {
     "title": "l0destar：全开源车辆追踪器，nRF9151 加 KiCad 参考设计，能自己打板复刻",
