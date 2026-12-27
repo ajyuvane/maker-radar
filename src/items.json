@@ -1,5 +1,284 @@
 [
   {
+    "title": "hg6：六管辉光钟逆向出固件，原厂界面换成自己的时间源",
+    "channel": "GITHUB",
+    "author": "LightNetAI",
+    "time": "2026-12-27T05:15:47Z",
+    "desc": "Luocute HG6 六屏辉光钟（六块 ST7735 藏在玻璃管后）的原厂 ESP32 固件从 8MiB flash dump 逆向出来，自制固件复用钟内 LittleFS 分区里的原厂数字贴图显示时：分：秒，时间源 NTP（珀斯 AWST-8）落到 DS3231 RTC 双保险，Wi-Fi 配置走网页 AP（HG6CLOCK）或局域网 IP，显示模式可调；家里有这台钟的可以直接刷着玩。",
+    "url": "https://github.com/LightNetAI/hg6",
+    "tags": [
+      "ESP32",
+      "辉光钟",
+      "固件逆向",
+      "ST7735"
+    ],
+    "slug": "hg6",
+    "summary": "Custom firmware reverse-engineered for the HG6/Luocute six-panel nixie clock (ESP32 + six ST7735 panels), with NTP-to-DS3231 timekeeping.",
+    "images": [
+      "/media/hg6/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "topics": [],
+      "homepage": null,
+      "branch": "main"
+    }
+  },
+  {
+    "title": "DoubanJam M5：M5Stack 上的中文 BASIC，两万字形带拼音",
+    "channel": "GITHUB",
+    "author": "micutil",
+    "time": "2026-12-27T05:01:29Z",
+    "desc": "micutil 把 IchigoJam BASIC 兼容环境搬到 M5Stack/ESP32：简繁中文 21,336 个 16×16 字形自带拼音输入法，跑在 IJM5Stack 的 LCD、触摸、CardKB、MicJack 平台上，仓库提供网页版 Web Installer 一键烧录，README 有日/英/中三语和示例截图；给想在小屏上摸 BASIC 的中文玩家省掉自造字库那一步。",
+    "url": "https://github.com/micutil/DoubanJam-M5",
+    "tags": [
+      "M5Stack",
+      "ESP32",
+      "BASIC",
+      "中文输入",
+      "复古"
+    ],
+    "slug": "doubanjam-m5",
+    "summary": "IchigoJam BASIC-compatible environment for M5Stack/ESP32 with 21,336 simplified/traditional Chinese glyphs and a Pinyin IME.",
+    "images": [
+      "/media/doubanjam-m5/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C",
+      "topics": [],
+      "homepage": null,
+      "branch": "main"
+    }
+  },
+  {
+    "title": "XIAO CH32X035：一美元的 USB-C RISC-V 小板",
+    "channel": "CNX",
+    "author": "Seeed Studio",
+    "time": "2026-12-27T04:58:37Z",
+    "desc": "Seeed 迄今最便宜的 XIAO 板：48MHz WCH CH32X035（QingKe V4C RISC-V RV32IMAC），18 个 GPIO、原生 USB-C、电池电压监测、可编程 RGB LED，20KB SRAM/62KB flash（TinyUF2 下 46KB 可用）；没有无线，但做 HID、采传感器、当自制 PCB 的 SoM 都够，和 XIAO RP2350/STM32C6 一个路数。",
+    "url": "https://www.cnx-software.com/2026/12/27/xiao-ch32x035-a-tiny-one-dollar-usb-c-risc-v-development-board/",
+    "tags": [
+      "XIAO",
+      "RISC-V",
+      "开发板",
+      "CH32"
+    ],
+    "slug": "xiao-ch32x035",
+    "summary": "Seeed's one-dollar XIAO board: 48 MHz WCH CH32X035 RISC-V MCU, 18 GPIOs, native USB-C, battery monitoring and a programmable RGB LED.",
+    "images": [
+      "/media/xiao-ch32x035/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": null
+  },
+  {
+    "title": "哈罗语音卫星：万代眼睛模型改 Home Assistant 音箱，唤醒词不出机身",
+    "channel": "GITHUB",
+    "author": "gloopy-purple-liquid",
+    "time": "2026-12-27T04:25:29Z",
+    "desc": "万代 Figure-rise Mechanics Haro 灯光模型套件里塞进 ESP32-S3 和麦克风，改成 Home Assistant 语音卫星：说 \"hello Haro\" 眼睛随聆听脉动，回答用尖细机器人声，开关灯这类指令由局域网内 HA 服务端执行；唤醒词模型跑在板子本地，听到名字之前什么都不外发。底座 3D 打印，仓库含 enclosure 渲染图、组装说明和 11 张实拍照加演示视频。",
+    "url": "https://github.com/gloopy-purple-liquid/haro-voice-satellite",
+    "tags": [
+      "ESP32-S3",
+      "Home Assistant",
+      "语音",
+      "3D 打印",
+      "高达"
+    ],
+    "slug": "haro-voice-satellite",
+    "summary": "A Bandai Haro lighting model kit turned Home Assistant voice satellite: ESP32-S3 with on-device wake word, printed base, build photos and demo video.",
+    "images": [
+      "/media/haro-voice-satellite/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "topics": [],
+      "homepage": null,
+      "branch": "main"
+    }
+  },
+  {
+    "title": "Zircon：Robomov 倒闭后全开源的足球机器人主板",
+    "channel": "GITHUB",
+    "author": "Clamepending",
+    "time": "2026-12-27T04:13:06Z",
+    "desc": "足球机器人控制器整套开源：Teensy 4.1 拖三个电机，八个红外找球、三路灰度循线，KiCad 源文件、嘉立创 Gerber/BOM/CPL 和固件全给齐，五块板 95 美元直接下单。",
+    "url": "https://github.com/Clamepending/zircon-hardware",
+    "tags": [
+      "PCB",
+      "机器人",
+      "Teensy",
+      "开源硬件"
+    ],
+    "slug": "zircon-hardware",
+    "images": [
+      "/media/controller-angle.jpg"
+    ],
+    "cover": "/media/controller-angle.jpg"
+  },
+  {
+    "title": "桌面 VFD 荧光屏终端：PCB、外壳、固件全开源，人焊硬件 AI 写码",
+    "channel": "GITHUB",
+    "author": "DfFreee",
+    "time": "2026-12-27T03:35:08Z",
+    "desc": "桌上放一台 505nm 蓝绿荧光屏小终端：平时当时钟天气站，听歌同步双语歌词和 32 段频谱，还能看电脑性能曲线；GP1247AI 驱动板加双层亚克力外壳，照图文复刻指南打板就能做。",
+    "url": "https://github.com/DfFreee/ESP32-VFD-Terminal",
+    "tags": [
+      "ESP32",
+      "显示",
+      "VFD",
+      "桌面终端"
+    ],
+    "slug": "esp32-vfd-terminal",
+    "images": [
+      "/media/enclosure_preview_sheet.jpg"
+    ],
+    "cover": "/media/enclosure_preview_sheet.jpg"
+  },
+  {
+    "title": "ORCA：五块钱的 ESP32-S3 伪基站探测仪",
+    "channel": "GITHUB",
+    "author": "christopherwoodall",
+    "time": "2026-12-27T02:47:38Z",
+    "desc": "把 EFF Rayhunter 的 IMSI 捕获器检测启发式移植到没有蜂窝基带的 ESP32-S3：利用 WiFi 射频里一条未公开的接收调试通路拿原始 10-bit I/Q，被动监听 LTE B41/B7/B40/B2 下行频段，只收不发；定点数 DSP 做 PSS 相关和 Viterbi，检 SIB6/7 降级、SIB1 残缺、PCI/TAC/PLMN 突变等 rogue-tower 特征，局域网网页仪表盘实时报警；Rust no_std 固件已真机验证，orca 是虎鲸——虎鲸是海豹的天敌（stingray 指伪基站）。",
+    "url": "https://github.com/christopherwoodall/orca",
+    "tags": [
+      "ESP32",
+      "信息安全",
+      "射频",
+      "隐私"
+    ],
+    "slug": "orca",
+    "summary": "A passive cell-site simulator (IMSI-catcher) detector on a $5 ESP32-S3, porting EFF Rayhunter heuristics onto a receive-only SDR built from the WiFi radio's debug path.",
+    "images": [
+      "/media/orca/cover.png"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Rust",
+      "topics": [
+        "cellular-security",
+        "embedded",
+        "esp32",
+        "esp32-s3",
+        "imsi-catcher",
+        "lte",
+        "rayhunter",
+        "rust",
+        "sdr",
+        "stingray-detector"
+      ],
+      "homepage": null
+    }
+  },
+  {
+    "title": "VA-11 Hall-A 灯板：酒吧通行证做成双面沉金 PCB 艺术卡",
+    "channel": "GITHUB",
+    "author": "Ibn5100suzuha",
+    "time": "2026-12-27T02:37:14Z",
+    "desc": "赛博朋克酒保游戏《VA-11 Hall-A》主题的双面 PCB 艺术卡：正面是吧台边的调酒师 Jill，背面是 Moonblast 酒配方和下班后的小公寓场景；黑色阻焊当夜色、白色丝印勾人物陈设、铜面开窗沉金出金色，纯装饰板无需焊接供电；嘉立创 EDA 专业版工程和 Gerber ZIP 全套开源，导出下单即可复刻（图为 Gerber 回渲，作者尚未实物打样）。",
+    "url": "https://github.com/Ibn5100suzuha/VA11-Hall-A-PCB",
+    "tags": [
+      "PCB",
+      "艺术卡",
+      "沉金",
+      "嘉立创"
+    ],
+    "slug": "va11-hall-a-pcb",
+    "summary": "A double-sided ENIG PCB art card themed on VA-11 Hall-A: Jill at the bar on the front, her apartment on the back, with full JLCEDA project and Gerbers for direct fabrication.",
+    "images": [
+      "/media/va11-hall-a-pcb/cover.png"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": null,
+      "topics": [],
+      "homepage": null
+    }
+  },
+  {
+    "title": "脱·拉兹派 e-finder：ESP32-P4 版天文电子取景器",
+    "channel": "BLOG",
+    "author": "hamasan_telesco",
+    "time": "2026-12-27T02:34:00Z",
+    "desc": "树莓派价格高腾买不下手，天文博主把自制的 cedar 电子取景器（望远镜寻星用，配 plate solving）搬到 ESP32-P4 上：嵌入式开发板阿里速卖通约 3000 日元，尺寸、功耗、价格都只要树莓派一半，启动 4 秒；博客记录了移植过程和实机照片，是给被拉兹派价格劝退的天文器材党的替代路线。",
+    "url": "https://25inch-dobsonian.blogspot.com/2026/12/e-finder.html",
+    "tags": [
+      "ESP32-P4",
+      "天文",
+      "DIY",
+      "替代方案"
+    ],
+    "slug": "e-finder-esp32-p4",
+    "summary": "An astronomy e-finder rebuilt on an ESP32-P4 board: half the size, power and price of a Raspberry Pi, booting in 4 seconds, for plate-solving telescope finding.",
+    "images": [
+      "/media/e-finder-esp32-p4/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": []
+  },
+  {
+    "title": "Pico Phone：两块 Pico 2 W 组一对全双工 WiFi 对讲机",
+    "channel": "GITHUB",
+    "author": "GuillaumeAhhot",
+    "time": "2026-12-27T02:23:30Z",
+    "desc": "Cornell ECE 4760 期末项目：两台树莓派 Pico 2 W（INMP441 I2S 麦克风 + MCP4822 DAC + 小喇叭和按键）自组 WiFi 热点走 UDP，免路由器全双工对讲；core1 跑 256 抽头双滤波 NLMS 声学回声消除，实测对端回声功率降 93.7%（约 12dB），8ms 帧最坏延迟 5.76ms；固件纯 C，仓库附完整项目报告页和 YouTube 演示视频，figures 里有面包板实拍和 AEC 频谱对比。",
+    "url": "https://github.com/GuillaumeAhhot/pico-phone",
+    "tags": [
+      "Pico",
+      "对讲机",
+      "回声消除",
+      "音频"
+    ],
+    "slug": "pico-phone",
+    "summary": "Two Raspberry Pi Pico 2 W speakerphones doing full-duplex UDP audio over a Pico-hosted WiFi network, with a 256-tap dual-filter NLMS acoustic echo canceller.",
+    "images": [
+      "/media/pico-phone/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "topics": [],
+      "homepage": "https://guillaumeahhot.github.io/pico-phone/"
+    }
+  },
+  {
     "title": "显微镜相机：树莓派 Zero 2 W 加 3D 打印壳，网页取景对焦拍照",
     "channel": "GITHUB",
     "author": "Colorado-State-University-Stasevich-Lab",
@@ -23,6 +302,171 @@
       "forks": 0,
       "language": "Shell",
       "topics": [],
+      "homepage": null,
+      "branch": "main"
+    }
+  },
+  {
+    "title": "Motor Test Stand：给 FPV 小电机配个桌面推力台",
+    "channel": "GITHUB",
+    "author": "zhuxiazx-max",
+    "time": "2026-12-27T02:00:51Z",
+    "desc": "给 0802/0803 这类 1S 空心杯电机做的 DIY 推力测试台：ESP32-C3 读 1kg 杆式称重传感器（HX711）测推力、INA226 带 10mΩ 采样电阻测电压电流功率、双向 DShot 直接从 ESC 反向拿转速，固件算 g/W 效率；PC 端一键油门扫掠（10–60% 每档 4 秒）并存档对比曲线，tools/tests 里有 12 月中的实测数据；固件支持网页直刷，docs 里有爆炸图和接线图，换大量程传感器即可测更大电机。",
+    "url": "https://github.com/zhuxiazx-max/motor-test-stand",
+    "tags": [
+      "ESP32",
+      "FPV",
+      "测试仪器",
+      "DIY"
+    ],
+    "slug": "motor-test-stand",
+    "summary": "A DIY thrust stand for tiny FPV motors: ESP32-C3 reads a load cell, INA226 and bidirectional DShot telemetry for thrust, RPM and efficiency.",
+    "images": [
+      "/media/motor-test-stand/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C",
+      "topics": [
+        "dshot",
+        "esp32-c3",
+        "fpv",
+        "thrust-stand"
+      ],
+      "homepage": "https://zhuxiazx-max.github.io/motor-test-stand/"
+    }
+  },
+  {
+    "title": "ESP32-C6 桌宠：Waveshare 触摸 AMOLED 小屏养一只电子宠物",
+    "channel": "GITHUB",
+    "author": "theroadw",
+    "time": "2026-12-27T01:47:49Z",
+    "desc": "给 Waveshare ESP32-C6-Touch-AMOLED-2.16 小屏养只桌宠：32 种眼神表情、七种心情行为，触摸和陀螺仪都有交互，翻面即睡，刷固件就能复刻。",
+    "url": "https://github.com/theroadw/ESP32-C6-PET",
+    "tags": [
+      "ESP32",
+      "桌宠",
+      "AMOLED",
+      "固件"
+    ],
+    "slug": "esp32-c6-pet",
+    "images": [
+      "/media/Eyes.jpg"
+    ],
+    "cover": "/media/Eyes.jpg"
+  },
+  {
+    "title": "Lemon Pip：不上网的会说话桌面钟，语音全在芯片上",
+    "channel": "GITHUB",
+    "author": "BulutSolutions",
+    "time": "2026-12-27T01:37:05Z",
+    "desc": "Waveshare ESP32-S3-Touch-AMOLED-2.16 做的离线语音桌面钟：说「十分钟意面计时器」它自己听懂、倒计时、响铃；两个按这个场景专门训练的小模型直接跑在板子上，无 Wi-Fi、无账号、无 app，也没有公司在听；仓库有 49 秒演示视频、五张界面图和烧录说明。",
+    "url": "https://github.com/BulutSolutions/lemon-pip",
+    "tags": [
+      "ESP32-S3",
+      "AMOLED",
+      "语音",
+      "离线 AI",
+      "桌面钟"
+    ],
+    "slug": "lemon-pip",
+    "summary": "An offline voice desk clock on a Waveshare ESP32-S3 AMOLED: two tiny on-chip models handle timers and alarms with no Wi-Fi at all.",
+    "images": [
+      "/media/lemon-pip/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C",
+      "topics": [
+        "esp32-s3",
+        "offline",
+        "speech-recognition",
+        "timer",
+        "tinyml",
+        "voice-assistant"
+      ],
+      "homepage": "https://handeos.com",
+      "branch": "main"
+    }
+  },
+  {
+    "title": "报废笔记本键盘改 USB/蓝牙双模：24 路排线接 ESP32-S3",
+    "channel": "GITHUB",
+    "author": "edugouget",
+    "time": "2026-12-27T01:33:47Z",
+    "desc": "巴西作者把 ABNT2 布局笔记本键盘（85 键、1.0mm 间距 24 路 FPC 排线）接上 YD-ESP32-23（ESP32-S3），FPC-30P 转接座用 1 到 24 号孔，README 逐孔给出 GPIO 对应表，成品可作 USB 或蓝牙键盘用；仓库有键盘实拍照，想让旧笔记本键盘复活可以直接照抄。",
+    "url": "https://github.com/edugouget/teclado_notebook",
+    "tags": [
+      "ESP32-S3",
+      "键盘",
+      "蓝牙",
+      "USB",
+      "改造"
+    ],
+    "slug": "teclado-notebook",
+    "summary": "A salvaged ABNT2 notebook keyboard (85 keys, 24-pin FPC) reborn as a USB/Bluetooth keyboard with an ESP32-S3 and a full GPIO map.",
+    "images": [
+      "/media/teclado-notebook/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "topics": [],
+      "homepage": null,
+      "branch": "main"
+    }
+  },
+  {
+    "title": "HondaOBD：小黄屏 CYD 变本田仪表，蓝牙 ELM327 直连",
+    "channel": "GITHUB",
+    "author": "Badwordz",
+    "time": "2026-12-27T01:05:43Z",
+    "desc": "2.8 寸 Cheap Yellow Display（ESP32-2432S028）加蓝牙 ELM327 就是块本田味 OBD 仪表：十种致敬本田车系的表盘（S2000、EK9、NSX、CR-X、FL5 等），换挡点、胎径、齿比、排量都在屏上调；走标准 OBD-II 请求，其他车应该也能用，作者拿自己的 1999 思域 EJ9（ISO 9141-2 K 线）实车测过。文档 19 张图含开机画面和连接/冻结/保养页面。",
+    "url": "https://github.com/Badwordz/HondaOBD-CYD",
+    "tags": [
+      "ESP32",
+      "CYD",
+      "OBD-II",
+      "仪表",
+      "蓝牙",
+      "本田"
+    ],
+    "slug": "hondaobd-cyd",
+    "summary": "A Honda-flavored OBD-II dashboard for the 2.8-inch Cheap Yellow Display over a Bluetooth ELM327 adapter, tested on a 1999 Civic EJ9.",
+    "images": [
+      "/media/hondaobd-cyd/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C",
+      "topics": [
+        "arduino",
+        "automotive",
+        "bluetooth",
+        "car-dashboard",
+        "cheap-yellow-display",
+        "cyd",
+        "elm327",
+        "esp32",
+        "esp32-2432s028r",
+        "honda",
+        "honda-civic",
+        "ili9341",
+        "lovyangfx",
+        "obd2",
+        "obdii",
+        "st7789"
+      ],
       "homepage": null,
       "branch": "main"
     }
@@ -64,241 +508,22 @@
     }
   },
   {
-    "title": "Arduino Nano 电子琴：七键弹奏、SD 卡放歌、还能录放",
+    "title": "CYD Companion：几十块钱的 ESP32 触摸屏变身桌面助手",
     "channel": "GITHUB",
-    "author": "shrihari-snk16",
-    "time": "2026-12-26T05:40:15Z",
-    "desc": "ENTC 学期三 PBL 学生作品：Arduino Nano（ATmega328P）带七个按键弹 C–B 七音，DFPlayer Mini 放 SD 卡预存曲目，还能录下你弹的序列再回放；16×2 I2C LCD 菜单、无源蜂鸣器、4Ω 3W 喇叭，BOM 和接线齐全，仓库里有 12.4MB 真机演示视频。",
-    "url": "https://github.com/shrihari-snk16/Smart-Arduino-Piano-Keyboard",
+    "author": "Python736",
+    "time": "2026-12-26T22:38:07Z",
+    "desc": "把 2.8 寸 CYD（ESP32 触摸屏）变成桌面副屏：时钟、PC 状态、天气、正在播放、3D 打印机状态、GIF 和触屏小玩具，88 套设计从桌面应用里随手切换，还带屏幕镜像；docs 里有实拍照片，配套桌面应用开箱即用。",
+    "url": "https://github.com/Python736/cyd-companion",
     "tags": [
-      "Arduino",
-      "音频",
-      "DIY",
-      "教程"
+      "CYD",
+      "ESP32",
+      "桌面副屏",
+      "状态显示"
     ],
-    "slug": "arduino-piano-keyboard",
-    "summary": "An Arduino Nano (ATmega328P) piano keyboard with 7 keys, DFPlayer Mini SD playback, and record-and-replay, built as a semester PBL project.",
+    "slug": "cyd-companion",
+    "summary": "Turn a cheap 2.8-inch ESP32 touchscreen into a desk display with 88 designs, PC stats, weather and screen mirroring.",
     "images": [
-      "/media/arduino-piano-keyboard/cover.jpg"
-    ],
-    "gh": {
-      "stars": 1,
-      "forks": 0,
-      "language": null,
-      "topics": [],
-      "homepage": null,
-      "branch": "main"
-    }
-  },
-  {
-    "title": "IoT Radar：舵机扫场加毫米波，ESP32-S3 和树莓派联手看家",
-    "channel": "GITHUB",
-    "author": "rhdmsrb",
-    "time": "2026-12-26T20:14:10Z",
-    "desc": "USC EE 250 期末作品（Danny Ko 和 Nathan Ngo）：ESP32-S3 带着舵机扫 HC-SR04 超声波，另挂一颗 LD2410C 毫米波传感器，数据走 MQTT 交给树莓派 4——先学一遍空房间的基线，中值滤波去毛刺，再用卡尔曼滤波跟目标，发现新东西就点亮警报。README 写得很认真，docs/demo.gif 是真实机扫描录像。",
-    "url": "https://github.com/rhdmsrb/iot-radar",
-    "tags": [
-      "ESP32-S3",
-      "树莓派",
-      "毫米波",
-      "MQTT"
-    ],
-    "slug": "iot-radar",
-    "summary": "ESP32-S3 sweeps an HC-SR04 and an LD2410C mmWave sensor on a servo; a Pi 4 brokers MQTT, learns the empty room, Kalman-tracks intruders and fires the alarm.",
-    "images": [
-      "/media/iot-radar/cover.jpg"
-    ]
-  },
-  {
-    "title": "ESP32-C5 不外挂射频芯片，内置 radio 直接发 PAL 模拟视频",
-    "channel": "GITHUB",
-    "author": "RomanLut",
-    "time": "2026-12-26T16:11:53Z",
-    "desc": "概念验证狠活：不给 ESP32-C5 外挂任何射频芯片，直接用它内置 2.4G radio 的测试模式，手写汇编按每样本 6 周期算 I/Q，把 OV5640 的彩色画面以 PAL 制式发出去，FPV 眼镜直接收看，还带 OSD 原型。作者自嘲\"没有实用价值、不再继续开发\"，但 384KB RAM 怎么塞下双缓冲和相位查表的每个细节都写得极细。",
-    "url": "https://github.com/RomanLut/hx-esp32c5cam-analog-vtx",
-    "tags": [
-      "ESP32-C5",
-      "FPV",
-      "模拟视频",
-      "OV5640"
-    ],
-    "slug": "esp32c5-analog-vtx",
-    "summary": "ESP32-C5's internal radio transmits PAL video from an OV5640 — hand-written I/Q assembly, double-buffered sample banks, received directly on FPV goggles. A deeply documented proof of concept.",
-    "images": [
-      "/media/esp32c5-analog-vtx/cover.jpg"
-    ]
-  },
-  {
-    "title": "三百日元的手机副屏改天气站：ESP32-S3 走 USB OTG 直出画面，不用手机不用电脑",
-    "channel": "BLOG",
-    "author": "touchlab",
-    "time": "2026-12-26T12:29:22Z",
-    "desc": "touchlab.jp 系列第 6 回：3COINS 卖的智能手机小副屏，这回彻底甩开手机——ESP32-S3 的 USB OTG 直接把天气画面推给屏幕，显示明日天气、气温、逐时预报和降水概率，插根 USB 线就独立运行。日文原文步骤完整。",
-    "url": "https://touchlab.jp/2026/12/3coins-sub-monitor-weather/",
-    "tags": [
-      "ESP32-S3",
-      "3COINS",
-      "副屏",
-      "DIY"
-    ],
-    "slug": "3coins-sub-monitor-weather",
-    "summary": "A 3COINS phone sub-monitor driven purely by an ESP32-S3 over USB OTG: a standalone weather display with forecast and precipitation, no phone or PC needed.",
-    "images": [
-      "/media/3coins-sub-monitor-weather/cover.jpg"
-    ]
-  },
-  {
-    "title": "Snap32：ESP32-CAM 口袋相机，带取景小屏，拍完 Wi-Fi 直连看图",
-    "channel": "GITHUB",
-    "author": "omerfarukkocaoglu",
-    "time": "2026-12-26T09:56:15Z",
-    "desc": "口袋尺寸的 ESP32-CAM 数码相机：小 LCD 实时取景，快门键拍照存 microSD，三种预览配置，拍完 Wi-Fi 直连用手机看图，USB-C 供电。3D 打印外壳全套放出，README 十张实拍图从整机拍到内部结构。",
-    "url": "https://github.com/omerfarukkocaoglu/Snap32",
-    "tags": [
-      "ESP32-CAM",
-      "相机",
-      "3D 打印"
-    ],
-    "slug": "snap32",
-    "summary": "A pocket-sized ESP32-CAM camera with live LCD viewfinder, three preview profiles, wireless photo access and a 3D-printed enclosure — ten real photos in the README.",
-    "images": [
-      "/media/snap32/cover.jpg"
-    ]
-  },
-  {
-    "title": "电子烟板改口袋节拍器：屏、电池、USB-C 全复用，重刷一颗 PUYA 芯片",
-    "channel": "GITHUB",
-    "author": "fernangus",
-    "time": "2026-12-25T01:09:12Z",
-    "desc": "拆一支电子烟（MRG009-Y54-V1.3 板，PUYA C616EE15 芯片），屏幕、电池、USB-C 充电全保留，给芯片重刷固件变成口袋节拍器：旋转编码器调 BPM，蜂鸣器打拍。Hackaday 今天报道了它，README 西英双语，带板子正反面拆解照片和运行视频。",
-    "url": "https://github.com/fernangus/metronomo-vaper",
-    "tags": [
-      "电子烟改造",
-      "节拍器",
-      "硬件重刷"
-    ],
-    "slug": "metronomo-vaper",
-    "summary": "A vape's MRG009 board (PUYA C616EE15) reborn as a pocket metronome — keeps the display, battery and USB-C charging; encoder sets tempo, buzzer keeps the beat. Featured by Hackaday.",
-    "images": [
-      "/media/metronomo-vaper/cover.jpg"
-    ]
-  },
-  {
-    "title": "Proteus：手机大小的随身树莓派 5，AR 眼镜当屏幕",
-    "channel": "GITHUB",
-    "author": "keenanhabeeb",
-    "time": "2026-12-26T16:52:41Z",
-    "desc": "作者给自己做了台红队随身工作机，外壳从 CAD 建模到 3D 打印改了 13 版。里面塞进带主动散热的 8GB 树莓派 5，靠 PiSugar 电池板和 5000mAh 电池供电，戴上 AR 眼镜、连上蓝牙键盘就能用。背板两端各装一颗摄像头，AI 摄像头的人脸识别模块还在开发，红外摄像头用来看暗处的热源。仓库附 iPhone 实拍和完整硬件清单。",
-    "url": "https://github.com/keenanhabeeb/proteus",
-    "tags": [
-      "Raspberry Pi 5",
-      "便携主机",
-      "AR眼镜",
-      "3D打印"
-    ],
-    "slug": "proteus-pocket-pi5",
-    "summary": "Proteus pairs a battery-powered Raspberry Pi 5 with AR glasses, a Bluetooth keyboard and two cameras in a phone-sized printed case.",
-    "images": [
-      "/media/proteus-pocket-pi5/cover.jpg"
-    ],
-    "stats": {
-      "views": null,
-      "comments": null
-    },
-    "meta": null,
-    "siteTags": [],
-    "gh": {
-      "stars": 0,
-      "forks": 0,
-      "language": null,
-      "topics": [],
-      "homepage": null,
-      "branch": "main"
-    }
-  },
-  {
-    "title": "RackBerry：免螺丝 3D 打印机架，四台带 PoE 的树莓派只占 1U",
-    "channel": "GITHUB",
-    "author": "mariosdemetriou",
-    "time": "2026-12-26T15:47:53Z",
-    "desc": "这款 19 英寸托架前板为 482.6×43.7mm，深 106mm，能装四台带原厂 PoE HAT 的树莓派，不适配 PoE+。所有零件都能免支撑打印，靠滑扣和插销拼起来，金属件只有固定到机架上的四颗螺栓。仓库附 OpenSCAD 源码、全套 STL（bar、ear、lockpin、filler、mount_pi3、mount_pi4）和 pictures/ 下的渲染图。",
-    "url": "https://github.com/mariosdemetriou/RackBerry",
-    "tags": [
-      "3D打印",
-      "机架",
-      "树莓派",
-      "PoE"
-    ],
-    "slug": "rackberry-1u-shelf",
-    "summary": "RackBerry fits four Raspberry Pis with original PoE HATs in 1U using support-free printed parts that slide and pin together.",
-    "images": [
-      "/media/rackberry-1u-shelf/cover.jpg"
-    ],
-    "stats": {
-      "views": null,
-      "comments": null
-    },
-    "meta": null,
-    "siteTags": [],
-    "gh": {
-      "stars": 0,
-      "forks": 0,
-      "language": "OpenSCAD",
-      "topics": [],
-      "homepage": null,
-      "branch": "main"
-    }
-  },
-  {
-    "title": "20 块钱的 USB 麦克风：Pico mini + INMP441，零焊接",
-    "channel": "GITHUB",
-    "author": "Frabbit2",
-    "time": "2026-12-26T14:43:27Z",
-    "desc": "一块 RP2040 Pico mini（引脚同 waveshare_rp2040_zero）、一颗 INMP441 硅麦加六根母对母杜邦线，约 20 元就能做个语音输入麦克风。照 README 接线表接好 SD→GP4、L/R→GP2、SCK→GP5、WS→GP6，切勿接 5V。按住 BOOTSEL 接入电脑，拖入 Releases 里的 v0.2.0 UF2 即可。UAC2 在 Windows 10/11、macOS 和 Linux 上免驱，单声道 48kHz/24bit 原始直出，系统音量可调 −8 至 +32dB，还有限幅防爆音。",
-    "url": "https://github.com/Frabbit2/memic",
-    "tags": [
-      "RP2040",
-      "MEMS麦克风",
-      "I2S",
-      "UAC2"
-    ],
-    "slug": "memic-mems-mic",
-    "summary": "Six jumper wires connect an RP2040 Pico mini to an INMP441 for a solderless ¥20 USB microphone with 48 kHz, 24-bit mono output.",
-    "images": [
-      "/media/memic-mems-mic/cover.jpg"
-    ],
-    "stats": {
-      "views": null,
-      "comments": null
-    },
-    "meta": null,
-    "siteTags": [],
-    "gh": {
-      "stars": 0,
-      "forks": 0,
-      "language": "C",
-      "topics": [],
-      "homepage": null,
-      "branch": "main"
-    }
-  },
-  {
-    "title": "Pico Aquarium：一块 Pico + 1.14 寸屏，养一缸自己过日子的鱼",
-    "channel": "GITHUB",
-    "author": "Nrico",
-    "time": "2026-12-26T00:28:16Z",
-    "desc": "给 Raspberry Pi Pico H 插上带四颗按键的 Pimoroni Pico Display Pack，1.14 寸屏里的鱼会结群、捕食、繁殖，也会衰老、饿死，镜头自动跟拍。在电脑上用 mpy-cross 编译 MicroPython 程序，拷进 Pico 就能通电自启。仓库还带 PC 模拟器和浏览器版，build_web.py 把同一份 aquarium.py 翻译成 JS，再用相同的随机种子逐条核对两版的鱼和绘图指令。",
-    "url": "https://github.com/Nrico/pico-aquarium",
-    "tags": [
-      "Raspberry Pi Pico",
-      "MicroPython",
-      "生态模拟",
-      "Pimoroni"
-    ],
-    "slug": "pico-aquarium",
-    "summary": "A Pico H runs a self-sustaining aquarium on a 1.14-inch display, with a desktop simulator and a browser port checked against the Python simulation using identical random seeds.",
-    "images": [
-      "/media/pico-aquarium/cover.jpg"
+      "/media/cyd-companion/cover.jpg"
     ],
     "stats": {
       "views": null,
@@ -310,28 +535,35 @@
       "stars": 0,
       "forks": 0,
       "language": "Python",
-      "topics": [],
-      "homepage": null,
-      "branch": "main"
+      "topics": [
+        "cheap-yellow-display",
+        "desk-display",
+        "esp32",
+        "ili9341",
+        "pc-stats",
+        "platformio",
+        "python"
+      ],
+      "homepage": null
     }
   },
   {
-    "title": "离线日语语音的 Stack-chan：CoreP4X 本地 ASR + TTS，不用 Wi-Fi",
+    "title": "StarTunes：放个小玩偶就响音乐的儿童八音盒",
     "channel": "GITHUB",
-    "author": "Corvelis",
-    "time": "2026-12-22T14:12:31Z",
-    "desc": "对着 M5Stack CoreP4X、CoreS3 ｽﾀｯｸﾁｬﾝ 或 StopWatch 说日语，chibi-ASR 在本地识别并把文字打到屏上，chibi-yomi 和 chibi-tts 再换个声线读出来。CoreP4X 录完约两秒就开口，烧录后无需 Wi-Fi、电脑或 microSD 卡。docs/demo 里有三段有声演示。ASR 和 TTS 已开源，给 Module LLM NPU 定制的 LFM3-VL-2B 移植尚未公开。kaimi_local 于 12 月 27 日在 X 推荐，收录时 1 星。",
-    "url": "https://github.com/Corvelis/chibi-asr-tts-esp32",
+    "author": "mogrikid",
+    "time": "2026-12-26T21:59:42Z",
+    "desc": "给小朋友做的 13cm 方盒音乐盒：把小玩偶放到星星上音乐响起，拿开就暂停——孩子只需要懂这一个动作；ESP32 主控，两个大按钮当眼睛、喇叭当嘴，无云端无账号，文档里 17 张组装步骤图照着拼即可（图为组装渲染图）。",
+    "url": "https://github.com/mogrikid/startunes",
     "tags": [
-      "M5Stack",
-      "Stack-chan",
-      "语音",
-      "ESP32-P4"
+      "ESP32",
+      "音乐盒",
+      "儿童",
+      "DIY"
     ],
-    "slug": "chibi-asr-tts-esp32",
-    "summary": "This offline Japanese speech demo transcribes speech on M5Stack devices and reads it back in another voice, starting about two seconds after recording ends on CoreP4X.",
+    "slug": "startunes",
+    "summary": "A 13cm cube music box for little kids: put a figure on the star and the music starts, take it off and it pauses.",
     "images": [
-      "/media/chibi-asr-tts-esp32/cover.jpg"
+      "/media/startunes/cover.jpg"
     ],
     "stats": {
       "views": null,
@@ -340,12 +572,50 @@
     "meta": null,
     "siteTags": [],
     "gh": {
-      "stars": 1,
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "topics": [
+        "3d-printing",
+        "arduino",
+        "diy",
+        "esp32",
+        "music-box",
+        "nfc"
+      ],
+      "homepage": null
+    }
+  },
+  {
+    "title": "IN12 辉光管时钟：ESP32-C3 点亮苏联 Nixie 管",
+    "channel": "GITHUB",
+    "author": "Xvertor",
+    "time": "2026-12-26T21:28:47Z",
+    "desc": "用 ESP32-C3 驱动苏联 IN12 辉光管的时钟，Wi-Fi 时间同步，USB-C 供电，仓库里三张刚拍的实机照片，老辉光管的橙色数字配上现代芯片，代码开门即用。",
+    "url": "https://github.com/Xvertor/ESP32C3_IN12_nixie_clock",
+    "tags": [
+      "辉光管",
+      "ESP32-C3",
+      "时钟",
+      "Nixie"
+    ],
+    "slug": "in12-nixie-clock",
+    "summary": "An ESP32-C3 clock driving Soviet IN12 nixie tubes with Wi-Fi time sync and USB-C power.",
+    "images": [
+      "/media/in12-nixie-clock/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 0,
       "forks": 0,
       "language": "C++",
       "topics": [],
-      "homepage": null,
-      "branch": "main"
+      "homepage": null
     }
   },
   {
@@ -387,6 +657,89 @@
     ]
   },
   {
+    "title": "Flight Board：把头顶飞过的航班搬上客厅电视",
+    "channel": "GITHUB",
+    "author": "MikeBengtson",
+    "time": "2026-12-26T20:49:34Z",
+    "desc": "树莓派加一根小天线接收头顶过境航班的 ADS-B 信号，在电视上滚动机场出发大屏：每行一架飞机，按航空公司涂装配机型图，带高度、方向、速度、航班号和起讫地；README 自带完整搭建指南。",
+    "url": "https://github.com/MikeBengtson/flight-board",
+    "tags": [
+      "树莓派",
+      "ADS-B",
+      "航空",
+      "大屏"
+    ],
+    "slug": "flight-board",
+    "summary": "A Raspberry Pi plus small antenna turns your TV into a live departure board for planes flying overhead.",
+    "images": [
+      "/media/flight-board/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "topics": [],
+      "homepage": null
+    }
+  },
+  {
+    "title": "IoT Radar：舵机扫场加毫米波，ESP32-S3 和树莓派联手看家",
+    "channel": "GITHUB",
+    "author": "rhdmsrb",
+    "time": "2026-12-26T20:14:10Z",
+    "desc": "USC EE 250 期末作品（Danny Ko 和 Nathan Ngo）：ESP32-S3 带着舵机扫 HC-SR04 超声波，另挂一颗 LD2410C 毫米波传感器，数据走 MQTT 交给树莓派 4——先学一遍空房间的基线，中值滤波去毛刺，再用卡尔曼滤波跟目标，发现新东西就点亮警报。README 写得很认真，docs/demo.gif 是真实机扫描录像。",
+    "url": "https://github.com/rhdmsrb/iot-radar",
+    "tags": [
+      "ESP32-S3",
+      "树莓派",
+      "毫米波",
+      "MQTT"
+    ],
+    "slug": "iot-radar",
+    "summary": "ESP32-S3 sweeps an HC-SR04 and an LD2410C mmWave sensor on a servo; a Pi 4 brokers MQTT, learns the empty room, Kalman-tracks intruders and fires the alarm.",
+    "images": [
+      "/media/iot-radar/cover.jpg"
+    ]
+  },
+  {
+    "title": "dsiCam：五颗 OV7670 拼成的 ESP32-S3 歪歪立体 GIF 相机",
+    "channel": "GITHUB",
+    "author": "Evon09",
+    "time": "2026-12-26T19:45:35Z",
+    "desc": "自制五镜头相机：按下快门五颗 OV7670 同时曝光，合成早年掌机风格的 wobbling 3D GIF，装进 3D 打印外壳直接在设备上回看，做出来的 GIF 还能在 VR 里看；ESP32-S3 主控，电路、固件、外壳、网站全开源，英葡双语文档。",
+    "url": "https://github.com/Evon09/DsCam-Wigglegrams-",
+    "tags": [
+      "ESP32-S3",
+      "相机",
+      "3D打印",
+      "GIF"
+    ],
+    "slug": "dscam-wigglegram",
+    "summary": "A homemade five-lens ESP32-S3 camera that shoots wobbling 3D GIFs with five OV7670 sensors at once.",
+    "images": [
+      "/media/dscam-wigglegram/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "topics": [],
+      "homepage": "https://evon09.github.io/DsCam-Wigglegrams-/"
+    }
+  },
+  {
     "title": "PIPO：ESP32-S3 + Guition ESP32-P4 桌面小机器人，网页安装器直装",
     "channel": "GITHUB",
     "author": "lianwillss",
@@ -406,6 +759,368 @@
     ]
   },
   {
+    "title": "M5Stack CoreP4X 变声控挂绳终端：按键说话，回答在 ESP32-P4 本地合成",
+    "channel": "GITHUB",
+    "author": "kakignu",
+    "time": "2026-12-26T17:02:50Z",
+    "desc": "非官方个人作品：按住 M5Stack CoreP4X 说话向 Claude Duet / ChatGPT Dots 提问，回答用屏幕加语音返回，读出的声音在端内 ESP32-P4 本地合成，不用外部 TTS，源码已公开。",
+    "url": "https://github.com/kakignu/p4x-charm",
+    "tags": [
+      "ESP32-P4",
+      "M5Stack",
+      "语音",
+      "LLM终端"
+    ],
+    "slug": "p4x-charm",
+    "images": [
+      "/media/p4x-charm/cover.jpg"
+    ]
+  },
+  {
+    "title": "Proteus：手机大小的随身树莓派 5，AR 眼镜当屏幕",
+    "channel": "GITHUB",
+    "author": "keenanhabeeb",
+    "time": "2026-12-26T16:52:41Z",
+    "desc": "作者给自己做了台红队随身工作机，外壳从 CAD 建模到 3D 打印改了 13 版。里面塞进带主动散热的 8GB 树莓派 5，靠 PiSugar 电池板和 5000mAh 电池供电，戴上 AR 眼镜、连上蓝牙键盘就能用。背板两端各装一颗摄像头，AI 摄像头的人脸识别模块还在开发，红外摄像头用来看暗处的热源。仓库附 iPhone 实拍和完整硬件清单。",
+    "url": "https://github.com/keenanhabeeb/proteus",
+    "tags": [
+      "Raspberry Pi 5",
+      "便携主机",
+      "AR眼镜",
+      "3D打印"
+    ],
+    "slug": "proteus-pocket-pi5",
+    "summary": "Proteus pairs a battery-powered Raspberry Pi 5 with AR glasses, a Bluetooth keyboard and two cameras in a phone-sized printed case.",
+    "images": [
+      "/media/proteus-pocket-pi5/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": null,
+      "topics": [],
+      "homepage": null,
+      "branch": "main"
+    }
+  },
+  {
+    "title": "无单片机心跳钥匙扣：一片 LM358 的呼吸灯",
+    "channel": "GITHUB",
+    "author": "srijandas2025",
+    "time": "2026-12-26T16:31:49Z",
+    "desc": "不写代码不烧固件的纯模拟电路小制作：LM358 运放驱动 LED 平滑渐亮渐暗做出呼吸效果，爱心形洞洞板手工焊接做成钥匙扣，六张实拍图含电路图和成品各角度，电子入门第一件作品的好选择。",
+    "url": "https://github.com/srijandas2025/Heart-Shape-Led-Key-Chain-version-1.0",
+    "tags": [
+      "模拟电路",
+      "LM358",
+      "呼吸灯",
+      "钥匙扣"
+    ],
+    "slug": "heart-led-keychain",
+    "summary": "A microcontrollerless breathing-LED heart keychain built from scratch on perfboard with an LM358 op-amp.",
+    "images": [
+      "/media/heart-led-keychain/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": null,
+      "topics": [],
+      "homepage": null
+    }
+  },
+  {
+    "title": "ESP32-C5 不外挂射频芯片，内置 radio 直接发 PAL 模拟视频",
+    "channel": "GITHUB",
+    "author": "RomanLut",
+    "time": "2026-12-26T16:11:53Z",
+    "desc": "概念验证狠活：不给 ESP32-C5 外挂任何射频芯片，直接用它内置 2.4G radio 的测试模式，手写汇编按每样本 6 周期算 I/Q，把 OV5640 的彩色画面以 PAL 制式发出去，FPV 眼镜直接收看，还带 OSD 原型。作者自嘲\"没有实用价值、不再继续开发\"，但 384KB RAM 怎么塞下双缓冲和相位查表的每个细节都写得极细。",
+    "url": "https://github.com/RomanLut/hx-esp32c5cam-analog-vtx",
+    "tags": [
+      "ESP32-C5",
+      "FPV",
+      "模拟视频",
+      "OV5640"
+    ],
+    "slug": "esp32c5-analog-vtx",
+    "summary": "ESP32-C5's internal radio transmits PAL video from an OV5640 — hand-written I/Q assembly, double-buffered sample banks, received directly on FPV goggles. A deeply documented proof of concept.",
+    "images": [
+      "/media/esp32c5-analog-vtx/cover.jpg"
+    ]
+  },
+  {
+    "title": "RackBerry：免螺丝 3D 打印机架，四台带 PoE 的树莓派只占 1U",
+    "channel": "GITHUB",
+    "author": "mariosdemetriou",
+    "time": "2026-12-26T15:47:53Z",
+    "desc": "这款 19 英寸托架前板为 482.6×43.7mm，深 106mm，能装四台带原厂 PoE HAT 的树莓派，不适配 PoE+。所有零件都能免支撑打印，靠滑扣和插销拼起来，金属件只有固定到机架上的四颗螺栓。仓库附 OpenSCAD 源码、全套 STL（bar、ear、lockpin、filler、mount_pi3、mount_pi4）和 pictures/ 下的渲染图。",
+    "url": "https://github.com/mariosdemetriou/RackBerry",
+    "tags": [
+      "3D打印",
+      "机架",
+      "树莓派",
+      "PoE"
+    ],
+    "slug": "rackberry-1u-shelf",
+    "summary": "RackBerry fits four Raspberry Pis with original PoE HATs in 1U using support-free printed parts that slide and pin together.",
+    "images": [
+      "/media/rackberry-1u-shelf/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "OpenSCAD",
+      "topics": [],
+      "homepage": null,
+      "branch": "main"
+    }
+  },
+  {
+    "title": "VTX-BOY：XIAO ESP32S3 攒低延迟 FPV 图传，数字 OSD 加 MP4 录像全套开源",
+    "channel": "GITHUB",
+    "author": "walkunaikera",
+    "time": "2026-12-26T15:40:14Z",
+    "desc": "用 XIAO ESP32S3 / ATOM Lite 这类便宜板子搭免执照 FPV：低延迟图传、数字 OSD、MP4 录画，Android/PC 看图端刚更 v5.0.1，室内飞穿越和特技都行，固件和上位机全套开源。",
+    "url": "https://github.com/kera-fpv/vtx-boy",
+    "tags": [
+      "FPV",
+      "ESP32-S3",
+      "图传",
+      "穿越机"
+    ],
+    "slug": "vtx-boy",
+    "images": [
+      "/media/vtx-boy/cover.jpg"
+    ]
+  },
+  {
+    "title": "CAN-FiveBar：双电机五杆绘图机，触屏选点就能画",
+    "channel": "GITHUB",
+    "author": "2576172800yy-png",
+    "time": "2026-12-26T15:17:09Z",
+    "desc": "两台减速电机通过四根连杆带动画笔的五杆绘图机：i.MX6ULL 触屏选点规划笔尖路径，CAN 总线把两轴目标下发到 STM32F407，编码器反馈重建实际轨迹；仓库带 PCB 原理图、实机绘图视频（33 秒首绘 + 2 分 24 秒全程）、装配与调试图集、在线运动学仿真，重庆工商大学嵌入式课设，全部开源可复现。",
+    "url": "https://github.com/2576172800yy-png/CAN-FiveBar",
+    "tags": [
+      "绘图机",
+      "CAN",
+      "STM32",
+      "机器人"
+    ],
+    "slug": "can-fivebar",
+    "summary": "两台固定在底座上的电机，通过四根活动连杆带动画笔。在触屏上选点，由 i.MX6ULL 规划笔尖路径，经 CAN 把两轴目标送到 STM32F407，再用编码器反馈重建运动轨迹。含电路图、实机演示、运动学仿真与可复现实验。",
+    "images": [
+      "/media/can-fivebar/cover.jpg"
+    ]
+  },
+  {
+    "title": "MusicBox：插卡放歌的幼儿音乐盒，树莓派 Zero 2 W 亲手造",
+    "channel": "GITHUB",
+    "author": "KLaci",
+    "time": "2026-12-26T14:46:21Z",
+    "desc": "给小孩的无屏音乐盒：插一张 NFC 卡播一首歌、拔卡就停，没有菜单没有推荐，纯离线可用。硬件全是现成品——树莓派 Zero 2 W + RC522 读卡器 + 宜家音箱 + 充电宝，外壳自己打印（chassis/lid/tub/all-parts 四件 STL），仓库按取件、打印、烧 SD、接线、装机五步给出图文指南和一键安装脚本，复制 8 根线的接线就能开。",
+    "url": "https://github.com/KLaci/musicbox",
+    "tags": [
+      "树莓派",
+      "音频",
+      "3D打印",
+      "NFC"
+    ],
+    "slug": "musicbox",
+    "summary": "A music player for small children, without a screen. Drop a card in and its song plays; take the card out and it stops. Built from a Raspberry Pi Zero 2 W, a card reader, an IKEA speaker and a power bank in a case you print yourself.",
+    "images": [
+      "/media/musicbox/cover.jpg"
+    ]
+  },
+  {
+    "title": "20 块钱的 USB 麦克风：Pico mini + INMP441，零焊接",
+    "channel": "GITHUB",
+    "author": "Frabbit2",
+    "time": "2026-12-26T14:43:27Z",
+    "desc": "一块 RP2040 Pico mini（引脚同 waveshare_rp2040_zero）、一颗 INMP441 硅麦加六根母对母杜邦线，约 20 元就能做个语音输入麦克风。照 README 接线表接好 SD→GP4、L/R→GP2、SCK→GP5、WS→GP6，切勿接 5V。按住 BOOTSEL 接入电脑，拖入 Releases 里的 v0.2.0 UF2 即可。UAC2 在 Windows 10/11、macOS 和 Linux 上免驱，单声道 48kHz/24bit 原始直出，系统音量可调 −8 至 +32dB，还有限幅防爆音。",
+    "url": "https://github.com/Frabbit2/memic",
+    "tags": [
+      "RP2040",
+      "MEMS麦克风",
+      "I2S",
+      "UAC2"
+    ],
+    "slug": "memic-mems-mic",
+    "summary": "Six jumper wires connect an RP2040 Pico mini to an INMP441 for a solderless ¥20 USB microphone with 48 kHz, 24-bit mono output.",
+    "images": [
+      "/media/memic-mems-mic/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C",
+      "topics": [],
+      "homepage": null,
+      "branch": "main"
+    }
+  },
+  {
+    "title": "Pi Reader：Pico 2 W 墨水屏阅读器，PC 预渲染、小板只翻页",
+    "channel": "GITHUB",
+    "author": "bjorngluck",
+    "time": "2026-12-26T14:32:59Z",
+    "desc": "树莓派 Pico 2 W + 7.5 寸 Waveshare 墨水屏的自制电子书阅读器：PC 或网关侧先把 EPUB/PDF/文本逐页预渲染成图片，Pico 只从 SD 卡解码显示，MicroPython 固件 MIT 开源；31 个打印外壳 STL（含 SD 托盘、按键柱塞、zip 绑线锚点）、渲染网关、mkdocs wiki 与测试全套刚开源，作者宣称一晚即可装出一台。",
+    "url": "https://github.com/bjorngluck/pi-reader",
+    "tags": [
+      "树莓派Pico",
+      "墨水屏",
+      "3D打印",
+      "阅读器"
+    ],
+    "slug": "pi-reader",
+    "summary": "A DIY e-ink book reader on a Raspberry Pi Pico 2 W and a 7.5\" Waveshare panel. A PC or gateway pre-renders EPUB/PDF/text into pages, so the Pico just decodes and shows them from SD. 3D-printable case, MicroPython, MIT.",
+    "images": [
+      "/media/pi-reader/cover.jpg"
+    ]
+  },
+  {
+    "title": "mame-tts 移植 ESP32：562KB 模型离线说日英，S3/P4 不联网实时合成",
+    "channel": "GITHUB",
+    "author": "kyoro353",
+    "time": "2026-12-26T14:29:50Z",
+    "desc": "把 mame-tts 用 C++ 重写塞进 ESP32-S3 / P4：RAM 269KB、模型 562KB，汉字假名混排和英文都能离线 24kHz 实时朗读，4 话者零样本换音，Arduino 库两行就能用。",
+    "url": "https://github.com/kyoro/mame-tts-esp32",
+    "tags": [
+      "ESP32-S3",
+      "ESP32-P4",
+      "TTS",
+      "离线语音"
+    ],
+    "slug": "mame-tts-esp32",
+    "images": [
+      "/media/mame-tts-esp32/cover.jpg"
+    ]
+  },
+  {
+    "title": "声音不出门：把旧 Echo Dot 2 改成本地语音 + 云端大脑的 AI 音箱",
+    "channel": "BLOG",
+    "author": "nakaji3",
+    "time": "2026-12-26T14:28:05Z",
+    "desc": "把二手 Echo Dot 2 代改造成\"音声不出家门\"的 AI 音箱：拾音与播报交给家中树莓派（Piper 日语合成约 0.3 秒、SenseVoice 识别约 1.1 秒），只把文字送往云端大模型，隐私留在局域网内；note 图文记录了从事前调查、Home Assistant 试运行到对话链路、实测，最后一步才改写 Echo 本体的五阶段推进法，附月 30–110 日元的费用测算。",
+    "url": "https://note.com/nakaji3/n/ncdb9db611ed2",
+    "tags": [
+      "树莓派",
+      "AI音箱",
+      "隐私",
+      "改造"
+    ],
+    "slug": "echo-dot-pi-speaker",
+    "summary": "古いEcho Dot第2世代を作り替え。聞き取りと読み上げは自宅のRaspberry Pi（Piper 合成約0.3秒、SenseVoice 認識約1.1秒）、考える部分だけクラウド。音声は家の中に留まり、外へ出るのは文字だけ。",
+    "images": [
+      "/media/echo-dot-pi-speaker/cover.jpg"
+    ]
+  },
+  {
+    "title": "口袋 Game Boy 全自制：Luckfox Pico 主板 + 自写模拟器 + 3D 打印壳",
+    "channel": "GITHUB",
+    "author": "Trion",
+    "time": "2026-12-26T13:49:20Z",
+    "desc": "RV1103 小板做的口袋掌机：KiCad 板开源、自带能出声的模拟器跑自制游戏、3D 打印外壳带十字键和 A/B 键，从板子到壳子复刻一台全流程齐活。",
+    "url": "https://github.com/Trion/retro-pocket",
+    "tags": [
+      "Luckfox",
+      "掌机",
+      "KiCad",
+      "复古游戏"
+    ],
+    "slug": "retro-pocket",
+    "images": [
+      "/media/retro-pocket.jpg"
+    ]
+  },
+  {
+    "title": "AsmoKaxa：全家共用的桌面日历盒子",
+    "channel": "GITHUB",
+    "author": "froggugugugu",
+    "time": "2026-12-26T13:47:56Z",
+    "desc": "给 Raspberry Pi 3 + 官方 7 寸触摸屏做的桌面日历：三人的 Google 日历行程在 800×480 上一屏显示月视图，名字取自巴斯克语「予定+盒子」；手机端配套 AsmoGu 应用录入，3D 打印外壳 STL 全套公开，机壳内外实拍照片齐全，MIT 协议。",
+    "url": "https://github.com/froggugugugu/AsmoKaxa",
+    "tags": [
+      "树莓派",
+      "日历",
+      "3D打印",
+      "家庭"
+    ],
+    "slug": "asmokaxa",
+    "summary": "A family shared desk calendar box on Raspberry Pi with a 7-inch display, showing three Google Calendars at once.",
+    "images": [
+      "/media/asmokaxa/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "topics": [],
+      "homepage": "https://froggugugugu.github.io/AsmoKaxa/"
+    }
+  },
+  {
+    "title": "LinTOS：ESP32-S3 反射屏开源掌机，一台机器装下文曲星和仙剑",
+    "channel": "GITHUB",
+    "author": "LinIT-L",
+    "time": "2026-12-26T12:55:00Z",
+    "desc": "ESP32-S3 + 4.2 寸 ST7305 反射屏（400×300 单色）的开源掌机系统 LinTOS：十类模拟器共用一套固件，BBK 4980 电子词典、文曲星 LavaX、GB/GBC、NES、Mega Drive、SMS/Game Gear、ArduBoy、暴龙机、仙剑奇侠传；四套硬件方案 PCB/原理图/BOM 全开源，不想打板可刷微雪现成板，网页在线刷机插 TF 卡即玩；内置 Lua 5.5 应用商店和无线探测、频谱仪等掌上运维工具，73★。",
+    "url": "https://github.com/LinIT-L/ESP32-S3-RLCD-BBK",
+    "tags": [
+      "ESP32-S3",
+      "掌机",
+      "模拟器",
+      "反射屏"
+    ],
+    "slug": "lintos-rlcd-handheld",
+    "summary": "Open-source ESP32-S3 handheld OS on a 4.2\" reflective LCD: ten emulators in one firmware (BBK dictionary, LavaX, GB/GBC, NES, Mega Drive, ArduBoy, Chinese RPG), fully open PCB/BOM hardware plans, Lua app store, web flasher.",
+    "images": [
+      "/media/lintos-rlcd-handheld/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 73,
+      "forks": 13,
+      "language": "C",
+      "topics": [],
+      "homepage": null
+    }
+  },
+  {
     "title": "Sharingan：给 M5Stack StopWatch 圆屏整火影写轮眼，27 只会眨眼放招",
     "channel": "GITHUB",
     "author": "yunho7687",
@@ -422,6 +1137,42 @@
     "summary": "Naruto Sharingan animations for the M5Stack StopWatch (ESP32-S3, round AMOLED): 27 eyes that blink, glance around, turn their patterns, glow, and react to shakes and taps.",
     "images": [
       "/media/sharingan/cover.jpg"
+    ]
+  },
+  {
+    "title": "三百日元的手机副屏改天气站：ESP32-S3 走 USB OTG 直出画面，不用手机不用电脑",
+    "channel": "BLOG",
+    "author": "touchlab",
+    "time": "2026-12-26T12:29:22Z",
+    "desc": "touchlab.jp 系列第 6 回：3COINS 卖的智能手机小副屏，这回彻底甩开手机——ESP32-S3 的 USB OTG 直接把天气画面推给屏幕，显示明日天气、气温、逐时预报和降水概率，插根 USB 线就独立运行。日文原文步骤完整。",
+    "url": "https://touchlab.jp/2026/12/3coins-sub-monitor-weather/",
+    "tags": [
+      "ESP32-S3",
+      "3COINS",
+      "副屏",
+      "DIY"
+    ],
+    "slug": "3coins-sub-monitor-weather",
+    "summary": "A 3COINS phone sub-monitor driven purely by an ESP32-S3 over USB OTG: a standalone weather display with forecast and precipitation, no phone or PC needed.",
+    "images": [
+      "/media/3coins-sub-monitor-weather/cover.jpg"
+    ]
+  },
+  {
+    "title": "给 Atari 2600 换芯：TIARA 从源头截走视频信号",
+    "channel": "HACKADAY",
+    "author": "Bryan Cockfield",
+    "time": "2026-12-26T12:00:00Z",
+    "desc": "2600 原机只出射频，接现代电视全靠转接堆叠。TheRetroChannel 的 TIARA 芯片直接焊在 TIA 上、从源头截走模拟视频：v1 高速缓冲偶有像素拖影，v2 换成边沿触发触发器重锁时序，输出干净得多。Hackaday 今天报道。",
+    "url": "https://hackaday.com/2026/12/26/improving-atari-video-output-by-several-decades/",
+    "tags": [
+      "Atari",
+      "Retro",
+      "Video"
+    ],
+    "slug": "atari-tiara-video",
+    "images": [
+      "/media/atari-tiara-video.jpg"
     ]
   },
   {
@@ -444,44 +1195,6 @@
     ]
   },
   {
-    "title": "l0destar：全开源车辆追踪器，nRF9151 加 KiCad 参考设计，能自己打板复刻",
-    "channel": "GITHUB",
-    "author": "m4rkw",
-    "time": "2026-05-07T19:31:03Z",
-    "desc": "这款车辆追踪器刚获 Hackaday 报道，收录时有 49 星。Nordic nRF9151 SiP 集成 LTE-M/NB-IoT 和 GNSS，睡眠功耗低于 0.2 mW。板上用 LT8609A 降压、ASM330LHHX IMU 感知加速度唤醒，支持 CAN 和 K-Line 车辆诊断。KiCad 参考设计、外壳 CAD、固件和自托管服务端全部开源，硬件采用 CERN-OHL-P-2.0，固件采用 Apache-2.0。v2.1 至 v3.3 已打板并完成台架实测，v3.4 已完成设计。README 列出了已知缺陷和免责声明，设计灵感来自 Geolink Opentracker 和 Fortebit Polaris。",
-    "url": "https://github.com/m4rkw/l0destar",
-    "tags": [
-      "开源硬件",
-      "车辆追踪",
-      "LTE",
-      "GNSS",
-      "KiCad"
-    ],
-    "slug": "l0destar",
-    "summary": "A fully open-source vehicle tracker: Nordic nRF9151 (LTE-M/NB-IoT + GNSS), under 0.2 mW sleep, CAN + K-Line diagnostics, KiCad reference design, open enclosure CAD, firmware and self-hosted server. Boards v2.1-v3.3 built and bench tested.",
-    "images": [
-      "/media/l0destar/cover.jpg"
-    ]
-  },
-  {
-    "title": "M5Stack CoreP4X 变声控挂绳终端：按键说话，回答在 ESP32-P4 本地合成",
-    "channel": "GITHUB",
-    "author": "kakignu",
-    "time": "2026-12-26T17:02:50Z",
-    "desc": "非官方个人作品：按住 M5Stack CoreP4X 说话向 Claude Duet / ChatGPT Dots 提问，回答用屏幕加语音返回，读出的声音在端内 ESP32-P4 本地合成，不用外部 TTS，源码已公开。",
-    "url": "https://github.com/kakignu/p4x-charm",
-    "tags": [
-      "ESP32-P4",
-      "M5Stack",
-      "语音",
-      "LLM终端"
-    ],
-    "slug": "p4x-charm",
-    "images": [
-      "/media/p4x-charm/cover.jpg"
-    ]
-  },
-  {
     "title": "Fresnel Guard：两块 ESP32 拉一条看不见的 Wi-Fi 绊线",
     "channel": "GITHUB",
     "author": "adriancubasalvarez",
@@ -497,6 +1210,158 @@
     "slug": "fresnel-guard",
     "images": [
       "/media/fresnel-guard/cover.jpg"
+    ]
+  },
+  {
+    "title": "插卡音响 PCB：嘉立创工程开源，沿网络表逐段读板",
+    "channel": "GITHUB",
+    "author": "M1Chen90517",
+    "time": "2026-12-26T11:09:18Z",
+    "desc": "嘉立创 EDA 专业版工程（board.epro2）导入即可下单复刻：TF 卡、USB、AD_KEY 电阻网络按键、模拟音频、功放输出五条信号路径在 index.html 里逐段走查并带信号动画；附 parts.csv 器件表、nets.csv 网络表和 verify.py 网络表自检脚本，AC1082 与 HXJ9002 方案，板图即工程自带预览渲染",
+    "url": "https://github.com/M1Chen90517/Audio-Player-PCB",
+    "tags": [
+      "PCB",
+      "嘉立创EDA",
+      "音频"
+    ],
+    "slug": "audio-player-pcb",
+    "summary": "An open EasyEDA-Pro card-speaker board: TF-card and USB input paths, AD_KEY resistor keypad and amp output walked segment by segment in an animated index.html, with BOM/netlist CSVs and a verify.py netlist self-check.",
+    "images": [
+      "/media/audio-player-pcb/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "topics": [],
+      "homepage": null
+    }
+  },
+  {
+    "title": "PicoCalc 灌进 CRT 风 AI 终端：桌宠、agent 对话、语音播报全塞进键盘小掌机",
+    "channel": "GITHUB",
+    "author": "fwz233-RE",
+    "time": "2026-12-26T10:22:21Z",
+    "desc": "Pi Zero 2 W 驱动 ClockworkPi PicoCalc：CRT 绿屏 UI、本机 agent 对话 + AI Bash、拼音输入、流式 TTS 语音播报和定时提醒，repo 带装机脚本和真机九宫格演示，PicoCalc 用户跑个脚本就能复刻。",
+    "url": "https://github.com/fwz233-RE/PicoCalc-Dafeiyu-Pi",
+    "tags": [
+      "树莓派",
+      "PicoCalc",
+      "AI 终端",
+      "掌机"
+    ],
+    "slug": "picocalc-dafeiyu-pi",
+    "images": [
+      "/media/picocalc-dafeiyu-pi.jpg"
+    ]
+  },
+  {
+    "title": "Snap32：ESP32-CAM 口袋相机，带取景小屏，拍完 Wi-Fi 直连看图",
+    "channel": "GITHUB",
+    "author": "omerfarukkocaoglu",
+    "time": "2026-12-26T09:56:15Z",
+    "desc": "口袋尺寸的 ESP32-CAM 数码相机：小 LCD 实时取景，快门键拍照存 microSD，三种预览配置，拍完 Wi-Fi 直连用手机看图，USB-C 供电。3D 打印外壳全套放出，README 十张实拍图从整机拍到内部结构。",
+    "url": "https://github.com/omerfarukkocaoglu/Snap32",
+    "tags": [
+      "ESP32-CAM",
+      "相机",
+      "3D 打印"
+    ],
+    "slug": "snap32",
+    "summary": "A pocket-sized ESP32-CAM camera with live LCD viewfinder, three preview profiles, wireless photo access and a 3D-printed enclosure — ten real photos in the README.",
+    "images": [
+      "/media/snap32/cover.jpg"
+    ]
+  },
+  {
+    "title": "98 克的 ESP32 穿越机：XIAO S3 飞控 + C3 遥控器，自制 KiCad 板",
+    "channel": "GITHUB",
+    "author": "vhmedofficial",
+    "time": "2026-12-26T09:48:33Z",
+    "desc": "微型四轴：Seeed XIAO ESP32-S3 当飞控、ESP32-C3 Super Mini 做手持发射机，自制 KiCad PCB 带 5V 升压，3D 打印机架从 109g 减重到 98g，ESP-NOW 通信，Betaflight 调 PID。仓库带 CAD 到打印、组装、遥控器和 PID 调参的全程图集，还有在线 3D 机架查看器。",
+    "url": "https://github.com/vhmedofficial/sky-racer-drone",
+    "tags": [
+      "ESP32",
+      "Drone",
+      "PCB"
+    ],
+    "slug": "sky-racer-micro-quad",
+    "images": [
+      "/media/sky-racer-micro-quad.jpg"
+    ]
+  },
+  {
+    "title": "给 Bosch 电助力车做块自制仪表：ESP32-S3 AMOLED 触屏读官方 LDI 接口",
+    "channel": "GITHUB",
+    "author": "ItsYouTubeTime",
+    "time": "2026-12-26T09:41:26Z",
+    "desc": "用 Waveshare ESP32-S3-Touch-AMOLED-2.41 给 Bosch smart system 电助力车做的开源替代仪表，走蓝牙读官方公开的 Live Data Interface：速度/功率/踏频/电量等 17 项数据，最多 8 页 7 种布局直接在屏上编辑，亮度跟随车上光感，无 Wi-Fi 无云无账号。beta 阶段，真车连接尚未实测，作者欢迎反馈。",
+    "url": "https://github.com/ItsYouTubeTime/ebike-live-display",
+    "tags": [
+      "ESP32",
+      "eBike",
+      "Display"
+    ],
+    "slug": "bosch-ebike-display",
+    "images": [
+      "/media/bosch-ebike-display.jpg"
+    ]
+  },
+  {
+    "title": "三百块的 ESP32-C3 也能离线说话了：Koyori-TTS Nano 合入无 FPU 支持",
+    "channel": "GITHUB",
+    "author": "yossy79",
+    "time": "2026-12-26T09:09:54Z",
+    "desc": "轻量日语离线语音合成引擎，支持 ESP32/C3/S3/P4，24kHz 16bit 输出，不需要联网也不需要 PSRAM。今天发的 v2.0.3 合入社区 PR，无 FPU 的 ESP32-C3 靠整数运算优化也能实时合成，速度约两倍实时。133★，浏览器里还能直接试。",
+    "url": "https://github.com/yossy79/Koyori-TTS-Nano",
+    "tags": [
+      "ESP32",
+      "TTS",
+      "Audio"
+    ],
+    "slug": "koyori-tts-nano",
+    "images": [
+      "/media/koyori-tts-nano.jpg"
+    ]
+  },
+  {
+    "title": "考勤第二版：rfid-attendance-pcb 把 ESP32 读卡器画成 99×99 两层板",
+    "channel": "GITHUB",
+    "author": "OnlyLej",
+    "time": "2026-12-26T07:37:32Z",
+    "desc": "菲律宾高中生的毕业式考勤板 v2：ESP32 DevKit 居中，RC522/SD 卡/OLED/蜂鸣器分区排布，DS3231 走时、1A 锂电充电、SW 拨码切换模式，KiCad 10 工程连 zip 一起开源，配套固件在 rfid-attendance-esp。两层 99×99mm，直接可下单打样。",
+    "url": "https://github.com/OnlyLej/rfid-attendance-pcb",
+    "tags": [
+      "PCB",
+      "KiCad",
+      "RFID"
+    ],
+    "slug": "rfid-attendance-pcb",
+    "images": [
+      "/media/rfid-attendance-pcb.jpg"
+    ]
+  },
+  {
+    "title": "给服务器机架配一只会看门的机器人：OLED 眼睛 + 灯 + 蜂鸣器报警",
+    "channel": "GITHUB",
+    "author": "foxik0070",
+    "time": "2026-12-26T06:43:40Z",
+    "desc": "树莓派 Zero 2 W 做的物理监控伴侣：OLED 上画动画眼睛，NeoPixel 灯带和蜂鸣器配合，轮询自家 Sentinel Commander 的 REST API，服务器出事故时用表情、灯光和声音报警，另带 Web UI。机架状态第一次有了个会瞪眼的实体。",
+    "url": "https://github.com/foxik0070/sentinel-hw",
+    "tags": [
+      "Raspberry Pi",
+      "Monitor",
+      "Gadget"
+    ],
+    "slug": "sentinel-hw",
+    "images": [
+      "/media/sentinel-hw.jpg"
     ]
   },
   {
@@ -518,355 +1383,20 @@
     ]
   },
   {
-    "title": "WayDial：ESP32 小屏变 Waze 导航仪表，地图和限速牌实时上屏",
+    "title": "OZEX NEXUS：ESP32-S3 桌面互动伴侣，会瞪眼的独立小机器",
     "channel": "GITHUB",
-    "author": "trungtranchplay",
-    "time": "2026-12-26T04:34:50Z",
-    "desc": "给摩托车用的 ESP32 导航小屏：从 Waze 手机端取地图、路线和限速/警示信息实时画上屏，固件开源，README 配了地图、导航、摩托车实装多张图。",
-    "url": "https://github.com/trungtranchplay/waydial-source",
-    "tags": [
-      "ESP32",
-      "导航",
-      "Waze",
-      "摩托车"
-    ],
-    "slug": "waydial-source",
-    "images": [
-      "/media/waydial-source/cover.jpg"
-    ]
-  },
-  {
-    "title": "Pico 插上联机线：和真 Game Boy 打宝可梦，还会预判几步",
-    "channel": "GITHUB",
-    "author": "minaru-C",
-    "time": "2026-12-26T03:55:01Z",
-    "desc": "一块 Raspberry Pi Pico 通过联机线和一代宝可梦真机对战、交换精灵，自带会往后想几步的 AI，仓里有对战/交换演示 GIF 和真机实拍。",
-    "url": "https://github.com/minaru-C/kanto-lab",
-    "tags": [
-      "Raspberry Pi Pico",
-      "Game Boy",
-      "AI",
-      "联机线"
-    ],
-    "slug": "kanto-lab",
-    "images": [
-      "/media/kanto-lab/cover.jpg"
-    ]
-  },
-  {
-    "title": "ESP32-S3 被抠出 1.84–2.79 GHz 软件电台：no_std Rust SDR 框架，OTA 实测全公开",
-    "channel": "GITHUB",
-    "author": "offlabelsilicon",
-    "time": "2026-12-26T00:59:21Z",
-    "desc": "裸机 no_std Rust SDR 框架：IQ DMA、128 位 PIE SIMD、硬 AES-128，DECT/Zigbee/BLE/雷达/实时频谱等 22 个独立固件示例，2.475 GHz 空口实测波形和基准数据全在 docs。默认只收不发，TX 要显式开。两天 23 星。",
-    "url": "https://github.com/offlabelsilicon/esp32-sdr-rs",
+    "author": "codebyzeroo-svg",
+    "time": "2026-12-26T06:17:50Z",
+    "desc": "ESP32-S3 桌面互动伴侣：小屏跑表情动画（会瞪眼、有情绪的眼睛），可独立运行也能 Wi-Fi/蓝牙连线，配 Python PC bridge 把电脑侧事件推给设备组成可扩展互动生态；README 有全套装机实拍照和分模块说明，固件加 Python 桥接器都能自己复刻，作者 TikTok 有演示视频",
+    "url": "https://github.com/codebyzeroo-svg/ozex-nexus",
     "tags": [
       "ESP32-S3",
-      "SDR",
-      "Rust",
-      "射频"
+      "桌面伴侣",
+      "显示"
     ],
-    "slug": "esp32-sdr-rs",
+    "slug": "ozex-nexus",
     "images": [
-      "/media/esp32-sdr-rs/cover.jpg"
-    ]
-  },
-  {
-    "title": "DeskNode：ESP32-S3 小屏挂桌边，CPU/GPU/磁盘/室温一眼看全",
-    "channel": "GITHUB",
-    "author": "nasbarok",
-    "time": "2026-12-24T16:19:59Z",
-    "desc": "Waveshare ESP32-S3 带 2.8 寸触摸屏，USB 连 Windows 侧 agent 显示 CPU/GPU/RAM/网络/磁盘和房间温度，兼顾环境氛围灯，浏览器直接刷固件，12-24 刚加了带悬臂和桌夹的 3D 打印外壳。",
-    "url": "https://github.com/nasbarok/desknode",
-    "tags": [
-      "ESP32-S3",
-      "桌面仪表",
-      "触摸屏",
-      "3D打印"
-    ],
-    "slug": "desknode",
-    "images": [
-      "/media/desknode/cover.jpg"
-    ]
-  },
-  {
-    "title": "VTX-BOY：XIAO ESP32S3 攒低延迟 FPV 图传，数字 OSD 加 MP4 录像全套开源",
-    "channel": "GITHUB",
-    "author": "walkunaikera",
-    "time": "2026-12-26T15:40:14Z",
-    "desc": "用 XIAO ESP32S3 / ATOM Lite 这类便宜板子搭免执照 FPV：低延迟图传、数字 OSD、MP4 录画，Android/PC 看图端刚更 v5.0.1，室内飞穿越和特技都行，固件和上位机全套开源。",
-    "url": "https://github.com/kera-fpv/vtx-boy",
-    "tags": [
-      "FPV",
-      "ESP32-S3",
-      "图传",
-      "穿越机"
-    ],
-    "slug": "vtx-boy",
-    "images": [
-      "/media/vtx-boy/cover.jpg"
-    ]
-  },
-  {
-    "title": "mame-tts 移植 ESP32：562KB 模型离线说日英，S3/P4 不联网实时合成",
-    "channel": "GITHUB",
-    "author": "kyoro353",
-    "time": "2026-12-26T14:29:50Z",
-    "desc": "把 mame-tts 用 C++ 重写塞进 ESP32-S3 / P4：RAM 269KB、模型 562KB，汉字假名混排和英文都能离线 24kHz 实时朗读，4 话者零样本换音，Arduino 库两行就能用。",
-    "url": "https://github.com/kyoro/mame-tts-esp32",
-    "tags": [
-      "ESP32-S3",
-      "ESP32-P4",
-      "TTS",
-      "离线语音"
-    ],
-    "slug": "mame-tts-esp32",
-    "images": [
-      "/media/mame-tts-esp32/cover.jpg"
-    ]
-  },
-  {
-    "title": "Pico 控制真 iPhone：USB MIDI+HID 免越狱，LLM agent 亲自点屏幕",
-    "channel": "GITHUB",
-    "author": "niw",
-    "time": "2026-12-25T16:36:56Z",
-    "desc": "RP2040 固件做成 USB MIDI+HID 复合设备，不申请任何 iOS 特权就能读屏、点按；配套 agent App 用 Anthropic/OpenAI/本地模型看着屏幕自己操作 iPhone，源码和固件全开源。",
-    "url": "https://github.com/niw/MobileAutomation",
-    "tags": [
-      "Raspberry Pi Pico",
-      "RP2040",
-      "iOS",
-      "Agent"
-    ],
-    "slug": "mobile-automation",
-    "images": [
-      "/media/mobile-automation/cover.jpg"
-    ]
-  },
-  {
-    "title": "Tessera：几十块的 ESP32 触摸屏变 Home Assistant 墙面板，2.8 到 10.1 寸都吃",
-    "channel": "GITHUB",
-    "author": "MaxGramser",
-    "time": "2026-09-12T08:05:49Z",
-    "desc": "给 Home Assistant 做的开源触摸面板：CYD、Guition、Waveshare 便宜 ESP32 屏全适配，网页编辑器拖界面，1.9k 星还在活跃更新。",
-    "url": "https://github.com/MaxGramser/homeassistant_espscreen",
-    "tags": [
-      "Home Assistant",
-      "ESP32",
-      "触摸屏",
-      "智能家居"
-    ],
-    "slug": "tessera",
-    "images": [
-      "/media/tessera/cover.jpg"
-    ]
-  },
-  {
-    "title": "口袋 Game Boy 全自制：Luckfox Pico 主板 + 自写模拟器 + 3D 打印壳",
-    "channel": "GITHUB",
-    "author": "Trion",
-    "time": "2026-12-26T13:49:20Z",
-    "desc": "RV1103 小板做的口袋掌机：KiCad 板开源、自带能出声的模拟器跑自制游戏、3D 打印外壳带十字键和 A/B 键，从板子到壳子复刻一台全流程齐活。",
-    "url": "https://github.com/Trion/retro-pocket",
-    "tags": [
-      "Luckfox",
-      "掌机",
-      "KiCad",
-      "复古游戏"
-    ],
-    "slug": "retro-pocket",
-    "images": [
-      "/media/retro-pocket.jpg"
-    ]
-  },
-  {
-    "title": "PicoCalc 灌进 CRT 风 AI 终端：桌宠、agent 对话、语音播报全塞进键盘小掌机",
-    "channel": "GITHUB",
-    "author": "fwz233-RE",
-    "time": "2026-12-26T10:22:21Z",
-    "desc": "Pi Zero 2 W 驱动 ClockworkPi PicoCalc：CRT 绿屏 UI、本机 agent 对话 + AI Bash、拼音输入、流式 TTS 语音播报和定时提醒，repo 带装机脚本和真机九宫格演示，PicoCalc 用户跑个脚本就能复刻。",
-    "url": "https://github.com/fwz233-RE/PicoCalc-Dafeiyu-Pi",
-    "tags": [
-      "树莓派",
-      "PicoCalc",
-      "AI 终端",
-      "掌机"
-    ],
-    "slug": "picocalc-dafeiyu-pi",
-    "images": [
-      "/media/picocalc-dafeiyu-pi.jpg"
-    ]
-  },
-  {
-    "title": "立创 ESP32-S3 变双站雷达：脉冲压缩、距离多普勒、空口对时全套开源",
-    "channel": "GITHUB",
-    "author": "scarletcola8-cmd",
-    "time": "2026-12-23T13:14:18Z",
-    "desc": "把 Wi-Fi 射频当雷达用：raw IQ 软件无线电 + 双站 LFM 雷达实时脉冲压缩、range-Doppler 实拍图、空口双向时间频率传递，作者全套实验数据和脚本开源，30 块钱的立创板就能复刻。",
-    "url": "https://github.com/scarletcola8-cmd/esp32-s3-rf-experiments",
-    "tags": [
-      "ESP32-S3",
-      "雷达",
-      "SDR",
-      "射频"
-    ],
-    "slug": "esp32-s3-rf-experiments",
-    "images": [
-      "/media/esp32-s3-rf-experiments.jpg"
-    ]
-  },
-  {
-    "title": "把 ESP32 刷成一张 eSIM 卡：freeEUICC-HW 跑通 SGP.26，手机蓝牙就能下套餐",
-    "channel": "GITHUB",
-    "author": "cyyself",
-    "time": "2026-11-29T17:10:47Z",
-    "desc": "用 Rust 把 ESP32-S3 变成一张真 eSIM（SGP.26）：开发板接 SIM 转接板，手机装 NekokoLPA 走 BLE 下载和启用运营商配置文件，写卡、抓包、搭测试基站的成本一下打下来，284★ 今天在 X 上被翻出来热传。",
-    "url": "https://github.com/cyyself/freeEUICC-HW",
-    "tags": [
-      "ESP32-S3",
-      "eSIM",
-      "Rust",
-      "射频"
-    ],
-    "slug": "freeeuicc-hw",
-    "images": [
-      "/media/freeeuicc-hw.jpg"
-    ]
-  },
-  {
-    "title": "口袋 Tailscale 出口站：RecoveryGateway 给 ESP32-S3 电视棒加 LCD 状态屏",
-    "channel": "GITHUB",
-    "author": "Mattboxx",
-    "time": "2026-12-24T20:17:35Z",
-    "desc": "202★ 的 RecoveryGateway：一块 ESP32-S3 电视棒当 Tailscale 出口节点，Telegram/ntfy 唤醒局域网机器、子网路由、给 IoT 续命。Paul O'Brien 的 PR 76 给带屏的电视棒加了 LCD 状态页：Home、Traffic、Tailnet、Health、Watched 一屏一块，推上带实拍图，固件从 PR 分支刷入即可。",
-    "url": "https://github.com/Mattboxx/RecoveryGateway",
-    "tags": [
-      "ESP32-S3",
-      "Tailscale",
-      "LCD"
-    ],
-    "slug": "recoverygateway-dongle-lcd",
-    "images": [
-      "/media/recoverygateway-dongle-lcd.jpg"
-    ]
-  },
-  {
-    "title": "给 Atari 2600 换芯：TIARA 从源头截走视频信号",
-    "channel": "HACKADAY",
-    "author": "Bryan Cockfield",
-    "time": "2026-12-26T12:00:00Z",
-    "desc": "2600 原机只出射频，接现代电视全靠转接堆叠。TheRetroChannel 的 TIARA 芯片直接焊在 TIA 上、从源头截走模拟视频：v1 高速缓冲偶有像素拖影，v2 换成边沿触发触发器重锁时序，输出干净得多。Hackaday 今天报道。",
-    "url": "https://hackaday.com/2026/12/26/improving-atari-video-output-by-several-decades/",
-    "tags": [
-      "Atari",
-      "Retro",
-      "Video"
-    ],
-    "slug": "atari-tiara-video",
-    "images": [
-      "/media/atari-tiara-video.jpg"
-    ]
-  },
-  {
-    "title": "1998 年的 Game Boy 给 Claude 按确认键：Wire Chat 把手柄变硬件 Buddy",
-    "channel": "BLOG",
-    "author": "James Brine",
-    "time": "2026-12-26T04:00:00Z",
-    "desc": "GBC 没蓝牙没 Wi-Fi，只有个联机口：Claude 桌面端 → 蓝牙 → ESP32-S3 → 联机电缆 → 掌机。屏上小家伙连着时干活、要权限时紧张，A 键同意 B 键拒绝，ROM 1.2 + 桥固件 1.3 已答过真实权限弹窗。协议来自 Anthropic 开源的 Hardware Buddy（anthropics/claude-desktop-buddy，2.7k★），Wire Chat 源码也已放出，博客带实机照片。",
-    "url": "https://jamesbrine.com.au/wire-chat-claude-hardware-buddy-game-boy-color/",
-    "tags": [
-      "Game Boy",
-      "ESP32-S3",
-      "Claude"
-    ],
-    "slug": "gbc-claude-buddy",
-    "images": [
-      "/media/gbc-claude-buddy.jpg"
-    ]
-  },
-  {
-    "title": "考勤第二版：rfid-attendance-pcb 把 ESP32 读卡器画成 99×99 两层板",
-    "channel": "GITHUB",
-    "author": "OnlyLej",
-    "time": "2026-12-26T07:37:32Z",
-    "desc": "菲律宾高中生的毕业式考勤板 v2：ESP32 DevKit 居中，RC522/SD 卡/OLED/蜂鸣器分区排布，DS3231 走时、1A 锂电充电、SW 拨码切换模式，KiCad 10 工程连 zip 一起开源，配套固件在 rfid-attendance-esp。两层 99×99mm，直接可下单打样。",
-    "url": "https://github.com/OnlyLej/rfid-attendance-pcb",
-    "tags": [
-      "PCB",
-      "KiCad",
-      "RFID"
-    ],
-    "slug": "rfid-attendance-pcb",
-    "images": [
-      "/media/rfid-attendance-pcb.jpg"
-    ]
-  },
-  {
-    "title": "三百块的 ESP32-C3 也能离线说话了：Koyori-TTS Nano 合入无 FPU 支持",
-    "channel": "GITHUB",
-    "author": "yossy79",
-    "time": "2026-12-26T09:09:54Z",
-    "desc": "轻量日语离线语音合成引擎，支持 ESP32/C3/S3/P4，24kHz 16bit 输出，不需要联网也不需要 PSRAM。今天发的 v2.0.3 合入社区 PR，无 FPU 的 ESP32-C3 靠整数运算优化也能实时合成，速度约两倍实时。133★，浏览器里还能直接试。",
-    "url": "https://github.com/yossy79/Koyori-TTS-Nano",
-    "tags": [
-      "ESP32",
-      "TTS",
-      "Audio"
-    ],
-    "slug": "koyori-tts-nano",
-    "images": [
-      "/media/koyori-tts-nano.jpg"
-    ]
-  },
-  {
-    "title": "给 Bosch 电助力车做块自制仪表：ESP32-S3 AMOLED 触屏读官方 LDI 接口",
-    "channel": "GITHUB",
-    "author": "ItsYouTubeTime",
-    "time": "2026-12-26T09:41:26Z",
-    "desc": "用 Waveshare ESP32-S3-Touch-AMOLED-2.41 给 Bosch smart system 电助力车做的开源替代仪表，走蓝牙读官方公开的 Live Data Interface：速度/功率/踏频/电量等 17 项数据，最多 8 页 7 种布局直接在屏上编辑，亮度跟随车上光感，无 Wi-Fi 无云无账号。beta 阶段，真车连接尚未实测，作者欢迎反馈。",
-    "url": "https://github.com/ItsYouTubeTime/ebike-live-display",
-    "tags": [
-      "ESP32",
-      "eBike",
-      "Display"
-    ],
-    "slug": "bosch-ebike-display",
-    "images": [
-      "/media/bosch-ebike-display.jpg"
-    ]
-  },
-  {
-    "title": "一根细线吊个圆盘测风速：树莓派相机 200Hz 追踪，气流里零供电部件",
-    "channel": "GITHUB",
-    "author": "Aryan-Rishi",
-    "time": "2026-12-26T00:19:10Z",
-    "desc": "UCL 传感器课程项目：50mm 圆盘用四根细线吊在风洞里，气流推它位移、重力拉它回位，位移就是风速。Pi HQ 相机在壁外 120fps 拍摄，Compute Module 5 用扩展卡尔曼滤波追踪标记点，200Hz 输出风速和不确定度，静息追踪噪声 3-5µm。附标定数据、CAD、风洞日志和报告复现脚本。",
-    "url": "https://github.com/Aryan-Rishi/Thread-Pendulum-Airspeed-Sensor",
-    "tags": [
-      "Raspberry Pi",
-      "Sensor",
-      "Instrumentation"
-    ],
-    "slug": "thread-pendulum-airspeed",
-    "images": [
-      "/media/thread-pendulum-airspeed.jpg"
-    ]
-  },
-  {
-    "title": "两块 P2.5 面板拼出 128×128：Pi Zero 2 W 跑 30-60fps 实时动画",
-    "channel": "GITHUB",
-    "author": "tabilzad",
-    "time": "2026-12-26T05:55:41Z",
-    "desc": "320×320mm 的 LED 矩阵屏，两块 P2.5 HUB75 面板加一块树莓派 Zero 2 W，numpy 实时渲染十种动画（霓虹/万花筒/火焰等），还能接收 Resolume Arena 推来的帧当舞台直播屏，ssh 一条命令切换信源，也可显示 Web API 喂的数据页，附 3D 打印外壳文件。",
-    "url": "https://github.com/tabilzad/ledmatrix",
-    "tags": [
-      "Raspberry Pi",
-      "LED Matrix",
-      "Display"
-    ],
-    "slug": "ledmatrix-zero2w",
-    "images": [
-      "/media/ledmatrix-zero2w.jpg"
+      "/media/ozex-nexus/cover.jpg"
     ]
   },
   {
@@ -885,253 +1415,6 @@
     "images": [
       "/media/low-cost-rov.jpg"
     ]
-  },
-  {
-    "title": "98 克的 ESP32 穿越机：XIAO S3 飞控 + C3 遥控器，自制 KiCad 板",
-    "channel": "GITHUB",
-    "author": "vhmedofficial",
-    "time": "2026-12-26T09:48:33Z",
-    "desc": "微型四轴：Seeed XIAO ESP32-S3 当飞控、ESP32-C3 Super Mini 做手持发射机，自制 KiCad PCB 带 5V 升压，3D 打印机架从 109g 减重到 98g，ESP-NOW 通信，Betaflight 调 PID。仓库带 CAD 到打印、组装、遥控器和 PID 调参的全程图集，还有在线 3D 机架查看器。",
-    "url": "https://github.com/vhmedofficial/sky-racer-drone",
-    "tags": [
-      "ESP32",
-      "Drone",
-      "PCB"
-    ],
-    "slug": "sky-racer-micro-quad",
-    "images": [
-      "/media/sky-racer-micro-quad.jpg"
-    ]
-  },
-  {
-    "title": "17 块双面 PCB 艺术板图鉴：哈利波特魂器、我的世界、罗小黑，附嘉立创工程",
-    "channel": "GITHUB",
-    "author": "chen-zip",
-    "time": "2026-12-26T03:58:30Z",
-    "desc": "17 件双面 PCB 艺术板合集，34 个面的正反面高清图全部放出，每件附 .epro2 工程文件可直接在嘉立创 EDA 专业版打开复刻或改图，有整包下载和 SHA256 校验值。系列含哈利波特七魂器、我的世界、羊年、罗小黑等。",
-    "url": "https://github.com/chen-zip/pcb-art-boards",
-    "tags": [
-      "PCB",
-      "嘉立创EDA",
-      "Art"
-    ],
-    "slug": "pcb-art-boards",
-    "images": [
-      "/media/pcb-art-boards.jpg"
-    ]
-  },
-  {
-    "title": "给服务器机架配一只会看门的机器人：OLED 眼睛 + 灯 + 蜂鸣器报警",
-    "channel": "GITHUB",
-    "author": "foxik0070",
-    "time": "2026-12-26T06:43:40Z",
-    "desc": "树莓派 Zero 2 W 做的物理监控伴侣：OLED 上画动画眼睛，NeoPixel 灯带和蜂鸣器配合，轮询自家 Sentinel Commander 的 REST API，服务器出事故时用表情、灯光和声音报警，另带 Web UI。机架状态第一次有了个会瞪眼的实体。",
-    "url": "https://github.com/foxik0070/sentinel-hw",
-    "tags": [
-      "Raspberry Pi",
-      "Monitor",
-      "Gadget"
-    ],
-    "slug": "sentinel-hw",
-    "images": [
-      "/media/sentinel-hw.jpg"
-    ]
-  },
-  {
-    "title": "宜家电子挂钟改公交到站牌：Pico 2 W 实时刷 Transperth 班次",
-    "channel": "GITHUB",
-    "author": "patrick-morrison",
-    "time": "2026-12-26T02:43:27Z",
-    "desc": "宜家 KORTLINJE 电子墨水挂钟塞进树莓派 Pico 2 W，屏幕实时显示珀斯 Transperth 910 线等班次还有几分钟到站，可选接入 Home Assistant。仓库带接线点位说明、改装照片和 pico 项目源码。",
-    "url": "https://github.com/patrick-morrison/transperth-clock-public",
-    "tags": [
-      "Raspberry Pi Pico",
-      "ePaper",
-      "IKEA改造"
-    ],
-    "slug": "transperth-ikea-clock",
-    "images": [
-      "/media/transperth-ikea-clock.jpg"
-    ]
-  },
-  {
-    "title": "16 键发光宏键盘：Pico 驱动，配桌面 App 和音乐灯效",
-    "channel": "GITHUB",
-    "author": "ConnorSawaya",
-    "time": "2026-12-26T01:08:51Z",
-    "desc": "树莓派 Pico 驱动的 16 键宏键盘：每键 RGB、快捷键映射，配 Mac/Windows 配置应用改键色和动作，音乐模式下外壳一圈灯带跟着节奏跑，3D 打印外壳文件一并给出。",
-    "url": "https://github.com/ConnorSawaya/pico-macropad",
-    "tags": [
-      "Raspberry Pi Pico",
-      "键盘",
-      "3D打印"
-    ],
-    "slug": "pico-macropad",
-    "images": [
-      "/media/pico-macropad.jpg"
-    ]
-  },
-  {
-    "title": "DECKY：把几十块的 ESP32 触摸小屏变成 PC 状态甲板",
-    "channel": "GITHUB",
-    "author": "crazyramirez",
-    "time": "2026-11-13T17:08:02Z",
-    "desc": "给 Guition JC1060P470C、JC4827W543、JC3248W535 等 ESP32 触摸屏写的一套固件：局域网内实时显示 PC 的 CPU/GPU/RAM 遥测、媒体控制、多城天气和加密行情，全程本地不连云，适配四款常见触摸屏板子。",
-    "url": "https://github.com/crazyramirez/DECKY-Firmware",
-    "tags": [
-      "ESP32",
-      "显示屏",
-      "桌面工具"
-    ],
-    "slug": "decky-esp32-deck",
-    "images": [
-      "/media/decky-esp32-deck.jpg"
-    ]
-  },
-  {
-    "title": "DOTTED：4096 颗 RGB LED 相框，手机网页直接传图",
-    "channel": "HACKADAY",
-    "author": "Arnova Sharma",
-    "time": "2026-12-24T00:00:00Z",
-    "desc": "两块 64×32 HUB75 面板拼成 64×64、共 4096 颗 RGB LED 的相框，Raspberry Pi Pico W 当大脑：手机开网页就能发照片、短视频、像素画、文字和时钟，断电后还记住最后一帧。项目页在 hackaday.io。",
-    "url": "https://hackaday.io/project/207925-dotted-a-smart-photo-frame-made-of-4-096-leds",
-    "tags": [
-      "LED矩阵",
-      "HUB75",
-      "Raspberry Pi Pico"
-    ],
-    "slug": "dotted-led-photo-frame",
-    "images": [
-      "/media/dotted-led-photo-frame.jpg"
-    ]
-  },
-  {
-    "title": "CYD 杂牌黄屏体检工具，刷一次固件查型号、出硬件报告",
-    "channel": "GITHUB",
-    "author": "HenrysCat",
-    "time": "2026-07-19T15:16:26Z",
-    "desc": "买来的 ESP32-2432S028 小黄屏（Cheap Yellow Display）到底是哪一款？刷入这套开源固件就能识别具体型号，逐项自检并生成完整硬件报告。仓库提供 PlatformIO 工程，采用 MIT 协议。",
-    "url": "https://github.com/HenrysCat/ESP32-2432S028-CYD-Diagnostic-Tool",
-    "tags": [
-      "ESP32",
-      "显示屏",
-      "诊断工具",
-      "DIY"
-    ],
-    "slug": "cyd-diagnostic-tool",
-    "images": [
-      "/media/cyd-diagnostic-tool.jpg"
-    ]
-  },
-  {
-    "title": "Spark 让旧安卓手机当上桌面机器人的脸和大脑",
-    "channel": "GITHUB",
-    "author": "AYproject",
-    "time": "2026-12-25T05:40:22Z",
-    "desc": "吃灰的安卓手机装上 Spark，就能通过 BLE 遥控 Seeed XIAO Robot Kit，屏幕负责做表情，手机还管语音交互。Kotlin/Compose 安卓 App 和 ESP32-S3 固件都开源，附中文 README。",
-    "url": "https://github.com/AYproject/XIAO-Robot-Lab",
-    "tags": [
-      "ESP32-S3",
-      "机器人",
-      "安卓",
-      "BLE"
-    ],
-    "slug": "xiao-robot-lab",
-    "images": [
-      "/media/xiao-robot-lab.jpg"
-    ]
-  },
-  {
-    "title": "摇一摇就换卡，自己做一张彩色墨水屏宝可梦卡",
-    "channel": "INSTRUCTABLES",
-    "author": "zeroshot",
-    "time": "2026-12-17T00:00:00Z",
-    "desc": "想把两万张宝可梦卡装进口袋？把 ESP32 直接焊在自制 PCB 上，接上彩色电子纸和锂电池，摇一摇就能从两万张里抽出一张。9 步教程详解整张电子收藏卡的制作过程。",
-    "url": "https://www.instructables.com/Electronic-E-ink-Pokemon-Card/",
-    "tags": [
-      "ESP32",
-      "ePaper",
-      "PCB",
-      "宝可梦"
-    ],
-    "slug": "e-ink-pokemon-card",
-    "images": [
-      "/media/e-ink-pokemon-card.jpg"
-    ]
-  },
-  {
-    "title": "OZEX NEXUS：ESP32-S3 桌面互动伴侣，会瞪眼的独立小机器",
-    "channel": "GITHUB",
-    "author": "codebyzeroo-svg",
-    "time": "2026-12-26T06:17:50Z",
-    "desc": "ESP32-S3 桌面互动伴侣：小屏跑表情动画（会瞪眼、有情绪的眼睛），可独立运行也能 Wi-Fi/蓝牙连线，配 Python PC bridge 把电脑侧事件推给设备组成可扩展互动生态；README 有全套装机实拍照和分模块说明，固件加 Python 桥接器都能自己复刻，作者 TikTok 有演示视频",
-    "url": "https://github.com/codebyzeroo-svg/ozex-nexus",
-    "tags": [
-      "ESP32-S3",
-      "桌面伴侣",
-      "显示"
-    ],
-    "slug": "ozex-nexus",
-    "images": [
-      "/media/ozex-nexus/cover.jpg"
-    ]
-  },
-  {
-    "title": "椰椰杯视觉循迹小车：K230 找线、STM32F407 跑差速，KiCad 载板和 Webots 仿真全套",
-    "channel": "GITHUB",
-    "author": "lqx6688",
-    "time": "2026-12-26T05:00:43Z",
-    "desc": "深圳大学椰奶队椰椰杯参赛小车全套开源：K230 跑视觉循迹（赛道边线与弯道识别叠加画面可查）、STM32F407 差速控制底盘、CI-03T1 蓝牙遥控加 ST7789 屏显，KiCad 画的 PCB 载板统一安装摄像头/主控/驱动板，Webots 五弯赛道仿真带圈速历史曲线，docs/report 按章节给出系统架构、几何标定与软件流程图，适合当视觉循迹小车的参考底盘",
-    "url": "https://github.com/lqx6688/SZU2026-YeYeCup",
-    "tags": [
-      "STM32",
-      "视觉小车",
-      "PCB"
-    ],
-    "slug": "szu2026-yeyecup",
-    "images": [
-      "/media/szu2026-yeyecup/cover.jpg"
-    ]
-  },
-  {
-    "title": "ELV1：让 ESP32-S3 纯软件稳放 24 帧电影的自制编解码器",
-    "channel": "GITHUB",
-    "author": "emresurucu",
-    "time": "2026-12-24T12:54:41Z",
-    "desc": "自写视频编解码器+PC 编码器+播放器三件套：ESP32-S3 无任何视频硬件，纯软件解码 800×448@24fps 且屏显音频全开（官方 esp_h264 库同片源只有 9.1fps 还不含显示），同等画质比 H.264 High 再省 6% 码率；SD 卡放整部电影（1 小时约 195MB），触摸控制、拖动进度、实时帧率统计，MIT 协议，微雪 7 寸触控板实测 60 秒零迟帧",
-    "url": "https://github.com/emresurucu/ELV1",
-    "tags": [
-      "ESP32-S3",
-      "视频",
-      "编解码"
-    ],
-    "slug": "elv1-esp32-s3-video",
-    "summary": "A from-scratch codec/encoder/player that plays full-motion 800x448 film at 24 fps on an ESP32-S3 in software — with screen and audio decoding on — beating H.264 High by 6% bitrate; SD-card full films, touch seeking, MIT.",
-    "images": [
-      "/media/elv1-esp32-s3-video/cover.jpg"
-    ],
-    "stats": {
-      "views": null,
-      "comments": null
-    },
-    "meta": null,
-    "siteTags": [],
-    "gh": {
-      "stars": 34,
-      "forks": 3,
-      "language": "C",
-      "topics": [
-        "embedded",
-        "esp-idf",
-        "esp32",
-        "esp32-s3",
-        "microcontroller",
-        "simd",
-        "video-codec",
-        "video-player"
-      ],
-      "homepage": null
-    }
   },
   {
     "title": "露营车日落灯：一个开关管七种日落的 Nano 小夜灯",
@@ -1177,21 +1460,117 @@
     }
   },
   {
-    "title": "龙娘 Reset 卡：能直接送去打样的沉金收藏 PCB 卡",
+    "title": "两块 P2.5 面板拼出 128×128：Pi Zero 2 W 跑 30-60fps 实时动画",
     "channel": "GITHUB",
-    "author": "sus66618",
-    "time": "2026-12-26T01:54:22Z",
-    "desc": "银行卡大小（85.60×53.98mm、0.8mm 双层 FR-4）的主题收藏 PCB 卡：墨绿暗纹和龙娘用嘉立创 EDA 双面彩色丝印表现，徽标、标题和部分龙鳞走阻焊开窗露出沉金，转动卡片能看到金属反光；仓库直接给嘉立创下单包 Gerber，白色阻焊+沉金+双面彩印参数都列好，作者声明纯个人收藏作品、非 OpenAI 官方、严禁商用",
-    "url": "https://github.com/sus66618/GPT-Reset-Card",
+    "author": "tabilzad",
+    "time": "2026-12-26T05:55:41Z",
+    "desc": "320×320mm 的 LED 矩阵屏，两块 P2.5 HUB75 面板加一块树莓派 Zero 2 W，numpy 实时渲染十种动画（霓虹/万花筒/火焰等），还能接收 Resolume Arena 推来的帧当舞台直播屏，ssh 一条命令切换信源，也可显示 Web API 喂的数据页，附 3D 打印外壳文件。",
+    "url": "https://github.com/tabilzad/ledmatrix",
     "tags": [
-      "PCB",
-      "收藏",
-      "趣味制作"
+      "Raspberry Pi",
+      "LED Matrix",
+      "Display"
     ],
-    "slug": "gpt-reset-card",
-    "summary": "A bank-card-sized collectible PCB art card (ENIG gold + colour silkscreen artwork) with a ready-to-order JLC-format Gerber package from JLCEDA; personal non-commercial project.",
+    "slug": "ledmatrix-zero2w",
     "images": [
-      "/media/gpt-reset-card/cover.jpg"
+      "/media/ledmatrix-zero2w.jpg"
+    ]
+  },
+  {
+    "title": "Arduino Nano 电子琴：七键弹奏、SD 卡放歌、还能录放",
+    "channel": "GITHUB",
+    "author": "shrihari-snk16",
+    "time": "2026-12-26T05:40:15Z",
+    "desc": "ENTC 学期三 PBL 学生作品：Arduino Nano（ATmega328P）带七个按键弹 C–B 七音，DFPlayer Mini 放 SD 卡预存曲目，还能录下你弹的序列再回放；16×2 I2C LCD 菜单、无源蜂鸣器、4Ω 3W 喇叭，BOM 和接线齐全，仓库里有 12.4MB 真机演示视频。",
+    "url": "https://github.com/shrihari-snk16/Smart-Arduino-Piano-Keyboard",
+    "tags": [
+      "Arduino",
+      "音频",
+      "DIY",
+      "教程"
+    ],
+    "slug": "arduino-piano-keyboard",
+    "summary": "An Arduino Nano (ATmega328P) piano keyboard with 7 keys, DFPlayer Mini SD playback, and record-and-replay, built as a semester PBL project.",
+    "images": [
+      "/media/arduino-piano-keyboard/cover.jpg"
+    ],
+    "gh": {
+      "stars": 1,
+      "forks": 0,
+      "language": null,
+      "topics": [],
+      "homepage": null,
+      "branch": "main"
+    }
+  },
+  {
+    "title": "椰椰杯视觉循迹小车：K230 找线、STM32F407 跑差速，KiCad 载板和 Webots 仿真全套",
+    "channel": "GITHUB",
+    "author": "lqx6688",
+    "time": "2026-12-26T05:00:43Z",
+    "desc": "深圳大学椰奶队椰椰杯参赛小车全套开源：K230 跑视觉循迹（赛道边线与弯道识别叠加画面可查）、STM32F407 差速控制底盘、CI-03T1 蓝牙遥控加 ST7789 屏显，KiCad 画的 PCB 载板统一安装摄像头/主控/驱动板，Webots 五弯赛道仿真带圈速历史曲线，docs/report 按章节给出系统架构、几何标定与软件流程图，适合当视觉循迹小车的参考底盘",
+    "url": "https://github.com/lqx6688/SZU2026-YeYeCup",
+    "tags": [
+      "STM32",
+      "视觉小车",
+      "PCB"
+    ],
+    "slug": "szu2026-yeyecup",
+    "images": [
+      "/media/szu2026-yeyecup/cover.jpg"
+    ]
+  },
+  {
+    "title": "WayDial：ESP32 小屏变 Waze 导航仪表，地图和限速牌实时上屏",
+    "channel": "GITHUB",
+    "author": "trungtranchplay",
+    "time": "2026-12-26T04:34:50Z",
+    "desc": "给摩托车用的 ESP32 导航小屏：从 Waze 手机端取地图、路线和限速/警示信息实时画上屏，固件开源，README 配了地图、导航、摩托车实装多张图。",
+    "url": "https://github.com/trungtranchplay/waydial-source",
+    "tags": [
+      "ESP32",
+      "导航",
+      "Waze",
+      "摩托车"
+    ],
+    "slug": "waydial-source",
+    "images": [
+      "/media/waydial-source/cover.jpg"
+    ]
+  },
+  {
+    "title": "1998 年的 Game Boy 给 Claude 按确认键：Wire Chat 把手柄变硬件 Buddy",
+    "channel": "BLOG",
+    "author": "James Brine",
+    "time": "2026-12-26T04:00:00Z",
+    "desc": "GBC 没蓝牙没 Wi-Fi，只有个联机口：Claude 桌面端 → 蓝牙 → ESP32-S3 → 联机电缆 → 掌机。屏上小家伙连着时干活、要权限时紧张，A 键同意 B 键拒绝，ROM 1.2 + 桥固件 1.3 已答过真实权限弹窗。协议来自 Anthropic 开源的 Hardware Buddy（anthropics/claude-desktop-buddy，2.7k★），Wire Chat 源码也已放出，博客带实机照片。",
+    "url": "https://jamesbrine.com.au/wire-chat-claude-hardware-buddy-game-boy-color/",
+    "tags": [
+      "Game Boy",
+      "ESP32-S3",
+      "Claude"
+    ],
+    "slug": "gbc-claude-buddy",
+    "images": [
+      "/media/gbc-claude-buddy.jpg"
+    ]
+  },
+  {
+    "title": "VIEWE DeskNob：$50 的 ESP32-S31 智能旋钮",
+    "channel": "CNX",
+    "author": "VIEWE",
+    "time": "2026-12-26T04:00:00Z",
+    "desc": "$50 智能旋钮新品：ESP32-S31 主控，2.1 寸触摸屏，Wi-Fi 6 + Zigbee + Thread 三协议齐全，定位音乐播放、温控、计时、天气一类的桌面控制中心，带 Thread 的消费级旋钮少见",
+    "url": "https://www.cnx-software.com/2026/12/26/viewe-desknob-a-50-esp32-s31-smart-rotary-knob-with-a-2-1-inch-touchscreen-wi-fi-6-zigbee-and-thread/",
+    "tags": [
+      "ESP32-S31",
+      "智能家居",
+      "旋钮"
+    ],
+    "slug": "viewe-desknob",
+    "summary": "VIEWE DeskNob: a $50 ESP32-S31 smart rotary knob with a 2.1-inch touchscreen, Wi-Fi 6, Zigbee and Thread — desktop control for music, temperature, timers and weather.",
+    "images": [
+      "/media/viewe-desknob/cover.jpg"
     ],
     "stats": {
       "views": null,
@@ -1199,13 +1578,42 @@
     },
     "meta": null,
     "siteTags": [],
-    "gh": {
-      "stars": 1,
-      "forks": 0,
-      "language": null,
-      "topics": [],
-      "homepage": null
-    }
+    "gh": null
+  },
+  {
+    "title": "17 块双面 PCB 艺术板图鉴：哈利波特魂器、我的世界、罗小黑，附嘉立创工程",
+    "channel": "GITHUB",
+    "author": "chen-zip",
+    "time": "2026-12-26T03:58:30Z",
+    "desc": "17 件双面 PCB 艺术板合集，34 个面的正反面高清图全部放出，每件附 .epro2 工程文件可直接在嘉立创 EDA 专业版打开复刻或改图，有整包下载和 SHA256 校验值。系列含哈利波特七魂器、我的世界、羊年、罗小黑等。",
+    "url": "https://github.com/chen-zip/pcb-art-boards",
+    "tags": [
+      "PCB",
+      "嘉立创EDA",
+      "Art"
+    ],
+    "slug": "pcb-art-boards",
+    "images": [
+      "/media/pcb-art-boards.jpg"
+    ]
+  },
+  {
+    "title": "Pico 插上联机线：和真 Game Boy 打宝可梦，还会预判几步",
+    "channel": "GITHUB",
+    "author": "minaru-C",
+    "time": "2026-12-26T03:55:01Z",
+    "desc": "一块 Raspberry Pi Pico 通过联机线和一代宝可梦真机对战、交换精灵，自带会往后想几步的 AI，仓里有对战/交换演示 GIF 和真机实拍。",
+    "url": "https://github.com/minaru-C/kanto-lab",
+    "tags": [
+      "Raspberry Pi Pico",
+      "Game Boy",
+      "AI",
+      "联机线"
+    ],
+    "slug": "kanto-lab",
+    "images": [
+      "/media/kanto-lab/cover.jpg"
+    ]
   },
   {
     "title": "s3games：AI 写的 MicroPython 游戏和表盘，跑在 ESP32-S3 屏上",
@@ -1246,335 +1654,38 @@
     }
   },
   {
-    "title": "梅花签：摇一摇就起卦的 PCB 竹签",
+    "title": "宜家电子挂钟改公交到站牌：Pico 2 W 实时刷 Transperth 班次",
     "channel": "GITHUB",
-    "author": "Annenm",
-    "time": "2026-12-25T13:30:13Z",
-    "desc": "一块会按梅花易数起卦的红色 PCB 竹签（CH592F + 8×16 点阵）：摇动时用 ADC 噪声真随机加农历时间起卦，依次显示本卦、互卦、变卦和签等，手机碰一下线圈弹出结果网页；USB 先烧录后焊电池，低电量闪电池图标，还藏着「否极泰来」倒转竹签下下变上上这类彩蛋；固件 0.2 已可玩，在线起卦页已上线，PCB 打样中",
-    "url": "https://github.com/Annenm/meihua-stick",
-    "tags": [
-      "PCB",
-      "点阵屏",
-      "趣味制作"
-    ],
-    "slug": "meihua-stick",
-    "summary": "A red PCB fortune stick (CH592F + 8x16 LED matrix) that casts I Ching hexagrams from ADC-noise entropy and lunar time; tap your phone on the coil to open the result page. Online casting demo live, PCB in fab.",
-    "images": [
-      "/media/meihua-stick/cover.jpg"
-    ],
-    "stats": {
-      "views": null,
-      "comments": null
-    },
-    "meta": null,
-    "siteTags": [],
-    "gh": {
-      "stars": 2,
-      "forks": 0,
-      "language": "C",
-      "topics": [
-        "ch592",
-        "firmware",
-        "i-ching",
-        "led-matrix"
-      ],
-      "homepage": "https://annenm.github.io/meihua-stick/"
-    }
-  },
-  {
-    "title": "P4CAN Link：ESP32-P4 接管特斯拉 Model Y 的三路 CAN",
-    "channel": "GITHUB",
-    "author": "HalfBilt",
-    "time": "2026-12-25T00:07:29Z",
-    "desc": "面向 2022 款 Model Y 定制的 CAN 扩展项目：ESP32-P4 + C6（32MB Flash）接入车身 BODY/CHASSIS/PARTY 三路 CAN，配网页后台和 Android/iOS 双通道 App，能做车控、座椅调节、抓包诊断和无限距离召唤；GPL-3.0 开源，带浏览器在线演示（模拟数据），作者反复强调仅限封闭场地和台架测试、风险自负",
-    "url": "https://github.com/HalfBilt/P4CAN-Link",
-    "tags": [
-      "ESP32-P4",
-      "CAN",
-      "汽车电子"
-    ],
-    "slug": "p4can-link",
-    "summary": "Tesla Model Y (2022) CAN extension on ESP32-P4+C6: three vehicle CAN buses, web dashboard plus Android/iOS apps, packet-capture diagnostics and summon features; GPL-3.0 with an in-browser demo.",
-    "images": [
-      "/media/p4can-link/cover.jpg"
-    ],
-    "stats": {
-      "views": null,
-      "comments": null
-    },
-    "meta": null,
-    "siteTags": [],
-    "gh": {
-      "stars": 2,
-      "forks": 1,
-      "language": "C",
-      "topics": [],
-      "homepage": null
-    }
-  },
-  {
-    "title": "用 Pico 给 Laserdisc 电视叠回 Line-21 字幕",
-    "channel": "GITHUB",
-    "author": "cyanopsis",
-    "time": "2026-12-25T12:48:22Z",
-    "desc": "Raspberry Pi Pico 做的 Laserdisc Line-21 字幕解码叠加器，经 SCART 接电视，把模拟影碟里隐藏的 CC 字幕重新显示出来；仓库有逐级装配照片（元件面/焊接面）、PCB 和完整文档，复古影音 DIY 的少见题材",
-    "url": "https://github.com/cyanopsis/line21",
+    "author": "patrick-morrison",
+    "time": "2026-12-26T02:43:27Z",
+    "desc": "宜家 KORTLINJE 电子墨水挂钟塞进树莓派 Pico 2 W，屏幕实时显示珀斯 Transperth 910 线等班次还有几分钟到站，可选接入 Home Assistant。仓库带接线点位说明、改装照片和 pico 项目源码。",
+    "url": "https://github.com/patrick-morrison/transperth-clock-public",
     "tags": [
       "Raspberry Pi Pico",
-      "复古影音",
-      "显示"
+      "ePaper",
+      "IKEA改造"
     ],
-    "slug": "pico-laserdisc-line21",
-    "summary": "A Raspberry Pi Pico Line-21 subtitle decoder/overlay for Laserdisc playback over SCART, with step-by-step assembly photos, PCB files and docs in the repo.",
+    "slug": "transperth-ikea-clock",
     "images": [
-      "/media/pico-laserdisc-line21/cover.jpg"
-    ],
-    "stats": {
-      "views": null,
-      "comments": null
-    },
-    "meta": null,
-    "siteTags": [],
-    "gh": {
-      "stars": 1,
-      "forks": 0,
-      "language": "C",
-      "topics": [],
-      "homepage": null
-    }
+      "/media/transperth-ikea-clock.jpg"
+    ]
   },
   {
-    "title": "榨干 ST7789 隐藏显存当环形缓冲",
+    "title": "openai-live-esp32：实时语音塞进 ESP32-S3",
     "channel": "GITHUB",
-    "author": "tuwimek",
-    "time": "2026-12-25T14:42:35Z",
-    "desc": "TTGO T-Display 的 ST7789 屏其实藏了 88,800 字节未用显存，作者把它挖出来当环形缓冲用，附测试照片和示例代码，小屏幕上的小而美技巧",
-    "url": "https://github.com/tuwimek/TTGO_Hidden_GRAM",
+    "author": "openai",
+    "time": "2026-12-26T02:11:35Z",
+    "desc": "OpenAI 实验性 Live API SDK，一块 ESP32-S3 小板连 Wi-Fi 直接和 GPT-Live 实时对话，适配微雪 1.8 寸 AMOLED、M5Stack CoreS3 LITE、StackChan；注意语音约 $0.05/分钟，成本在话费不在板子",
+    "url": "https://github.com/openai/openai-live-esp32",
     "tags": [
-      "显示",
-      "ESP32",
-      "技巧"
-    ],
-    "slug": "ttgo-hidden-gram",
-    "summary": "88,800 bytes of unused ST7789 GRAM on the TTGO T-Display repurposed as a circular buffer — a small trick with test photos and example code.",
-    "images": [
-      "/media/ttgo-hidden-gram/cover.jpg"
-    ],
-    "stats": {
-      "views": null,
-      "comments": null
-    },
-    "meta": null,
-    "siteTags": [],
-    "gh": {
-      "stars": 2,
-      "forks": 0,
-      "language": "C++",
-      "topics": [],
-      "homepage": null
-    }
-  },
-  {
-    "title": "轮腿桌面机器人：Pi Zero 2W + ESP32 会蹲会站",
-    "channel": "GITHUB",
-    "author": "tonypham-hp",
-    "time": "2026-12-25T08:04:55Z",
-    "desc": "桌面级轮腿机器人：Raspberry Pi Zero 2 W 当大脑、ESP32 管电机，两轮带弹性腿能自蹲自站；仓库给全 3D 打印件、原理图和装配说明，MIT + CERN-OHL-P-2.0 双许可，文档是越南语但图文齐全，还留了 AI agent 扩展位",
-    "url": "https://github.com/tonypham-hp/wheel-legged-desk-robot",
-    "tags": [
-      "机器人",
-      "Raspberry Pi",
-      "3D 打印"
-    ],
-    "slug": "wheel-legged-desk-robot",
-    "summary": "A wheel-legged desktop robot balancing on two wheels with springy legs — Pi Zero 2 W + ESP32, fully 3D-printable, schematics and build docs included (Vietnamese), MIT/CERN-OHL licensed.",
-    "images": [
-      "/media/wheel-legged-desk-robot/cover.jpg"
-    ],
-    "stats": {
-      "views": null,
-      "comments": null
-    },
-    "meta": null,
-    "siteTags": [],
-    "gh": {
-      "stars": 1,
-      "forks": 0,
-      "language": "C++",
-      "topics": [
-        "3d-printing",
-        "ai-agents",
-        "esp32",
-        "open-source"
-      ],
-      "homepage": null
-    }
-  },
-  {
-    "title": "ESP32-P4 桌面 AI 伴侣：10.1 寸屏 + 毫米波雷达 + 本地 7B",
-    "channel": "GITHUB",
-    "author": "gtr868",
-    "time": "2026-12-25T08:05:33Z",
-    "desc": "装在 ESP32-P4 上的多模态桌面 AI 伴侣：10.1 寸 LVGL 界面、毫米波雷达感应人在场自动唤醒，配 PC 端 AI Agent 网关，可切本地 7B 模型（SFT+DPO LoRA 微调脚本齐全）；UI 截图、硬件接线和射频调试照片都在仓库里",
-    "url": "https://github.com/gtr868/esp32-p4-ai-agent",
-    "tags": [
-      "ESP32-P4",
-      "AI 硬件",
-      "语音"
-    ],
-    "slug": "esp32-p4-ai-agent",
-    "summary": "Multimodal desktop AI companion on ESP32-P4: 10.1-inch LVGL UI, mmWave radar presence detection, PC agent gateway with local 7B LoRA (SFT+DPO) fallback — UI shots and wiring photos in repo.",
-    "images": [
-      "/media/esp32-p4-ai-agent/cover.jpg"
-    ],
-    "stats": {
-      "views": null,
-      "comments": null
-    },
-    "meta": null,
-    "siteTags": [],
-    "gh": {
-      "stars": 2,
-      "forks": 0,
-      "language": "C",
-      "topics": [],
-      "homepage": null
-    }
-  },
-  {
-    "title": "ESP32 遥控小车保姆级教程：从选零件到五键手柄",
-    "channel": "GITHUB",
-    "author": "miaoyu795-web",
-    "time": "2026-12-25T10:37:54Z",
-    "desc": "手把手 ESP32 Wi-Fi 遥控小车教程：选购清单、四驱底盘组装、接线图（含外壳开孔模板）、烧录调试，支持五键实体手柄和手机网页两种控制；中英法西日韩六语文档加双端源码，新手友好",
-    "url": "https://github.com/miaoyu795-web/ESP32-RC-Car-Tutorial",
-    "tags": [
-      "ESP32",
-      "小车",
-      "教程"
-    ],
-    "slug": "esp32-rc-car-tutorial",
-    "summary": "A step-by-step ESP32 Wi-Fi RC car tutorial (parts list, assembly, wiring diagrams, five-button gamepad + web control), six-language docs and dual-platform source code.",
-    "images": [
-      "/media/esp32-rc-car-tutorial/cover.jpg"
-    ],
-    "stats": {
-      "views": null,
-      "comments": null
-    },
-    "meta": null,
-    "siteTags": [],
-    "gh": {
-      "stars": 3,
-      "forks": 0,
-      "language": "C++",
-      "topics": [],
-      "homepage": null
-    }
-  },
-  {
-    "title": "VIEWE DeskNob：$50 的 ESP32-S31 智能旋钮",
-    "channel": "CNX",
-    "author": "VIEWE",
-    "time": "2026-12-26T04:00:00Z",
-    "desc": "$50 智能旋钮新品：ESP32-S31 主控，2.1 寸触摸屏，Wi-Fi 6 + Zigbee + Thread 三协议齐全，定位音乐播放、温控、计时、天气一类的桌面控制中心，带 Thread 的消费级旋钮少见",
-    "url": "https://www.cnx-software.com/2026/12/26/viewe-desknob-a-50-esp32-s31-smart-rotary-knob-with-a-2-1-inch-touchscreen-wi-fi-6-zigbee-and-thread/",
-    "tags": [
-      "ESP32-S31",
-      "智能家居",
-      "旋钮"
-    ],
-    "slug": "viewe-desknob",
-    "summary": "VIEWE DeskNob: a $50 ESP32-S31 smart rotary knob with a 2.1-inch touchscreen, Wi-Fi 6, Zigbee and Thread — desktop control for music, temperature, timers and weather.",
-    "images": [
-      "/media/viewe-desknob/cover.jpg"
-    ],
-    "stats": {
-      "views": null,
-      "comments": null
-    },
-    "meta": null,
-    "siteTags": [],
-    "gh": null
-  },
-  {
-    "title": "esp32-space-observatory：6 美元板子听卫星和基站",
-    "channel": "GITHUB",
-    "author": "Keven-Crick",
-    "time": "2026-12-25T23:05:16Z",
-    "desc": "在 ESPARGOS ESP-SDR（GPL-3.0）基础上扩展的仅接收射电观测站：XIAO ESP32-C6 加贴纸天线架在窗边，解码 1.9–2.7GHz 的 LTE/5G NR 广播（MIB/SIB1）、Starlink D2C 直连手机小区消息（SIB1 会报卫星名）和 2.33GHz 卫星广播载波，还能靠多普勒加区号在没有 GPS 的情况下估位置；11GHz 星链宽带和 GPS 明说超 tuning 范围收不了，附带零硬件 demo 模式和合成录音，声明克制、引用了 Starlink 定位的正式论文",
-    "url": "https://github.com/Keven-Crick/esp32-space-observatory",
-    "tags": [
-      "ESP32-C6",
-      "SDR",
-      "卫星"
-    ],
-    "slug": "esp32-space-observatory",
-    "summary": "Receive-only ESP-SDR extension: a $6 XIAO ESP32-C6 decodes LTE/5G NR broadcasts, Starlink Direct-to-Cell cells and 2.33GHz satellite radio carriers; hardware-free demo mode included.",
-    "images": [
-      "/media/esp32-space-observatory/cover.jpg"
-    ],
-    "stats": {
-      "views": null,
-      "comments": null
-    },
-    "meta": null,
-    "siteTags": [],
-    "gh": {
-      "stars": 17,
-      "forks": 6,
-      "language": "C",
-      "topics": [],
-      "homepage": null
-    }
-  },
-  {
-    "title": "LED 世界地图墙饰：天气地震昼夜实时点亮",
-    "channel": "GITHUB",
-    "author": "fatihak",
-    "time": "2026-12-25T17:45:08Z",
-    "desc": "300 颗 WS2812B 在墙上贴出世界地图，ESP32 起本地网页控制：昼夜分界、全球气温、天气现象、空气质量、地震、人口密度等数据图层，外加极光/火焰/烟花等 19 种动画和自己涂鸦模式；材料只要 ESP32 开发板、两条 150 灯珠灯带和 5V 22A 电源，免焊 Wago 接头，作者配了完整制作视频",
-    "url": "https://github.com/fatihak/LedWorldMap",
-    "tags": [
-      "WS2812B",
-      "ESP32",
-      "氛围灯"
-    ],
-    "slug": "ledworldmap",
-    "summary": "A DIY LED world map (300 WS2812B + ESP32) showing live day/night, weather, earthquakes and air quality, with a local web UI and a full build video.",
-    "images": [
-      "/media/ledworldmap/cover.jpg"
-    ],
-    "stats": {
-      "views": null,
-      "comments": null
-    },
-    "meta": null,
-    "siteTags": [],
-    "gh": {
-      "stars": 3,
-      "forks": 0,
-      "language": "C++",
-      "topics": [],
-      "homepage": null
-    }
-  },
-  {
-    "title": "AtomS3R 离线语音助手：断网也能日语对话",
-    "channel": "GITHUB",
-    "author": "afjk",
-    "time": "2026-12-25T14:09:42Z",
-    "desc": "M5Stack AtomS3R（K147 套件，8MiB flash + 8MiB PSRAM）上完全离线的日语语音对话：chibi-ASR 识别、StackChan 对话模型 298 万参数（3bit 重量化塞进 flash）、Koyori-TTS 合成，不用 Wi-Fi、云 API 和 PC；画面有表情动画、口型跟语音同步，可切文字模式；作者 X 上连更进展（昨晚刚加上脸部动画），仓库也在持续推",
-    "url": "https://github.com/afjk/atoms3r-offline-voice",
-    "tags": [
-      "M5Stack",
-      "离线语音",
+      "语音",
+      "AI",
       "ESP32-S3"
     ],
-    "slug": "atoms3r-offline-voice",
-    "summary": "Fully offline Japanese voice chat on an M5Stack AtomS3R: chibi-ASR + a 2.98M-param StackChan dialog model + Koyori-TTS, no Wi-Fi/cloud/PC needed, animated face with lip sync.",
+    "slug": "openai-live-esp32",
+    "summary": "Experimental Live API SDK for ESP32-S3 with a Waveshare voice app. Not officially supported by OpenAI.",
     "images": [
-      "/media/atoms3r-offline-voice/cover.jpg"
+      "/media/openai-live-esp32/cover.jpg"
     ],
     "stats": {
       "views": null,
@@ -1583,91 +1694,96 @@
     "meta": null,
     "siteTags": [],
     "gh": {
-      "stars": 6,
-      "forks": 0,
-      "language": "C++",
+      "stars": 266,
+      "forks": 35,
+      "language": "C",
       "topics": [],
       "homepage": null
     }
   },
   {
-    "title": "Shuniu 枢纽：分体键盘中间塞一块触屏接收器",
+    "title": "龙娘 Reset 卡：能直接送去打样的沉金收藏 PCB 卡",
     "channel": "GITHUB",
-    "author": "Ivan-Malinovski",
-    "time": "2026-12-25T11:23:39Z",
-    "desc": "4.3 寸 ESP32-S3 触屏（Guition JC4827W543）当 ZMK 分体键盘的蓝牙中枢：夹在两半中间收按键，屏上显示当前层和电量，还能直接当 USB 多点触控板给电脑用；配 Rust 常驻伴侣可显示时钟/系统信息，内置渲染模拟器和猫咪动效预览；作者注明只在 Lily58 加单台 Linux 上实机验证过，无通用固件镜像",
-    "url": "https://github.com/Ivan-Malinovski/shuniu",
+    "author": "sus66618",
+    "time": "2026-12-26T01:54:22Z",
+    "desc": "银行卡大小（85.60×53.98mm、0.8mm 双层 FR-4）的主题收藏 PCB 卡：墨绿暗纹和龙娘用嘉立创 EDA 双面彩色丝印表现，徽标、标题和部分龙鳞走阻焊开窗露出沉金，转动卡片能看到金属反光；仓库直接给嘉立创下单包 Gerber，白色阻焊+沉金+双面彩印参数都列好，作者声明纯个人收藏作品、非 OpenAI 官方、严禁商用",
+    "url": "https://github.com/sus66618/GPT-Reset-Card",
     "tags": [
-      "ZMK",
+      "PCB",
+      "收藏",
+      "趣味制作"
+    ],
+    "slug": "gpt-reset-card",
+    "summary": "A bank-card-sized collectible PCB art card (ENIG gold + colour silkscreen artwork) with a ready-to-order JLC-format Gerber package from JLCEDA; personal non-commercial project.",
+    "images": [
+      "/media/gpt-reset-card/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 1,
+      "forks": 0,
+      "language": null,
+      "topics": [],
+      "homepage": null
+    }
+  },
+  {
+    "title": "16 键发光宏键盘：Pico 驱动，配桌面 App 和音乐灯效",
+    "channel": "GITHUB",
+    "author": "ConnorSawaya",
+    "time": "2026-12-26T01:08:51Z",
+    "desc": "树莓派 Pico 驱动的 16 键宏键盘：每键 RGB、快捷键映射，配 Mac/Windows 配置应用改键色和动作，音乐模式下外壳一圈灯带跟着节奏跑，3D 打印外壳文件一并给出。",
+    "url": "https://github.com/ConnorSawaya/pico-macropad",
+    "tags": [
+      "Raspberry Pi Pico",
       "键盘",
-      "ESP32-S3"
+      "3D打印"
     ],
-    "slug": "shuniu",
-    "summary": "A 4.3-inch ESP32-S3 touchscreen acting as the Bluetooth central for a split ZMK keyboard: shows layer/battery, doubles as a USB multitouch trackpad, Rust companion included.",
+    "slug": "pico-macropad",
     "images": [
-      "/media/shuniu/cover.jpg"
-    ],
-    "stats": {
-      "views": null,
-      "comments": null
-    },
-    "meta": null,
-    "siteTags": [],
-    "gh": {
-      "stars": 7,
-      "forks": 1,
-      "language": "C",
-      "topics": [],
-      "homepage": null
-    }
+      "/media/pico-macropad.jpg"
+    ]
   },
   {
-    "title": "ChipCell：一颗 ESP32-S31 当 LTE 基站",
+    "title": "ESP32-S3 被抠出 1.84–2.79 GHz 软件电台：no_std Rust SDR 框架，OTA 实测全公开",
     "channel": "GITHUB",
-    "author": "whstudio123",
-    "time": "2026-12-21T10:00:52Z",
-    "desc": "同一颗 ESP32-S31 完成射频发送、测试 SIM 鉴权和网页服务：LTE Band 41（2500MHz，5MHz TDD），屏蔽实验室里 iPhone 16 和 vivo S17t 都注册上 LTE 并打开了板载页面，不接外部 SDR 也不接核心网；还逆向了 S31 发射 RC 滤波器的寄存器对，两种模式各实测 17 档带宽；README 警告写得很重——上电就可能开始发射，只能在授权屏蔽环境里玩（GitHub 七日热榜，1200+ 星）",
-    "url": "https://github.com/whstudio123/ChipCell",
-    "tags": [
-      "ESP32-S31",
-      "LTE",
-      "基站"
-    ],
-    "slug": "chipcell",
-    "summary": "A single-chip LTE base station on ESP32-S31: authenticates a test SIM and serves a web page over Band 41; tested on iPhone 16 and vivo S17t in a shielded lab.",
-    "images": [
-      "/media/chipcell/cover.jpg"
-    ],
-    "stats": {
-      "views": null,
-      "comments": null
-    },
-    "meta": null,
-    "siteTags": [],
-    "gh": {
-      "stars": 1203,
-      "forks": 240,
-      "language": "C",
-      "topics": [],
-      "homepage": null
-    }
-  },
-  {
-    "title": "estima-eva-dash：EVA 风 OBD-II 车机仪表",
-    "channel": "GITHUB",
-    "author": "revampstudio",
-    "time": "2026-11-24T10:48:38Z",
-    "desc": "给 2002 丰田 Estima 做的 NERV 风格发动机仪表：GUITION 5 寸 ESP32-S3 屏（800×480）连 Wi-Fi ELM327 读 OBD-II，实时仪表、语音报警和板上行程记录都在跑，另有 SDL2 桌面模拟器和浏览器 WASM 模拟器；车辆协议和读头差异隔离在几个小文件里，换车换适配器照表改就行；作者今天刚发实车运行视频（0 星新仓）",
-    "url": "https://github.com/revampstudio/estima-eva-dash",
+    "author": "offlabelsilicon",
+    "time": "2026-12-26T00:59:21Z",
+    "desc": "裸机 no_std Rust SDR 框架：IQ DMA、128 位 PIE SIMD、硬 AES-128，DECT/Zigbee/BLE/雷达/实时频谱等 22 个独立固件示例，2.475 GHz 空口实测波形和基准数据全在 docs。默认只收不发，TX 要显式开。两天 23 星。",
+    "url": "https://github.com/offlabelsilicon/esp32-sdr-rs",
     "tags": [
       "ESP32-S3",
-      "OBD-II",
-      "车机"
+      "SDR",
+      "Rust",
+      "射频"
     ],
-    "slug": "estima-eva-dash",
-    "summary": "An Evangelion/NERV-style ESP32-S3 OBD-II dashboard for a Toyota Estima: live gauges, audio warnings and flash trip logger, with SDL2 and browser WASM simulators; adaptation guide for other cars.",
+    "slug": "esp32-sdr-rs",
     "images": [
-      "/media/estima-eva-dash/cover.jpg"
+      "/media/esp32-sdr-rs/cover.jpg"
+    ]
+  },
+  {
+    "title": "Pico Aquarium：一块 Pico + 1.14 寸屏，养一缸自己过日子的鱼",
+    "channel": "GITHUB",
+    "author": "Nrico",
+    "time": "2026-12-26T00:28:16Z",
+    "desc": "给 Raspberry Pi Pico H 插上带四颗按键的 Pimoroni Pico Display Pack，1.14 寸屏里的鱼会结群、捕食、繁殖，也会衰老、饿死，镜头自动跟拍。在电脑上用 mpy-cross 编译 MicroPython 程序，拷进 Pico 就能通电自启。仓库还带 PC 模拟器和浏览器版，build_web.py 把同一份 aquarium.py 翻译成 JS，再用相同的随机种子逐条核对两版的鱼和绘图指令。",
+    "url": "https://github.com/Nrico/pico-aquarium",
+    "tags": [
+      "Raspberry Pi Pico",
+      "MicroPython",
+      "生态模拟",
+      "Pimoroni"
+    ],
+    "slug": "pico-aquarium",
+    "summary": "A Pico H runs a self-sustaining aquarium on a 1.14-inch display, with a desktop simulator and a browser port checked against the Python simulation using identical random seeds.",
+    "images": [
+      "/media/pico-aquarium/cover.jpg"
     ],
     "stats": {
       "views": null,
@@ -1678,10 +1794,28 @@
     "gh": {
       "stars": 0,
       "forks": 0,
-      "language": "C",
+      "language": "Python",
       "topics": [],
-      "homepage": null
+      "homepage": null,
+      "branch": "main"
     }
+  },
+  {
+    "title": "一根细线吊个圆盘测风速：树莓派相机 200Hz 追踪，气流里零供电部件",
+    "channel": "GITHUB",
+    "author": "Aryan-Rishi",
+    "time": "2026-12-26T00:19:10Z",
+    "desc": "UCL 传感器课程项目：50mm 圆盘用四根细线吊在风洞里，气流推它位移、重力拉它回位，位移就是风速。Pi HQ 相机在壁外 120fps 拍摄，Compute Module 5 用扩展卡尔曼滤波追踪标记点，200Hz 输出风速和不确定度，静息追踪噪声 3-5µm。附标定数据、CAD、风洞日志和报告复现脚本。",
+    "url": "https://github.com/Aryan-Rishi/Thread-Pendulum-Airspeed-Sensor",
+    "tags": [
+      "Raspberry Pi",
+      "Sensor",
+      "Instrumentation"
+    ],
+    "slug": "thread-pendulum-airspeed",
+    "images": [
+      "/media/thread-pendulum-airspeed.jpg"
+    ]
   },
   {
     "title": "4×4 触觉按钮板：Pico + RGB + 震动反馈",
@@ -1711,70 +1845,6 @@
       "stars": 0,
       "forks": 0,
       "language": "Python",
-      "topics": [],
-      "homepage": null
-    }
-  },
-  {
-    "title": "C-Portify：给老设备的 USB-B 转 USB-C 改装板",
-    "channel": "GITHUB",
-    "author": "1c3d1v3r",
-    "time": "2025-12-14T13:02:26Z",
-    "desc": "一块替换穿孔 USB-B 座的转接 PCB：拆下老键盘/合成器/功放上的 USB-B，对孔焊上 C-Portify 就变 USB-C，侧面两道弧可以切掉也可以留着当固定；附 1.2mm 面板 PCB 可做装饰面盖，gerber 全开放，PCBWay 可直接下单，作者还邮 10€/3 套 DIY 散件（仅欧盟）",
-    "url": "https://github.com/1c3d1v3r/C-Portify",
-    "tags": [
-      "USB-C",
-      "PCB",
-      "改装"
-    ],
-    "slug": "c-portify",
-    "summary": "A drop-in USB-B to USB-C conversion PCB with an optional 1.2mm face-plate board; gerbers open, orderable via PCBWay.",
-    "images": [
-      "/media/c-portify/cover.jpg",
-      "/media/c-portify/img-2.jpg",
-      "/media/c-portify/img-3.jpg"
-    ],
-    "stats": {
-      "views": null,
-      "comments": null
-    },
-    "meta": null,
-    "siteTags": [],
-    "gh": {
-      "stars": 232,
-      "forks": 13,
-      "language": null,
-      "topics": [],
-      "homepage": null
-    }
-  },
-  {
-    "title": "openai-live-esp32：实时语音塞进 ESP32-S3",
-    "channel": "GITHUB",
-    "author": "openai",
-    "time": "2026-12-26T02:11:35Z",
-    "desc": "OpenAI 实验性 Live API SDK，一块 ESP32-S3 小板连 Wi-Fi 直接和 GPT-Live 实时对话，适配微雪 1.8 寸 AMOLED、M5Stack CoreS3 LITE、StackChan；注意语音约 $0.05/分钟，成本在话费不在板子",
-    "url": "https://github.com/openai/openai-live-esp32",
-    "tags": [
-      "语音",
-      "AI",
-      "ESP32-S3"
-    ],
-    "slug": "openai-live-esp32",
-    "summary": "Experimental Live API SDK for ESP32-S3 with a Waveshare voice app. Not officially supported by OpenAI.",
-    "images": [
-      "/media/openai-live-esp32/cover.jpg"
-    ],
-    "stats": {
-      "views": null,
-      "comments": null
-    },
-    "meta": null,
-    "siteTags": [],
-    "gh": {
-      "stars": 266,
-      "forks": 35,
-      "language": "C",
       "topics": [],
       "homepage": null
     }
@@ -1819,6 +1889,37 @@
     }
   },
   {
+    "title": "esp32-space-observatory：6 美元板子听卫星和基站",
+    "channel": "GITHUB",
+    "author": "Keven-Crick",
+    "time": "2026-12-25T23:05:16Z",
+    "desc": "在 ESPARGOS ESP-SDR（GPL-3.0）基础上扩展的仅接收射电观测站：XIAO ESP32-C6 加贴纸天线架在窗边，解码 1.9–2.7GHz 的 LTE/5G NR 广播（MIB/SIB1）、Starlink D2C 直连手机小区消息（SIB1 会报卫星名）和 2.33GHz 卫星广播载波，还能靠多普勒加区号在没有 GPS 的情况下估位置；11GHz 星链宽带和 GPS 明说超 tuning 范围收不了，附带零硬件 demo 模式和合成录音，声明克制、引用了 Starlink 定位的正式论文",
+    "url": "https://github.com/Keven-Crick/esp32-space-observatory",
+    "tags": [
+      "ESP32-C6",
+      "SDR",
+      "卫星"
+    ],
+    "slug": "esp32-space-observatory",
+    "summary": "Receive-only ESP-SDR extension: a $6 XIAO ESP32-C6 decodes LTE/5G NR broadcasts, Starlink Direct-to-Cell cells and 2.33GHz satellite radio carriers; hardware-free demo mode included.",
+    "images": [
+      "/media/esp32-space-observatory/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 17,
+      "forks": 6,
+      "language": "C",
+      "topics": [],
+      "homepage": null
+    }
+  },
+  {
     "title": "六色圆墨水屏圣诞挂球，一块电池撑整个假期",
     "channel": "HACKADAY",
     "author": "Carl Bugeja",
@@ -1844,6 +1945,55 @@
     "gh": null
   },
   {
+    "title": "LED 世界地图墙饰：天气地震昼夜实时点亮",
+    "channel": "GITHUB",
+    "author": "fatihak",
+    "time": "2026-12-25T17:45:08Z",
+    "desc": "300 颗 WS2812B 在墙上贴出世界地图，ESP32 起本地网页控制：昼夜分界、全球气温、天气现象、空气质量、地震、人口密度等数据图层，外加极光/火焰/烟花等 19 种动画和自己涂鸦模式；材料只要 ESP32 开发板、两条 150 灯珠灯带和 5V 22A 电源，免焊 Wago 接头，作者配了完整制作视频",
+    "url": "https://github.com/fatihak/LedWorldMap",
+    "tags": [
+      "WS2812B",
+      "ESP32",
+      "氛围灯"
+    ],
+    "slug": "ledworldmap",
+    "summary": "A DIY LED world map (300 WS2812B + ESP32) showing live day/night, weather, earthquakes and air quality, with a local web UI and a full build video.",
+    "images": [
+      "/media/ledworldmap/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 3,
+      "forks": 0,
+      "language": "C++",
+      "topics": [],
+      "homepage": null
+    }
+  },
+  {
+    "title": "Pico 控制真 iPhone：USB MIDI+HID 免越狱，LLM agent 亲自点屏幕",
+    "channel": "GITHUB",
+    "author": "niw",
+    "time": "2026-12-25T16:36:56Z",
+    "desc": "RP2040 固件做成 USB MIDI+HID 复合设备，不申请任何 iOS 特权就能读屏、点按；配套 agent App 用 Anthropic/OpenAI/本地模型看着屏幕自己操作 iPhone，源码和固件全开源。",
+    "url": "https://github.com/niw/MobileAutomation",
+    "tags": [
+      "Raspberry Pi Pico",
+      "RP2040",
+      "iOS",
+      "Agent"
+    ],
+    "slug": "mobile-automation",
+    "images": [
+      "/media/mobile-automation/cover.jpg"
+    ]
+  },
+  {
     "title": "Egg Boy Color：GBA 卡带大小的真·Game Boy 掌机",
     "channel": "HACKADAY",
     "author": "Leggo My Froggo",
@@ -1867,6 +2017,282 @@
     "meta": null,
     "siteTags": [],
     "gh": null
+  },
+  {
+    "title": "榨干 ST7789 隐藏显存当环形缓冲",
+    "channel": "GITHUB",
+    "author": "tuwimek",
+    "time": "2026-12-25T14:42:35Z",
+    "desc": "TTGO T-Display 的 ST7789 屏其实藏了 88,800 字节未用显存，作者把它挖出来当环形缓冲用，附测试照片和示例代码，小屏幕上的小而美技巧",
+    "url": "https://github.com/tuwimek/TTGO_Hidden_GRAM",
+    "tags": [
+      "显示",
+      "ESP32",
+      "技巧"
+    ],
+    "slug": "ttgo-hidden-gram",
+    "summary": "88,800 bytes of unused ST7789 GRAM on the TTGO T-Display repurposed as a circular buffer — a small trick with test photos and example code.",
+    "images": [
+      "/media/ttgo-hidden-gram/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 2,
+      "forks": 0,
+      "language": "C++",
+      "topics": [],
+      "homepage": null
+    }
+  },
+  {
+    "title": "AtomS3R 离线语音助手：断网也能日语对话",
+    "channel": "GITHUB",
+    "author": "afjk",
+    "time": "2026-12-25T14:09:42Z",
+    "desc": "M5Stack AtomS3R（K147 套件，8MiB flash + 8MiB PSRAM）上完全离线的日语语音对话：chibi-ASR 识别、StackChan 对话模型 298 万参数（3bit 重量化塞进 flash）、Koyori-TTS 合成，不用 Wi-Fi、云 API 和 PC；画面有表情动画、口型跟语音同步，可切文字模式；作者 X 上连更进展（昨晚刚加上脸部动画），仓库也在持续推",
+    "url": "https://github.com/afjk/atoms3r-offline-voice",
+    "tags": [
+      "M5Stack",
+      "离线语音",
+      "ESP32-S3"
+    ],
+    "slug": "atoms3r-offline-voice",
+    "summary": "Fully offline Japanese voice chat on an M5Stack AtomS3R: chibi-ASR + a 2.98M-param StackChan dialog model + Koyori-TTS, no Wi-Fi/cloud/PC needed, animated face with lip sync.",
+    "images": [
+      "/media/atoms3r-offline-voice/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 6,
+      "forks": 0,
+      "language": "C++",
+      "topics": [],
+      "homepage": null
+    }
+  },
+  {
+    "title": "梅花签：摇一摇就起卦的 PCB 竹签",
+    "channel": "GITHUB",
+    "author": "Annenm",
+    "time": "2026-12-25T13:30:13Z",
+    "desc": "一块会按梅花易数起卦的红色 PCB 竹签（CH592F + 8×16 点阵）：摇动时用 ADC 噪声真随机加农历时间起卦，依次显示本卦、互卦、变卦和签等，手机碰一下线圈弹出结果网页；USB 先烧录后焊电池，低电量闪电池图标，还藏着「否极泰来」倒转竹签下下变上上这类彩蛋；固件 0.2 已可玩，在线起卦页已上线，PCB 打样中",
+    "url": "https://github.com/Annenm/meihua-stick",
+    "tags": [
+      "PCB",
+      "点阵屏",
+      "趣味制作"
+    ],
+    "slug": "meihua-stick",
+    "summary": "A red PCB fortune stick (CH592F + 8x16 LED matrix) that casts I Ching hexagrams from ADC-noise entropy and lunar time; tap your phone on the coil to open the result page. Online casting demo live, PCB in fab.",
+    "images": [
+      "/media/meihua-stick/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 2,
+      "forks": 0,
+      "language": "C",
+      "topics": [
+        "ch592",
+        "firmware",
+        "i-ching",
+        "led-matrix"
+      ],
+      "homepage": "https://annenm.github.io/meihua-stick/"
+    }
+  },
+  {
+    "title": "用 Pico 给 Laserdisc 电视叠回 Line-21 字幕",
+    "channel": "GITHUB",
+    "author": "cyanopsis",
+    "time": "2026-12-25T12:48:22Z",
+    "desc": "Raspberry Pi Pico 做的 Laserdisc Line-21 字幕解码叠加器，经 SCART 接电视，把模拟影碟里隐藏的 CC 字幕重新显示出来；仓库有逐级装配照片（元件面/焊接面）、PCB 和完整文档，复古影音 DIY 的少见题材",
+    "url": "https://github.com/cyanopsis/line21",
+    "tags": [
+      "Raspberry Pi Pico",
+      "复古影音",
+      "显示"
+    ],
+    "slug": "pico-laserdisc-line21",
+    "summary": "A Raspberry Pi Pico Line-21 subtitle decoder/overlay for Laserdisc playback over SCART, with step-by-step assembly photos, PCB files and docs in the repo.",
+    "images": [
+      "/media/pico-laserdisc-line21/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 1,
+      "forks": 0,
+      "language": "C",
+      "topics": [],
+      "homepage": null
+    }
+  },
+  {
+    "title": "Shuniu 枢纽：分体键盘中间塞一块触屏接收器",
+    "channel": "GITHUB",
+    "author": "Ivan-Malinovski",
+    "time": "2026-12-25T11:23:39Z",
+    "desc": "4.3 寸 ESP32-S3 触屏（Guition JC4827W543）当 ZMK 分体键盘的蓝牙中枢：夹在两半中间收按键，屏上显示当前层和电量，还能直接当 USB 多点触控板给电脑用；配 Rust 常驻伴侣可显示时钟/系统信息，内置渲染模拟器和猫咪动效预览；作者注明只在 Lily58 加单台 Linux 上实机验证过，无通用固件镜像",
+    "url": "https://github.com/Ivan-Malinovski/shuniu",
+    "tags": [
+      "ZMK",
+      "键盘",
+      "ESP32-S3"
+    ],
+    "slug": "shuniu",
+    "summary": "A 4.3-inch ESP32-S3 touchscreen acting as the Bluetooth central for a split ZMK keyboard: shows layer/battery, doubles as a USB multitouch trackpad, Rust companion included.",
+    "images": [
+      "/media/shuniu/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 7,
+      "forks": 1,
+      "language": "C",
+      "topics": [],
+      "homepage": null
+    }
+  },
+  {
+    "title": "ESP32 遥控小车保姆级教程：从选零件到五键手柄",
+    "channel": "GITHUB",
+    "author": "miaoyu795-web",
+    "time": "2026-12-25T10:37:54Z",
+    "desc": "手把手 ESP32 Wi-Fi 遥控小车教程：选购清单、四驱底盘组装、接线图（含外壳开孔模板）、烧录调试，支持五键实体手柄和手机网页两种控制；中英法西日韩六语文档加双端源码，新手友好",
+    "url": "https://github.com/miaoyu795-web/ESP32-RC-Car-Tutorial",
+    "tags": [
+      "ESP32",
+      "小车",
+      "教程"
+    ],
+    "slug": "esp32-rc-car-tutorial",
+    "summary": "A step-by-step ESP32 Wi-Fi RC car tutorial (parts list, assembly, wiring diagrams, five-button gamepad + web control), six-language docs and dual-platform source code.",
+    "images": [
+      "/media/esp32-rc-car-tutorial/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 3,
+      "forks": 0,
+      "language": "C++",
+      "topics": [],
+      "homepage": null
+    }
+  },
+  {
+    "title": "ESP32-P4 桌面 AI 伴侣：10.1 寸屏 + 毫米波雷达 + 本地 7B",
+    "channel": "GITHUB",
+    "author": "gtr868",
+    "time": "2026-12-25T08:05:33Z",
+    "desc": "装在 ESP32-P4 上的多模态桌面 AI 伴侣：10.1 寸 LVGL 界面、毫米波雷达感应人在场自动唤醒，配 PC 端 AI Agent 网关，可切本地 7B 模型（SFT+DPO LoRA 微调脚本齐全）；UI 截图、硬件接线和射频调试照片都在仓库里",
+    "url": "https://github.com/gtr868/esp32-p4-ai-agent",
+    "tags": [
+      "ESP32-P4",
+      "AI 硬件",
+      "语音"
+    ],
+    "slug": "esp32-p4-ai-agent",
+    "summary": "Multimodal desktop AI companion on ESP32-P4: 10.1-inch LVGL UI, mmWave radar presence detection, PC agent gateway with local 7B LoRA (SFT+DPO) fallback — UI shots and wiring photos in repo.",
+    "images": [
+      "/media/esp32-p4-ai-agent/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 2,
+      "forks": 0,
+      "language": "C",
+      "topics": [],
+      "homepage": null
+    }
+  },
+  {
+    "title": "轮腿桌面机器人：Pi Zero 2W + ESP32 会蹲会站",
+    "channel": "GITHUB",
+    "author": "tonypham-hp",
+    "time": "2026-12-25T08:04:55Z",
+    "desc": "桌面级轮腿机器人：Raspberry Pi Zero 2 W 当大脑、ESP32 管电机，两轮带弹性腿能自蹲自站；仓库给全 3D 打印件、原理图和装配说明，MIT + CERN-OHL-P-2.0 双许可，文档是越南语但图文齐全，还留了 AI agent 扩展位",
+    "url": "https://github.com/tonypham-hp/wheel-legged-desk-robot",
+    "tags": [
+      "机器人",
+      "Raspberry Pi",
+      "3D 打印"
+    ],
+    "slug": "wheel-legged-desk-robot",
+    "summary": "A wheel-legged desktop robot balancing on two wheels with springy legs — Pi Zero 2 W + ESP32, fully 3D-printable, schematics and build docs included (Vietnamese), MIT/CERN-OHL licensed.",
+    "images": [
+      "/media/wheel-legged-desk-robot/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 1,
+      "forks": 0,
+      "language": "C++",
+      "topics": [
+        "3d-printing",
+        "ai-agents",
+        "esp32",
+        "open-source"
+      ],
+      "homepage": null
+    }
+  },
+  {
+    "title": "Spark 让旧安卓手机当上桌面机器人的脸和大脑",
+    "channel": "GITHUB",
+    "author": "AYproject",
+    "time": "2026-12-25T05:40:22Z",
+    "desc": "吃灰的安卓手机装上 Spark，就能通过 BLE 遥控 Seeed XIAO Robot Kit，屏幕负责做表情，手机还管语音交互。Kotlin/Compose 安卓 App 和 ESP32-S3 固件都开源，附中文 README。",
+    "url": "https://github.com/AYproject/XIAO-Robot-Lab",
+    "tags": [
+      "ESP32-S3",
+      "机器人",
+      "安卓",
+      "BLE"
+    ],
+    "slug": "xiao-robot-lab",
+    "images": [
+      "/media/xiao-robot-lab.jpg"
+    ]
   },
   {
     "title": "meshtastic/firmware",
@@ -1908,6 +2334,277 @@
     }
   },
   {
+    "title": "电子烟板改口袋节拍器：屏、电池、USB-C 全复用，重刷一颗 PUYA 芯片",
+    "channel": "GITHUB",
+    "author": "fernangus",
+    "time": "2026-12-25T01:09:12Z",
+    "desc": "拆一支电子烟（MRG009-Y54-V1.3 板，PUYA C616EE15 芯片），屏幕、电池、USB-C 充电全保留，给芯片重刷固件变成口袋节拍器：旋转编码器调 BPM，蜂鸣器打拍。Hackaday 今天报道了它，README 西英双语，带板子正反面拆解照片和运行视频。",
+    "url": "https://github.com/fernangus/metronomo-vaper",
+    "tags": [
+      "电子烟改造",
+      "节拍器",
+      "硬件重刷"
+    ],
+    "slug": "metronomo-vaper",
+    "summary": "A vape's MRG009 board (PUYA C616EE15) reborn as a pocket metronome — keeps the display, battery and USB-C charging; encoder sets tempo, buzzer keeps the beat. Featured by Hackaday.",
+    "images": [
+      "/media/metronomo-vaper/cover.jpg"
+    ]
+  },
+  {
+    "title": "P4CAN Link：ESP32-P4 接管特斯拉 Model Y 的三路 CAN",
+    "channel": "GITHUB",
+    "author": "HalfBilt",
+    "time": "2026-12-25T00:07:29Z",
+    "desc": "面向 2022 款 Model Y 定制的 CAN 扩展项目：ESP32-P4 + C6（32MB Flash）接入车身 BODY/CHASSIS/PARTY 三路 CAN，配网页后台和 Android/iOS 双通道 App，能做车控、座椅调节、抓包诊断和无限距离召唤；GPL-3.0 开源，带浏览器在线演示（模拟数据），作者反复强调仅限封闭场地和台架测试、风险自负",
+    "url": "https://github.com/HalfBilt/P4CAN-Link",
+    "tags": [
+      "ESP32-P4",
+      "CAN",
+      "汽车电子"
+    ],
+    "slug": "p4can-link",
+    "summary": "Tesla Model Y (2022) CAN extension on ESP32-P4+C6: three vehicle CAN buses, web dashboard plus Android/iOS apps, packet-capture diagnostics and summon features; GPL-3.0 with an in-browser demo.",
+    "images": [
+      "/media/p4can-link/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 2,
+      "forks": 1,
+      "language": "C",
+      "topics": [],
+      "homepage": null
+    }
+  },
+  {
+    "title": "口袋 Tailscale 出口站：RecoveryGateway 给 ESP32-S3 电视棒加 LCD 状态屏",
+    "channel": "GITHUB",
+    "author": "Mattboxx",
+    "time": "2026-12-24T20:17:35Z",
+    "desc": "202★ 的 RecoveryGateway：一块 ESP32-S3 电视棒当 Tailscale 出口节点，Telegram/ntfy 唤醒局域网机器、子网路由、给 IoT 续命。Paul O'Brien 的 PR 76 给带屏的电视棒加了 LCD 状态页：Home、Traffic、Tailnet、Health、Watched 一屏一块，推上带实拍图，固件从 PR 分支刷入即可。",
+    "url": "https://github.com/Mattboxx/RecoveryGateway",
+    "tags": [
+      "ESP32-S3",
+      "Tailscale",
+      "LCD"
+    ],
+    "slug": "recoverygateway-dongle-lcd",
+    "images": [
+      "/media/recoverygateway-dongle-lcd.jpg"
+    ]
+  },
+  {
+    "title": "DeskNode：ESP32-S3 小屏挂桌边，CPU/GPU/磁盘/室温一眼看全",
+    "channel": "GITHUB",
+    "author": "nasbarok",
+    "time": "2026-12-24T16:19:59Z",
+    "desc": "Waveshare ESP32-S3 带 2.8 寸触摸屏，USB 连 Windows 侧 agent 显示 CPU/GPU/RAM/网络/磁盘和房间温度，兼顾环境氛围灯，浏览器直接刷固件，12-24 刚加了带悬臂和桌夹的 3D 打印外壳。",
+    "url": "https://github.com/nasbarok/desknode",
+    "tags": [
+      "ESP32-S3",
+      "桌面仪表",
+      "触摸屏",
+      "3D打印"
+    ],
+    "slug": "desknode",
+    "images": [
+      "/media/desknode/cover.jpg"
+    ]
+  },
+  {
+    "title": "ELV1：让 ESP32-S3 纯软件稳放 24 帧电影的自制编解码器",
+    "channel": "GITHUB",
+    "author": "emresurucu",
+    "time": "2026-12-24T12:54:41Z",
+    "desc": "自写视频编解码器+PC 编码器+播放器三件套：ESP32-S3 无任何视频硬件，纯软件解码 800×448@24fps 且屏显音频全开（官方 esp_h264 库同片源只有 9.1fps 还不含显示），同等画质比 H.264 High 再省 6% 码率；SD 卡放整部电影（1 小时约 195MB），触摸控制、拖动进度、实时帧率统计，MIT 协议，微雪 7 寸触控板实测 60 秒零迟帧",
+    "url": "https://github.com/emresurucu/ELV1",
+    "tags": [
+      "ESP32-S3",
+      "视频",
+      "编解码"
+    ],
+    "slug": "elv1-esp32-s3-video",
+    "summary": "A from-scratch codec/encoder/player that plays full-motion 800x448 film at 24 fps on an ESP32-S3 in software — with screen and audio decoding on — beating H.264 High by 6% bitrate; SD-card full films, touch seeking, MIT.",
+    "images": [
+      "/media/elv1-esp32-s3-video/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 34,
+      "forks": 3,
+      "language": "C",
+      "topics": [
+        "embedded",
+        "esp-idf",
+        "esp32",
+        "esp32-s3",
+        "microcontroller",
+        "simd",
+        "video-codec",
+        "video-player"
+      ],
+      "homepage": null
+    }
+  },
+  {
+    "title": "AIOCgate：一台宝峰手台 + AIOC + ESP32-S3，攒个独立 APRS iGate",
+    "channel": "GITHUB",
+    "author": "s1lviu",
+    "time": "2026-12-24T11:00:00Z",
+    "desc": "把模拟 FM 手台变成 1200-baud 独立 APRS iGate：ESP32-S3 本地解码 AX.25，Wi-Fi 上报 APRS-IS，支持双向 digipeater、消息、KISS TCP、遥测信标、Web 仪表盘与实时台站地图、签名 OTA；参考配置是宝峰 DM-1701 + skuep/AIOC USB 声码接口（音频+PTT），装好后可拔掉电脑长期独立运行，MIT 开源。",
+    "url": "https://github.com/s1lviu/aiocgate",
+    "tags": [
+      "ESP32-S3",
+      "APRS",
+      "业余无线电"
+    ],
+    "slug": "aiocgate-aprs-igate",
+    "summary": "Standalone 1200-baud APRS iGate: an ESP32-S3 decodes AX.25 from a handheld FM radio through an AIOC interface and gates traffic to APRS-IS over Wi-Fi, with digipeating, KISS TCP, live station map and signed OTA (MIT).",
+    "images": [
+      "/media/aiocgate-aprs-igate/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 3,
+      "forks": 0,
+      "language": "C",
+      "topics": [
+        "afsk",
+        "aioc",
+        "amateur-radio",
+        "aprs",
+        "aprs-is",
+        "ax25",
+        "digipeater",
+        "esp-idf",
+        "esp32",
+        "esp32-s3",
+        "ham-radio",
+        "igate",
+        "kiss-tnc",
+        "mdns",
+        "packet-radio",
+        "usb-audio"
+      ],
+      "homepage": null
+    }
+  },
+  {
+    "title": "DOTTED：4096 颗 RGB LED 相框，手机网页直接传图",
+    "channel": "HACKADAY",
+    "author": "Arnova Sharma",
+    "time": "2026-12-24T00:00:00Z",
+    "desc": "两块 64×32 HUB75 面板拼成 64×64、共 4096 颗 RGB LED 的相框，Raspberry Pi Pico W 当大脑：手机开网页就能发照片、短视频、像素画、文字和时钟，断电后还记住最后一帧。项目页在 hackaday.io。",
+    "url": "https://hackaday.io/project/207925-dotted-a-smart-photo-frame-made-of-4-096-leds",
+    "tags": [
+      "LED矩阵",
+      "HUB75",
+      "Raspberry Pi Pico"
+    ],
+    "slug": "dotted-led-photo-frame",
+    "images": [
+      "/media/dotted-led-photo-frame.jpg"
+    ]
+  },
+  {
+    "title": "立创 ESP32-S3 变双站雷达：脉冲压缩、距离多普勒、空口对时全套开源",
+    "channel": "GITHUB",
+    "author": "scarletcola8-cmd",
+    "time": "2026-12-23T13:14:18Z",
+    "desc": "把 Wi-Fi 射频当雷达用：raw IQ 软件无线电 + 双站 LFM 雷达实时脉冲压缩、range-Doppler 实拍图、空口双向时间频率传递，作者全套实验数据和脚本开源，30 块钱的立创板就能复刻。",
+    "url": "https://github.com/scarletcola8-cmd/esp32-s3-rf-experiments",
+    "tags": [
+      "ESP32-S3",
+      "雷达",
+      "SDR",
+      "射频"
+    ],
+    "slug": "esp32-s3-rf-experiments",
+    "images": [
+      "/media/esp32-s3-rf-experiments.jpg"
+    ]
+  },
+  {
+    "title": "离线日语语音的 Stack-chan：CoreP4X 本地 ASR + TTS，不用 Wi-Fi",
+    "channel": "GITHUB",
+    "author": "Corvelis",
+    "time": "2026-12-22T14:12:31Z",
+    "desc": "对着 M5Stack CoreP4X、CoreS3 ｽﾀｯｸﾁｬﾝ 或 StopWatch 说日语，chibi-ASR 在本地识别并把文字打到屏上，chibi-yomi 和 chibi-tts 再换个声线读出来。CoreP4X 录完约两秒就开口，烧录后无需 Wi-Fi、电脑或 microSD 卡。docs/demo 里有三段有声演示。ASR 和 TTS 已开源，给 Module LLM NPU 定制的 LFM3-VL-2B 移植尚未公开。kaimi_local 于 12 月 27 日在 X 推荐，收录时 1 星。",
+    "url": "https://github.com/Corvelis/chibi-asr-tts-esp32",
+    "tags": [
+      "M5Stack",
+      "Stack-chan",
+      "语音",
+      "ESP32-P4"
+    ],
+    "slug": "chibi-asr-tts-esp32",
+    "summary": "This offline Japanese speech demo transcribes speech on M5Stack devices and reads it back in another voice, starting about two seconds after recording ends on CoreP4X.",
+    "images": [
+      "/media/chibi-asr-tts-esp32/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 1,
+      "forks": 0,
+      "language": "C++",
+      "topics": [],
+      "homepage": null,
+      "branch": "main"
+    }
+  },
+  {
+    "title": "ChipCell：一颗 ESP32-S31 当 LTE 基站",
+    "channel": "GITHUB",
+    "author": "whstudio123",
+    "time": "2026-12-21T10:00:52Z",
+    "desc": "同一颗 ESP32-S31 完成射频发送、测试 SIM 鉴权和网页服务：LTE Band 41（2500MHz，5MHz TDD），屏蔽实验室里 iPhone 16 和 vivo S17t 都注册上 LTE 并打开了板载页面，不接外部 SDR 也不接核心网；还逆向了 S31 发射 RC 滤波器的寄存器对，两种模式各实测 17 档带宽；README 警告写得很重——上电就可能开始发射，只能在授权屏蔽环境里玩（GitHub 七日热榜，1200+ 星）",
+    "url": "https://github.com/whstudio123/ChipCell",
+    "tags": [
+      "ESP32-S31",
+      "LTE",
+      "基站"
+    ],
+    "slug": "chipcell",
+    "summary": "A single-chip LTE base station on ESP32-S31: authenticates a test SIM and serves a web page over Band 41; tested on iPhone 16 and vivo S17t in a shielded lab.",
+    "images": [
+      "/media/chipcell/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 1203,
+      "forks": 240,
+      "language": "C",
+      "topics": [],
+      "homepage": null
+    }
+  },
+  {
     "title": "newmodem：ESP32-S3 裸跑 Rust 5G",
     "channel": "GITHUB",
     "author": "HeroesLament",
@@ -1936,6 +2633,56 @@
       "stars": 418,
       "forks": 76,
       "language": "Rust",
+      "topics": [],
+      "homepage": null
+    }
+  },
+  {
+    "title": "摇一摇就换卡，自己做一张彩色墨水屏宝可梦卡",
+    "channel": "INSTRUCTABLES",
+    "author": "zeroshot",
+    "time": "2026-12-17T00:00:00Z",
+    "desc": "想把两万张宝可梦卡装进口袋？把 ESP32 直接焊在自制 PCB 上，接上彩色电子纸和锂电池，摇一摇就能从两万张里抽出一张。9 步教程详解整张电子收藏卡的制作过程。",
+    "url": "https://www.instructables.com/Electronic-E-ink-Pokemon-Card/",
+    "tags": [
+      "ESP32",
+      "ePaper",
+      "PCB",
+      "宝可梦"
+    ],
+    "slug": "e-ink-pokemon-card",
+    "images": [
+      "/media/e-ink-pokemon-card.jpg"
+    ]
+  },
+  {
+    "title": "figOS：给圆屏 ESP32-S3 的开源小系统，表盘启动器通知全带",
+    "channel": "GITHUB",
+    "author": "lcoutodemos",
+    "time": "2026-12-15T04:07:11Z",
+    "desc": "给圆形触摸屏 ESP32-S3 设备的开源操作系统：Wear OS/Material 3 风格的表盘、应用启动器、通知、快捷设置，自带 11 个参考应用（计时器、番茄钟、2048、水平仪、天气、笔记）开箱能玩；支持微雪 ESP32-S3-Touch-AMOLED-1.75C（32MB Flash）和 Elecrow CrowPanel 1.2 两块板，整套系统还有桌面模拟器，没买板也能先在电脑上把玩；应用用 C 对着 figos.h 一个头文件写，或打包成 WebAssembly 走 USB 装入不用重刷固件，figOS Link 局域网直连电脑、数据不出门；Apache-2.0，0.1 开发者预览暂无 OTA 和蓝牙（今天 X 中文圈开推，217 星）。",
+    "url": "https://github.com/lcoutodemos/figOS",
+    "tags": [
+      "ESP32-S3",
+      "圆屏",
+      "操作系统",
+      "AMOLED"
+    ],
+    "slug": "figos",
+    "summary": "An open-source Wear OS-style OS for round ESP32-S3 touchscreens: launcher, watchfaces, notifications, quick settings, 11 demo apps, a desktop simulator and WebAssembly app installs.",
+    "images": [
+      "/media/figos/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 217,
+      "forks": 25,
+      "language": "C",
       "topics": [],
       "homepage": null
     }
@@ -1982,6 +2729,112 @@
     }
   },
   {
+    "title": "RD60xx 电源 Wi-Fi 加密狗：ESP32-S3 SuperMini 载板，gerbers 直接打样",
+    "channel": "GITHUB",
+    "author": "petzah",
+    "time": "2026-12-09T13:58:44Z",
+    "desc": "把 Riden RD60xx 系列可调电源变成 Wi-Fi/HA 设备的加密狗：ESP32-S3 Super Mini 载板 KiCad 全套（原理图 PDF、gerbers、JLCPCB BOM/CPL）可直接下单，ESPHome 固件自带 Web 控制台（控制/预设/设置/调试、签名 OTA、断网热点配网），Home Assistant 集成可报电压电流功率温度；另有 XIAO 与 S3 Mini 两种板型变体，Lectronz 已上架成品。12 月 9 日建仓，今天刚加入 SuperMini 载板变体。",
+    "url": "https://github.com/petzah/esp32s3-riden",
+    "tags": [
+      "PCB",
+      "ESP32",
+      "电源",
+      "ESPHome"
+    ],
+    "slug": "riden-esp32s3-dongle",
+    "summary": "ESPHome firmware + web UI for a Riden RD6030 with an ESP32-S3 Super Mini dongle. Local control, presets, signed OTA updates, Home Assistant integration; three PCB variants with fab-ready KiCad files.",
+    "images": [
+      "/media/riden-esp32s3-dongle/cover.jpg"
+    ]
+  },
+  {
+    "title": "AirUSB：一块 $5 ESP32-S3，让老打印机扫描仪集体上 Wi-Fi",
+    "channel": "GITHUB",
+    "author": "M-Abozaid",
+    "time": "2026-12-04T15:52:55Z",
+    "desc": "ESPHome 开源固件（GPL-3.0，250★）把 ESP32-S3 变成 USB/IP 服务器：设备插小板，同一 Wi-Fi 的 Windows/Linux 电脑当本地 USB 挂载、原厂驱动直用，打印扫描都不丢；实测爱普生 L3210 打印+扫描、Xprinter 热敏标签机、USB 声卡耳机和低速 HID 鼠标/UPS，全速档 400–700 KB/s，另附实验性 AirPrint/AirPlay 音频；需要 8 线 PSRAM 的 N16R8 板加 USB-A 母座。",
+    "url": "https://github.com/M-Abozaid/airusb",
+    "tags": [
+      "ESP32-S3",
+      "ESPHome",
+      "USB/IP",
+      "打印机"
+    ],
+    "slug": "airusb-esp32s3-usbip",
+    "summary": "ESPHome firmware turns a ~$5 ESP32-S3 into a USB/IP server: printers, scanners, label printers and USB audio keep their native drivers over Wi-Fi, tested at 400–700 KB/s full-speed.",
+    "images": [
+      "/media/airusb-esp32s3-usbip/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 250,
+      "forks": 31,
+      "language": "C++",
+      "topics": [
+        "esp32-s3",
+        "esphome",
+        "printer",
+        "usb-over-ip",
+        "usbip"
+      ],
+      "homepage": ""
+    }
+  },
+  {
+    "title": "把 ESP32 刷成一张 eSIM 卡：freeEUICC-HW 跑通 SGP.26，手机蓝牙就能下套餐",
+    "channel": "GITHUB",
+    "author": "cyyself",
+    "time": "2026-11-29T17:10:47Z",
+    "desc": "用 Rust 把 ESP32-S3 变成一张真 eSIM（SGP.26）：开发板接 SIM 转接板，手机装 NekokoLPA 走 BLE 下载和启用运营商配置文件，写卡、抓包、搭测试基站的成本一下打下来，284★ 今天在 X 上被翻出来热传。",
+    "url": "https://github.com/cyyself/freeEUICC-HW",
+    "tags": [
+      "ESP32-S3",
+      "eSIM",
+      "Rust",
+      "射频"
+    ],
+    "slug": "freeeuicc-hw",
+    "images": [
+      "/media/freeeuicc-hw.jpg"
+    ]
+  },
+  {
+    "title": "estima-eva-dash：EVA 风 OBD-II 车机仪表",
+    "channel": "GITHUB",
+    "author": "revampstudio",
+    "time": "2026-11-24T10:48:38Z",
+    "desc": "给 2002 丰田 Estima 做的 NERV 风格发动机仪表：GUITION 5 寸 ESP32-S3 屏（800×480）连 Wi-Fi ELM327 读 OBD-II，实时仪表、语音报警和板上行程记录都在跑，另有 SDL2 桌面模拟器和浏览器 WASM 模拟器；车辆协议和读头差异隔离在几个小文件里，换车换适配器照表改就行；作者今天刚发实车运行视频（0 星新仓）",
+    "url": "https://github.com/revampstudio/estima-eva-dash",
+    "tags": [
+      "ESP32-S3",
+      "OBD-II",
+      "车机"
+    ],
+    "slug": "estima-eva-dash",
+    "summary": "An Evangelion/NERV-style ESP32-S3 OBD-II dashboard for a Toyota Estima: live gauges, audio warnings and flash trip logger, with SDL2 and browser WASM simulators; adaptation guide for other cars.",
+    "images": [
+      "/media/estima-eva-dash/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C",
+      "topics": [],
+      "homepage": null
+    }
+  },
+  {
     "title": "ATC_MiThermometer",
     "channel": "GITHUB",
     "author": "atc1441",
@@ -2011,6 +2864,98 @@
       "topics": [],
       "homepage": null
     }
+  },
+  {
+    "title": "DECKY：把几十块的 ESP32 触摸小屏变成 PC 状态甲板",
+    "channel": "GITHUB",
+    "author": "crazyramirez",
+    "time": "2026-11-13T17:08:02Z",
+    "desc": "给 Guition JC1060P470C、JC4827W543、JC3248W535 等 ESP32 触摸屏写的一套固件：局域网内实时显示 PC 的 CPU/GPU/RAM 遥测、媒体控制、多城天气和加密行情，全程本地不连云，适配四款常见触摸屏板子。",
+    "url": "https://github.com/crazyramirez/DECKY-Firmware",
+    "tags": [
+      "ESP32",
+      "显示屏",
+      "桌面工具"
+    ],
+    "slug": "decky-esp32-deck",
+    "images": [
+      "/media/decky-esp32-deck.jpg"
+    ]
+  },
+  {
+    "title": "PopkaStudio：浏览器拖出圆屏表盘，一键装进真 ESP32 手表",
+    "channel": "GITHUB",
+    "author": "PopaSpinka",
+    "time": "2026-11-05T20:36:25Z",
+    "desc": "417★ 的 ESP32 圆屏图形工具（11 月建仓，12-26 还在更新，这几天被热传）：浏览器里拖拽排表盘、地图、仪表组件，预览跑在板子自己的代码上所见即所得，点 Load 一键装进真表，约 60 帧不卡；自带 PopkaWatch（Waveshare ESP32-S3 AMOLED 圆屏，20 个表盘）和 PopkaMaps（NFS/GTA 风地图模式），README 配编辑器和真机截图；想给圆屏做 UI 的可以从这里抄起。",
+    "url": "https://github.com/PopaSpinka/PopkaStudio",
+    "tags": [
+      "ESP32-S3",
+      "AMOLED",
+      "圆屏",
+      "表盘",
+      "GUI 工具"
+    ],
+    "slug": "popkastudio",
+    "summary": "Browser-based watch-face editor for round ESP32 boards: drag-and-drop UI, preview on the real watch with one click, 20 faces for PopkaWatch.",
+    "images": [
+      "/media/popkastudio/cover.jpg"
+    ],
+    "gh": {
+      "stars": 417,
+      "forks": 61,
+      "language": "C++",
+      "topics": [
+        "amoled",
+        "arduino",
+        "embedded-ui",
+        "esp32",
+        "esp32-s3",
+        "smartwatch",
+        "ui-editor",
+        "watch-face",
+        "webassembly"
+      ],
+      "homepage": null,
+      "branch": "main"
+    }
+  },
+  {
+    "title": "esp32-thinks：SenseCAP Watcher 变身多模型语音 Muse",
+    "channel": "GITHUB",
+    "author": "raullenchai",
+    "time": "2026-10-12T23:47:40Z",
+    "desc": "一块 ESP32 就能当能说话的桌面语音助手：唤醒词或旋钮触发，STT、聊天、TTS 三个端点随便换脑，边生成边往外说，基于官方 muse-gadget-sdk，263 星。",
+    "url": "https://github.com/raullenchai/esp32-thinks",
+    "tags": [
+      "ESP32",
+      "AI 语音",
+      "语音助手",
+      "Muse"
+    ],
+    "slug": "esp32-thinks",
+    "images": [
+      "/media/ee7031ee-0ad3-4559-ad28-30c26c858a9c.jpg"
+    ],
+    "cover": "/media/ee7031ee-0ad3-4559-ad28-30c26c858a9c.jpg"
+  },
+  {
+    "title": "Tessera：几十块的 ESP32 触摸屏变 Home Assistant 墙面板，2.8 到 10.1 寸都吃",
+    "channel": "GITHUB",
+    "author": "MaxGramser",
+    "time": "2026-09-12T08:05:49Z",
+    "desc": "给 Home Assistant 做的开源触摸面板：CYD、Guition、Waveshare 便宜 ESP32 屏全适配，网页编辑器拖界面，1.9k 星还在活跃更新。",
+    "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+    "tags": [
+      "Home Assistant",
+      "ESP32",
+      "触摸屏",
+      "智能家居"
+    ],
+    "slug": "tessera",
+    "images": [
+      "/media/tessera/cover.jpg"
+    ]
   },
   {
     "title": "opendps",
@@ -2050,6 +2995,44 @@
     }
   },
   {
+    "title": "CYD 杂牌黄屏体检工具，刷一次固件查型号、出硬件报告",
+    "channel": "GITHUB",
+    "author": "HenrysCat",
+    "time": "2026-07-19T15:16:26Z",
+    "desc": "买来的 ESP32-2432S028 小黄屏（Cheap Yellow Display）到底是哪一款？刷入这套开源固件就能识别具体型号，逐项自检并生成完整硬件报告。仓库提供 PlatformIO 工程，采用 MIT 协议。",
+    "url": "https://github.com/HenrysCat/ESP32-2432S028-CYD-Diagnostic-Tool",
+    "tags": [
+      "ESP32",
+      "显示屏",
+      "诊断工具",
+      "DIY"
+    ],
+    "slug": "cyd-diagnostic-tool",
+    "images": [
+      "/media/cyd-diagnostic-tool.jpg"
+    ]
+  },
+  {
+    "title": "l0destar：全开源车辆追踪器，nRF9151 加 KiCad 参考设计，能自己打板复刻",
+    "channel": "GITHUB",
+    "author": "m4rkw",
+    "time": "2026-05-07T19:31:03Z",
+    "desc": "这款车辆追踪器刚获 Hackaday 报道，收录时有 49 星。Nordic nRF9151 SiP 集成 LTE-M/NB-IoT 和 GNSS，睡眠功耗低于 0.2 mW。板上用 LT8609A 降压、ASM330LHHX IMU 感知加速度唤醒，支持 CAN 和 K-Line 车辆诊断。KiCad 参考设计、外壳 CAD、固件和自托管服务端全部开源，硬件采用 CERN-OHL-P-2.0，固件采用 Apache-2.0。v2.1 至 v3.3 已打板并完成台架实测，v3.4 已完成设计。README 列出了已知缺陷和免责声明，设计灵感来自 Geolink Opentracker 和 Fortebit Polaris。",
+    "url": "https://github.com/m4rkw/l0destar",
+    "tags": [
+      "开源硬件",
+      "车辆追踪",
+      "LTE",
+      "GNSS",
+      "KiCad"
+    ],
+    "slug": "l0destar",
+    "summary": "A fully open-source vehicle tracker: Nordic nRF9151 (LTE-M/NB-IoT + GNSS), under 0.2 mW sleep, CAN + K-Line diagnostics, KiCad reference design, open enclosure CAD, firmware and self-hosted server. Boards v2.1-v3.3 built and bench tested.",
+    "images": [
+      "/media/l0destar/cover.jpg"
+    ]
+  },
+  {
     "title": "ESP32C3电压电流表",
     "channel": "OSHWHUB",
     "author": "bhr13151022",
@@ -2086,6 +3069,39 @@
       "测量仪表"
     ],
     "gh": null
+  },
+  {
+    "title": "C-Portify：给老设备的 USB-B 转 USB-C 改装板",
+    "channel": "GITHUB",
+    "author": "1c3d1v3r",
+    "time": "2025-12-14T13:02:26Z",
+    "desc": "一块替换穿孔 USB-B 座的转接 PCB：拆下老键盘/合成器/功放上的 USB-B，对孔焊上 C-Portify 就变 USB-C，侧面两道弧可以切掉也可以留着当固定；附 1.2mm 面板 PCB 可做装饰面盖，gerber 全开放，PCBWay 可直接下单，作者还邮 10€/3 套 DIY 散件（仅欧盟）",
+    "url": "https://github.com/1c3d1v3r/C-Portify",
+    "tags": [
+      "USB-C",
+      "PCB",
+      "改装"
+    ],
+    "slug": "c-portify",
+    "summary": "A drop-in USB-B to USB-C conversion PCB with an optional 1.2mm face-plate board; gerbers open, orderable via PCBWay.",
+    "images": [
+      "/media/c-portify/cover.jpg",
+      "/media/c-portify/img-2.jpg",
+      "/media/c-portify/img-3.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 232,
+      "forks": 13,
+      "language": null,
+      "topics": [],
+      "homepage": null
+    }
   },
   {
     "title": "350W 功率闭环焊台 T12-C115-210-245-470",
@@ -2311,765 +3327,5 @@
       "星火计划2023"
     ],
     "gh": null
-  },
-  {
-    "title": "插卡音响 PCB：嘉立创工程开源，沿网络表逐段读板",
-    "channel": "GITHUB",
-    "author": "M1Chen90517",
-    "time": "2026-12-26T11:09:18Z",
-    "desc": "嘉立创 EDA 专业版工程（board.epro2）导入即可下单复刻：TF 卡、USB、AD_KEY 电阻网络按键、模拟音频、功放输出五条信号路径在 index.html 里逐段走查并带信号动画；附 parts.csv 器件表、nets.csv 网络表和 verify.py 网络表自检脚本，AC1082 与 HXJ9002 方案，板图即工程自带预览渲染",
-    "url": "https://github.com/M1Chen90517/Audio-Player-PCB",
-    "tags": [
-      "PCB",
-      "嘉立创EDA",
-      "音频"
-    ],
-    "slug": "audio-player-pcb",
-    "summary": "An open EasyEDA-Pro card-speaker board: TF-card and USB input paths, AD_KEY resistor keypad and amp output walked segment by segment in an animated index.html, with BOM/netlist CSVs and a verify.py netlist self-check.",
-    "images": [
-      "/media/audio-player-pcb/cover.jpg"
-    ],
-    "stats": {
-      "views": null,
-      "comments": null
-    },
-    "meta": null,
-    "siteTags": [],
-    "gh": {
-      "stars": 0,
-      "forks": 0,
-      "language": "HTML",
-      "topics": [],
-      "homepage": null
-    }
-  },
-  {
-    "title": "LinTOS：ESP32-S3 反射屏开源掌机，一台机器装下文曲星和仙剑",
-    "channel": "GITHUB",
-    "author": "LinIT-L",
-    "time": "2026-12-26T12:55:00Z",
-    "desc": "ESP32-S3 + 4.2 寸 ST7305 反射屏（400×300 单色）的开源掌机系统 LinTOS：十类模拟器共用一套固件，BBK 4980 电子词典、文曲星 LavaX、GB/GBC、NES、Mega Drive、SMS/Game Gear、ArduBoy、暴龙机、仙剑奇侠传；四套硬件方案 PCB/原理图/BOM 全开源，不想打板可刷微雪现成板，网页在线刷机插 TF 卡即玩；内置 Lua 5.5 应用商店和无线探测、频谱仪等掌上运维工具，73★。",
-    "url": "https://github.com/LinIT-L/ESP32-S3-RLCD-BBK",
-    "tags": [
-      "ESP32-S3",
-      "掌机",
-      "模拟器",
-      "反射屏"
-    ],
-    "slug": "lintos-rlcd-handheld",
-    "summary": "Open-source ESP32-S3 handheld OS on a 4.2\" reflective LCD: ten emulators in one firmware (BBK dictionary, LavaX, GB/GBC, NES, Mega Drive, ArduBoy, Chinese RPG), fully open PCB/BOM hardware plans, Lua app store, web flasher.",
-    "images": [
-      "/media/lintos-rlcd-handheld/cover.jpg"
-    ],
-    "stats": {
-      "views": null,
-      "comments": null
-    },
-    "meta": null,
-    "siteTags": [],
-    "gh": {
-      "stars": 73,
-      "forks": 13,
-      "language": "C",
-      "topics": [],
-      "homepage": null
-    }
-  },
-  {
-    "title": "AirUSB：一块 $5 ESP32-S3，让老打印机扫描仪集体上 Wi-Fi",
-    "channel": "GITHUB",
-    "author": "M-Abozaid",
-    "time": "2026-12-04T15:52:55Z",
-    "desc": "ESPHome 开源固件（GPL-3.0，250★）把 ESP32-S3 变成 USB/IP 服务器：设备插小板，同一 Wi-Fi 的 Windows/Linux 电脑当本地 USB 挂载、原厂驱动直用，打印扫描都不丢；实测爱普生 L3210 打印+扫描、Xprinter 热敏标签机、USB 声卡耳机和低速 HID 鼠标/UPS，全速档 400–700 KB/s，另附实验性 AirPrint/AirPlay 音频；需要 8 线 PSRAM 的 N16R8 板加 USB-A 母座。",
-    "url": "https://github.com/M-Abozaid/airusb",
-    "tags": [
-      "ESP32-S3",
-      "ESPHome",
-      "USB/IP",
-      "打印机"
-    ],
-    "slug": "airusb-esp32s3-usbip",
-    "summary": "ESPHome firmware turns a ~$5 ESP32-S3 into a USB/IP server: printers, scanners, label printers and USB audio keep their native drivers over Wi-Fi, tested at 400–700 KB/s full-speed.",
-    "images": [
-      "/media/airusb-esp32s3-usbip/cover.jpg"
-    ],
-    "stats": {
-      "views": null,
-      "comments": null
-    },
-    "meta": null,
-    "siteTags": [],
-    "gh": {
-      "stars": 250,
-      "forks": 31,
-      "language": "C++",
-      "topics": [
-        "esp32-s3",
-        "esphome",
-        "printer",
-        "usb-over-ip",
-        "usbip"
-      ],
-      "homepage": ""
-    }
-  },
-  {
-    "title": "AIOCgate：一台宝峰手台 + AIOC + ESP32-S3，攒个独立 APRS iGate",
-    "channel": "GITHUB",
-    "author": "s1lviu",
-    "time": "2026-12-24T11:00:00Z",
-    "desc": "把模拟 FM 手台变成 1200-baud 独立 APRS iGate：ESP32-S3 本地解码 AX.25，Wi-Fi 上报 APRS-IS，支持双向 digipeater、消息、KISS TCP、遥测信标、Web 仪表盘与实时台站地图、签名 OTA；参考配置是宝峰 DM-1701 + skuep/AIOC USB 声码接口（音频+PTT），装好后可拔掉电脑长期独立运行，MIT 开源。",
-    "url": "https://github.com/s1lviu/aiocgate",
-    "tags": [
-      "ESP32-S3",
-      "APRS",
-      "业余无线电"
-    ],
-    "slug": "aiocgate-aprs-igate",
-    "summary": "Standalone 1200-baud APRS iGate: an ESP32-S3 decodes AX.25 from a handheld FM radio through an AIOC interface and gates traffic to APRS-IS over Wi-Fi, with digipeating, KISS TCP, live station map and signed OTA (MIT).",
-    "images": [
-      "/media/aiocgate-aprs-igate/cover.jpg"
-    ],
-    "stats": {
-      "views": null,
-      "comments": null
-    },
-    "meta": null,
-    "siteTags": [],
-    "gh": {
-      "stars": 3,
-      "forks": 0,
-      "language": "C",
-      "topics": [
-        "afsk",
-        "aioc",
-        "amateur-radio",
-        "aprs",
-        "aprs-is",
-        "ax25",
-        "digipeater",
-        "esp-idf",
-        "esp32",
-        "esp32-s3",
-        "ham-radio",
-        "igate",
-        "kiss-tnc",
-        "mdns",
-        "packet-radio",
-        "usb-audio"
-      ],
-      "homepage": null
-    }
-  },
-  {
-    "title": "CAN-FiveBar：双电机五杆绘图机，触屏选点就能画",
-    "channel": "GITHUB",
-    "author": "2576172800yy-png",
-    "time": "2026-12-26T15:17:09Z",
-    "desc": "两台减速电机通过四根连杆带动画笔的五杆绘图机：i.MX6ULL 触屏选点规划笔尖路径，CAN 总线把两轴目标下发到 STM32F407，编码器反馈重建实际轨迹；仓库带 PCB 原理图、实机绘图视频（33 秒首绘 + 2 分 24 秒全程）、装配与调试图集、在线运动学仿真，重庆工商大学嵌入式课设，全部开源可复现。",
-    "url": "https://github.com/2576172800yy-png/CAN-FiveBar",
-    "tags": [
-      "绘图机",
-      "CAN",
-      "STM32",
-      "机器人"
-    ],
-    "slug": "can-fivebar",
-    "summary": "两台固定在底座上的电机，通过四根活动连杆带动画笔。在触屏上选点，由 i.MX6ULL 规划笔尖路径，经 CAN 把两轴目标送到 STM32F407，再用编码器反馈重建运动轨迹。含电路图、实机演示、运动学仿真与可复现实验。",
-    "images": [
-      "/media/can-fivebar/cover.jpg"
-    ]
-  },
-  {
-    "title": "Pi Reader：Pico 2 W 墨水屏阅读器，PC 预渲染、小板只翻页",
-    "channel": "GITHUB",
-    "author": "bjorngluck",
-    "time": "2026-12-26T14:32:59Z",
-    "desc": "树莓派 Pico 2 W + 7.5 寸 Waveshare 墨水屏的自制电子书阅读器：PC 或网关侧先把 EPUB/PDF/文本逐页预渲染成图片，Pico 只从 SD 卡解码显示，MicroPython 固件 MIT 开源；31 个打印外壳 STL（含 SD 托盘、按键柱塞、zip 绑线锚点）、渲染网关、mkdocs wiki 与测试全套刚开源，作者宣称一晚即可装出一台。",
-    "url": "https://github.com/bjorngluck/pi-reader",
-    "tags": [
-      "树莓派Pico",
-      "墨水屏",
-      "3D打印",
-      "阅读器"
-    ],
-    "slug": "pi-reader",
-    "summary": "A DIY e-ink book reader on a Raspberry Pi Pico 2 W and a 7.5\" Waveshare panel. A PC or gateway pre-renders EPUB/PDF/text into pages, so the Pico just decodes and shows them from SD. 3D-printable case, MicroPython, MIT.",
-    "images": [
-      "/media/pi-reader/cover.jpg"
-    ]
-  },
-  {
-    "title": "MusicBox：插卡放歌的幼儿音乐盒，树莓派 Zero 2 W 亲手造",
-    "channel": "GITHUB",
-    "author": "KLaci",
-    "time": "2026-12-26T14:46:21Z",
-    "desc": "给小孩的无屏音乐盒：插一张 NFC 卡播一首歌、拔卡就停，没有菜单没有推荐，纯离线可用。硬件全是现成品——树莓派 Zero 2 W + RC522 读卡器 + 宜家音箱 + 充电宝，外壳自己打印（chassis/lid/tub/all-parts 四件 STL），仓库按取件、打印、烧 SD、接线、装机五步给出图文指南和一键安装脚本，复制 8 根线的接线就能开。",
-    "url": "https://github.com/KLaci/musicbox",
-    "tags": [
-      "树莓派",
-      "音频",
-      "3D打印",
-      "NFC"
-    ],
-    "slug": "musicbox",
-    "summary": "A music player for small children, without a screen. Drop a card in and its song plays; take the card out and it stops. Built from a Raspberry Pi Zero 2 W, a card reader, an IKEA speaker and a power bank in a case you print yourself.",
-    "images": [
-      "/media/musicbox/cover.jpg"
-    ]
-  },
-  {
-    "title": "RD60xx 电源 Wi-Fi 加密狗：ESP32-S3 SuperMini 载板，gerbers 直接打样",
-    "channel": "GITHUB",
-    "author": "petzah",
-    "time": "2026-12-09T13:58:44Z",
-    "desc": "把 Riden RD60xx 系列可调电源变成 Wi-Fi/HA 设备的加密狗：ESP32-S3 Super Mini 载板 KiCad 全套（原理图 PDF、gerbers、JLCPCB BOM/CPL）可直接下单，ESPHome 固件自带 Web 控制台（控制/预设/设置/调试、签名 OTA、断网热点配网），Home Assistant 集成可报电压电流功率温度；另有 XIAO 与 S3 Mini 两种板型变体，Lectronz 已上架成品。12 月 9 日建仓，今天刚加入 SuperMini 载板变体。",
-    "url": "https://github.com/petzah/esp32s3-riden",
-    "tags": [
-      "PCB",
-      "ESP32",
-      "电源",
-      "ESPHome"
-    ],
-    "slug": "riden-esp32s3-dongle",
-    "summary": "ESPHome firmware + web UI for a Riden RD6030 with an ESP32-S3 Super Mini dongle. Local control, presets, signed OTA updates, Home Assistant integration; three PCB variants with fab-ready KiCad files.",
-    "images": [
-      "/media/riden-esp32s3-dongle/cover.jpg"
-    ]
-  },
-  {
-    "title": "声音不出门：把旧 Echo Dot 2 改成本地语音 + 云端大脑的 AI 音箱",
-    "channel": "BLOG",
-    "author": "nakaji3",
-    "time": "2026-12-26T14:28:05Z",
-    "desc": "把二手 Echo Dot 2 代改造成\"音声不出家门\"的 AI 音箱：拾音与播报交给家中树莓派（Piper 日语合成约 0.3 秒、SenseVoice 识别约 1.1 秒），只把文字送往云端大模型，隐私留在局域网内；note 图文记录了从事前调查、Home Assistant 试运行到对话链路、实测，最后一步才改写 Echo 本体的五阶段推进法，附月 30–110 日元的费用测算。",
-    "url": "https://note.com/nakaji3/n/ncdb9db611ed2",
-    "tags": [
-      "树莓派",
-      "AI音箱",
-      "隐私",
-      "改造"
-    ],
-    "slug": "echo-dot-pi-speaker",
-    "summary": "古いEcho Dot第2世代を作り替え。聞き取りと読み上げは自宅のRaspberry Pi（Piper 合成約0.3秒、SenseVoice 認識約1.1秒）、考える部分だけクラウド。音声は家の中に留まり、外へ出るのは文字だけ。",
-    "images": [
-      "/media/echo-dot-pi-speaker/cover.jpg"
-    ]
-  },
-  {
-    "title": "figOS：给圆屏 ESP32-S3 的开源小系统，表盘启动器通知全带",
-    "channel": "GITHUB",
-    "author": "lcoutodemos",
-    "time": "2026-12-15T04:07:11Z",
-    "desc": "给圆形触摸屏 ESP32-S3 设备的开源操作系统：Wear OS/Material 3 风格的表盘、应用启动器、通知、快捷设置，自带 11 个参考应用（计时器、番茄钟、2048、水平仪、天气、笔记）开箱能玩；支持微雪 ESP32-S3-Touch-AMOLED-1.75C（32MB Flash）和 Elecrow CrowPanel 1.2 两块板，整套系统还有桌面模拟器，没买板也能先在电脑上把玩；应用用 C 对着 figos.h 一个头文件写，或打包成 WebAssembly 走 USB 装入不用重刷固件，figOS Link 局域网直连电脑、数据不出门；Apache-2.0，0.1 开发者预览暂无 OTA 和蓝牙（今天 X 中文圈开推，217 星）。",
-    "url": "https://github.com/lcoutodemos/figOS",
-    "tags": [
-      "ESP32-S3",
-      "圆屏",
-      "操作系统",
-      "AMOLED"
-    ],
-    "slug": "figos",
-    "summary": "An open-source Wear OS-style OS for round ESP32-S3 touchscreens: launcher, watchfaces, notifications, quick settings, 11 demo apps, a desktop simulator and WebAssembly app installs.",
-    "images": [
-      "/media/figos/cover.jpg"
-    ],
-    "stats": {
-      "views": null,
-      "comments": null
-    },
-    "meta": null,
-    "siteTags": [],
-    "gh": {
-      "stars": 217,
-      "forks": 25,
-      "language": "C",
-      "topics": [],
-      "homepage": null
-    }
-  },
-  {
-    "title": "dsiCam：五颗 OV7670 拼成的 ESP32-S3 歪歪立体 GIF 相机",
-    "channel": "GITHUB",
-    "author": "Evon09",
-    "time": "2026-12-26T19:45:35Z",
-    "desc": "自制五镜头相机：按下快门五颗 OV7670 同时曝光，合成早年掌机风格的 wobbling 3D GIF，装进 3D 打印外壳直接在设备上回看，做出来的 GIF 还能在 VR 里看；ESP32-S3 主控，电路、固件、外壳、网站全开源，英葡双语文档。",
-    "url": "https://github.com/Evon09/DsCam-Wigglegrams-",
-    "tags": [
-      "ESP32-S3",
-      "相机",
-      "3D打印",
-      "GIF"
-    ],
-    "slug": "dscam-wigglegram",
-    "summary": "A homemade five-lens ESP32-S3 camera that shoots wobbling 3D GIFs with five OV7670 sensors at once.",
-    "images": [
-      "/media/dscam-wigglegram/cover.jpg"
-    ],
-    "stats": {
-      "views": null,
-      "comments": null
-    },
-    "meta": null,
-    "siteTags": [],
-    "gh": {
-      "stars": 0,
-      "forks": 0,
-      "language": "HTML",
-      "topics": [],
-      "homepage": "https://evon09.github.io/DsCam-Wigglegrams-/"
-    }
-  },
-  {
-    "title": "IN12 辉光管时钟：ESP32-C3 点亮苏联 Nixie 管",
-    "channel": "GITHUB",
-    "author": "Xvertor",
-    "time": "2026-12-26T21:28:47Z",
-    "desc": "用 ESP32-C3 驱动苏联 IN12 辉光管的时钟，Wi-Fi 时间同步，USB-C 供电，仓库里三张刚拍的实机照片，老辉光管的橙色数字配上现代芯片，代码开门即用。",
-    "url": "https://github.com/Xvertor/ESP32C3_IN12_nixie_clock",
-    "tags": [
-      "辉光管",
-      "ESP32-C3",
-      "时钟",
-      "Nixie"
-    ],
-    "slug": "in12-nixie-clock",
-    "summary": "An ESP32-C3 clock driving Soviet IN12 nixie tubes with Wi-Fi time sync and USB-C power.",
-    "images": [
-      "/media/in12-nixie-clock/cover.jpg"
-    ],
-    "stats": {
-      "views": null,
-      "comments": null
-    },
-    "meta": null,
-    "siteTags": [],
-    "gh": {
-      "stars": 0,
-      "forks": 0,
-      "language": "C++",
-      "topics": [],
-      "homepage": null
-    }
-  },
-  {
-    "title": "Flight Board：把头顶飞过的航班搬上客厅电视",
-    "channel": "GITHUB",
-    "author": "MikeBengtson",
-    "time": "2026-12-26T20:49:34Z",
-    "desc": "树莓派加一根小天线接收头顶过境航班的 ADS-B 信号，在电视上滚动机场出发大屏：每行一架飞机，按航空公司涂装配机型图，带高度、方向、速度、航班号和起讫地；README 自带完整搭建指南。",
-    "url": "https://github.com/MikeBengtson/flight-board",
-    "tags": [
-      "树莓派",
-      "ADS-B",
-      "航空",
-      "大屏"
-    ],
-    "slug": "flight-board",
-    "summary": "A Raspberry Pi plus small antenna turns your TV into a live departure board for planes flying overhead.",
-    "images": [
-      "/media/flight-board/cover.jpg"
-    ],
-    "stats": {
-      "views": null,
-      "comments": null
-    },
-    "meta": null,
-    "siteTags": [],
-    "gh": {
-      "stars": 0,
-      "forks": 0,
-      "language": "Python",
-      "topics": [],
-      "homepage": null
-    }
-  },
-  {
-    "title": "CYD Companion：几十块钱的 ESP32 触摸屏变身桌面助手",
-    "channel": "GITHUB",
-    "author": "Python736",
-    "time": "2026-12-26T22:38:07Z",
-    "desc": "把 2.8 寸 CYD（ESP32 触摸屏）变成桌面副屏：时钟、PC 状态、天气、正在播放、3D 打印机状态、GIF 和触屏小玩具，88 套设计从桌面应用里随手切换，还带屏幕镜像；docs 里有实拍照片，配套桌面应用开箱即用。",
-    "url": "https://github.com/Python736/cyd-companion",
-    "tags": [
-      "CYD",
-      "ESP32",
-      "桌面副屏",
-      "状态显示"
-    ],
-    "slug": "cyd-companion",
-    "summary": "Turn a cheap 2.8-inch ESP32 touchscreen into a desk display with 88 designs, PC stats, weather and screen mirroring.",
-    "images": [
-      "/media/cyd-companion/cover.jpg"
-    ],
-    "stats": {
-      "views": null,
-      "comments": null
-    },
-    "meta": null,
-    "siteTags": [],
-    "gh": {
-      "stars": 0,
-      "forks": 0,
-      "language": "Python",
-      "topics": [
-        "cheap-yellow-display",
-        "desk-display",
-        "esp32",
-        "ili9341",
-        "pc-stats",
-        "platformio",
-        "python"
-      ],
-      "homepage": null
-    }
-  },
-  {
-    "title": "AsmoKaxa：全家共用的桌面日历盒子",
-    "channel": "GITHUB",
-    "author": "froggugugugu",
-    "time": "2026-12-26T13:47:56Z",
-    "desc": "给 Raspberry Pi 3 + 官方 7 寸触摸屏做的桌面日历：三人的 Google 日历行程在 800×480 上一屏显示月视图，名字取自巴斯克语「予定+盒子」；手机端配套 AsmoGu 应用录入，3D 打印外壳 STL 全套公开，机壳内外实拍照片齐全，MIT 协议。",
-    "url": "https://github.com/froggugugugu/AsmoKaxa",
-    "tags": [
-      "树莓派",
-      "日历",
-      "3D打印",
-      "家庭"
-    ],
-    "slug": "asmokaxa",
-    "summary": "A family shared desk calendar box on Raspberry Pi with a 7-inch display, showing three Google Calendars at once.",
-    "images": [
-      "/media/asmokaxa/cover.jpg"
-    ],
-    "stats": {
-      "views": null,
-      "comments": null
-    },
-    "meta": null,
-    "siteTags": [],
-    "gh": {
-      "stars": 0,
-      "forks": 0,
-      "language": "HTML",
-      "topics": [],
-      "homepage": "https://froggugugugu.github.io/AsmoKaxa/"
-    }
-  },
-  {
-    "title": "StarTunes：放个小玩偶就响音乐的儿童八音盒",
-    "channel": "GITHUB",
-    "author": "mogrikid",
-    "time": "2026-12-26T21:59:42Z",
-    "desc": "给小朋友做的 13cm 方盒音乐盒：把小玩偶放到星星上音乐响起，拿开就暂停——孩子只需要懂这一个动作；ESP32 主控，两个大按钮当眼睛、喇叭当嘴，无云端无账号，文档里 17 张组装步骤图照着拼即可（图为组装渲染图）。",
-    "url": "https://github.com/mogrikid/startunes",
-    "tags": [
-      "ESP32",
-      "音乐盒",
-      "儿童",
-      "DIY"
-    ],
-    "slug": "startunes",
-    "summary": "A 13cm cube music box for little kids: put a figure on the star and the music starts, take it off and it pauses.",
-    "images": [
-      "/media/startunes/cover.jpg"
-    ],
-    "stats": {
-      "views": null,
-      "comments": null
-    },
-    "meta": null,
-    "siteTags": [],
-    "gh": {
-      "stars": 0,
-      "forks": 0,
-      "language": "C++",
-      "topics": [
-        "3d-printing",
-        "arduino",
-        "diy",
-        "esp32",
-        "music-box",
-        "nfc"
-      ],
-      "homepage": null
-    }
-  },
-  {
-    "title": "无单片机心跳钥匙扣：一片 LM358 的呼吸灯",
-    "channel": "GITHUB",
-    "author": "srijandas2025",
-    "time": "2026-12-26T16:31:49Z",
-    "desc": "不写代码不烧固件的纯模拟电路小制作：LM358 运放驱动 LED 平滑渐亮渐暗做出呼吸效果，爱心形洞洞板手工焊接做成钥匙扣，六张实拍图含电路图和成品各角度，电子入门第一件作品的好选择。",
-    "url": "https://github.com/srijandas2025/Heart-Shape-Led-Key-Chain-version-1.0",
-    "tags": [
-      "模拟电路",
-      "LM358",
-      "呼吸灯",
-      "钥匙扣"
-    ],
-    "slug": "heart-led-keychain",
-    "summary": "A microcontrollerless breathing-LED heart keychain built from scratch on perfboard with an LM358 op-amp.",
-    "images": [
-      "/media/heart-led-keychain/cover.jpg"
-    ],
-    "stats": {
-      "views": null,
-      "comments": null
-    },
-    "meta": null,
-    "siteTags": [],
-    "gh": {
-      "stars": 0,
-      "forks": 0,
-      "language": null,
-      "topics": [],
-      "homepage": null
-    }
-  },
-  {
-    "title": "Motor Test Stand：给 FPV 小电机配个桌面推力台",
-    "channel": "GITHUB",
-    "author": "zhuxiazx-max",
-    "time": "2026-12-27T02:00:51Z",
-    "desc": "给 0802/0803 这类 1S 空心杯电机做的 DIY 推力测试台：ESP32-C3 读 1kg 杆式称重传感器（HX711）测推力、INA226 带 10mΩ 采样电阻测电压电流功率、双向 DShot 直接从 ESC 反向拿转速，固件算 g/W 效率；PC 端一键油门扫掠（10–60% 每档 4 秒）并存档对比曲线，tools/tests 里有 12 月中的实测数据；固件支持网页直刷，docs 里有爆炸图和接线图，换大量程传感器即可测更大电机。",
-    "url": "https://github.com/zhuxiazx-max/motor-test-stand",
-    "tags": [
-      "ESP32",
-      "FPV",
-      "测试仪器",
-      "DIY"
-    ],
-    "slug": "motor-test-stand",
-    "summary": "A DIY thrust stand for tiny FPV motors: ESP32-C3 reads a load cell, INA226 and bidirectional DShot telemetry for thrust, RPM and efficiency.",
-    "images": [
-      "/media/motor-test-stand/cover.jpg"
-    ],
-    "stats": {
-      "views": null,
-      "comments": null
-    },
-    "meta": null,
-    "siteTags": [],
-    "gh": {
-      "stars": 0,
-      "forks": 0,
-      "language": "C",
-      "topics": [
-        "dshot",
-        "esp32-c3",
-        "fpv",
-        "thrust-stand"
-      ],
-      "homepage": "https://zhuxiazx-max.github.io/motor-test-stand/"
-    }
-  },
-  {
-    "title": "Pico Phone：两块 Pico 2 W 组一对全双工 WiFi 对讲机",
-    "channel": "GITHUB",
-    "author": "GuillaumeAhhot",
-    "time": "2026-12-27T02:23:30Z",
-    "desc": "Cornell ECE 4760 期末项目：两台树莓派 Pico 2 W（INMP441 I2S 麦克风 + MCP4822 DAC + 小喇叭和按键）自组 WiFi 热点走 UDP，免路由器全双工对讲；core1 跑 256 抽头双滤波 NLMS 声学回声消除，实测对端回声功率降 93.7%（约 12dB），8ms 帧最坏延迟 5.76ms；固件纯 C，仓库附完整项目报告页和 YouTube 演示视频，figures 里有面包板实拍和 AEC 频谱对比。",
-    "url": "https://github.com/GuillaumeAhhot/pico-phone",
-    "tags": [
-      "Pico",
-      "对讲机",
-      "回声消除",
-      "音频"
-    ],
-    "slug": "pico-phone",
-    "summary": "Two Raspberry Pi Pico 2 W speakerphones doing full-duplex UDP audio over a Pico-hosted WiFi network, with a 256-tap dual-filter NLMS acoustic echo canceller.",
-    "images": [
-      "/media/pico-phone/cover.jpg"
-    ],
-    "stats": {
-      "views": null,
-      "comments": null
-    },
-    "meta": null,
-    "siteTags": [],
-    "gh": {
-      "stars": 0,
-      "forks": 0,
-      "language": "HTML",
-      "topics": [],
-      "homepage": "https://guillaumeahhot.github.io/pico-phone/"
-    }
-  },
-  {
-    "title": "ORCA：五块钱的 ESP32-S3 伪基站探测仪",
-    "channel": "GITHUB",
-    "author": "christopherwoodall",
-    "time": "2026-12-27T02:47:38Z",
-    "desc": "把 EFF Rayhunter 的 IMSI 捕获器检测启发式移植到没有蜂窝基带的 ESP32-S3：利用 WiFi 射频里一条未公开的接收调试通路拿原始 10-bit I/Q，被动监听 LTE B41/B7/B40/B2 下行频段，只收不发；定点数 DSP 做 PSS 相关和 Viterbi，检 SIB6/7 降级、SIB1 残缺、PCI/TAC/PLMN 突变等 rogue-tower 特征，局域网网页仪表盘实时报警；Rust no_std 固件已真机验证，orca 是虎鲸——虎鲸是海豹的天敌（stingray 指伪基站）。",
-    "url": "https://github.com/christopherwoodall/orca",
-    "tags": [
-      "ESP32",
-      "信息安全",
-      "射频",
-      "隐私"
-    ],
-    "slug": "orca",
-    "summary": "A passive cell-site simulator (IMSI-catcher) detector on a $5 ESP32-S3, porting EFF Rayhunter heuristics onto a receive-only SDR built from the WiFi radio's debug path.",
-    "images": [
-      "/media/orca/cover.png"
-    ],
-    "stats": {
-      "views": null,
-      "comments": null
-    },
-    "meta": null,
-    "siteTags": [],
-    "gh": {
-      "stars": 0,
-      "forks": 0,
-      "language": "Rust",
-      "topics": [
-        "cellular-security",
-        "embedded",
-        "esp32",
-        "esp32-s3",
-        "imsi-catcher",
-        "lte",
-        "rayhunter",
-        "rust",
-        "sdr",
-        "stingray-detector"
-      ],
-      "homepage": null
-    }
-  },
-  {
-    "title": "VA-11 Hall-A 灯板：酒吧通行证做成双面沉金 PCB 艺术卡",
-    "channel": "GITHUB",
-    "author": "Ibn5100suzuha",
-    "time": "2026-12-27T02:37:14Z",
-    "desc": "赛博朋克酒保游戏《VA-11 Hall-A》主题的双面 PCB 艺术卡：正面是吧台边的调酒师 Jill，背面是 Moonblast 酒配方和下班后的小公寓场景；黑色阻焊当夜色、白色丝印勾人物陈设、铜面开窗沉金出金色，纯装饰板无需焊接供电；嘉立创 EDA 专业版工程和 Gerber ZIP 全套开源，导出下单即可复刻（图为 Gerber 回渲，作者尚未实物打样）。",
-    "url": "https://github.com/Ibn5100suzuha/VA11-Hall-A-PCB",
-    "tags": [
-      "PCB",
-      "艺术卡",
-      "沉金",
-      "嘉立创"
-    ],
-    "slug": "va11-hall-a-pcb",
-    "summary": "A double-sided ENIG PCB art card themed on VA-11 Hall-A: Jill at the bar on the front, her apartment on the back, with full JLCEDA project and Gerbers for direct fabrication.",
-    "images": [
-      "/media/va11-hall-a-pcb/cover.png"
-    ],
-    "stats": {
-      "views": null,
-      "comments": null
-    },
-    "meta": null,
-    "siteTags": [],
-    "gh": {
-      "stars": 0,
-      "forks": 0,
-      "language": null,
-      "topics": [],
-      "homepage": null
-    }
-  },
-  {
-    "title": "脱·拉兹派 e-finder：ESP32-P4 版天文电子取景器",
-    "channel": "BLOG",
-    "author": "hamasan_telesco",
-    "time": "2026-12-27T02:34:00Z",
-    "desc": "树莓派价格高腾买不下手，天文博主把自制的 cedar 电子取景器（望远镜寻星用，配 plate solving）搬到 ESP32-P4 上：嵌入式开发板阿里速卖通约 3000 日元，尺寸、功耗、价格都只要树莓派一半，启动 4 秒；博客记录了移植过程和实机照片，是给被拉兹派价格劝退的天文器材党的替代路线。",
-    "url": "https://25inch-dobsonian.blogspot.com/2026/12/e-finder.html",
-    "tags": [
-      "ESP32-P4",
-      "天文",
-      "DIY",
-      "替代方案"
-    ],
-    "slug": "e-finder-esp32-p4",
-    "summary": "An astronomy e-finder rebuilt on an ESP32-P4 board: half the size, power and price of a Raspberry Pi, booting in 4 seconds, for plate-solving telescope finding.",
-    "images": [
-      "/media/e-finder-esp32-p4/cover.jpg"
-    ],
-    "stats": {
-      "views": null,
-      "comments": null
-    },
-    "meta": null,
-    "siteTags": []
-  },
-  {
-    "title": "Zircon：Robomov 倒闭后全开源的足球机器人主板",
-    "channel": "GITHUB",
-    "author": "Clamepending",
-    "time": "2026-12-27T04:13:06Z",
-    "desc": "足球机器人控制器整套开源：Teensy 4.1 拖三个电机，八个红外找球、三路灰度循线，KiCad 源文件、嘉立创 Gerber/BOM/CPL 和固件全给齐，五块板 95 美元直接下单。",
-    "url": "https://github.com/Clamepending/zircon-hardware",
-    "tags": [
-      "PCB",
-      "机器人",
-      "Teensy",
-      "开源硬件"
-    ],
-    "slug": "zircon-hardware",
-    "images": [
-      "/media/controller-angle.jpg"
-    ],
-    "cover": "/media/controller-angle.jpg"
-  },
-  {
-    "title": "桌面 VFD 荧光屏终端：PCB、外壳、固件全开源，人焊硬件 AI 写码",
-    "channel": "GITHUB",
-    "author": "DfFreee",
-    "time": "2026-12-27T03:35:08Z",
-    "desc": "桌上放一台 505nm 蓝绿荧光屏小终端：平时当时钟天气站，听歌同步双语歌词和 32 段频谱，还能看电脑性能曲线；GP1247AI 驱动板加双层亚克力外壳，照图文复刻指南打板就能做。",
-    "url": "https://github.com/DfFreee/ESP32-VFD-Terminal",
-    "tags": [
-      "ESP32",
-      "显示",
-      "VFD",
-      "桌面终端"
-    ],
-    "slug": "esp32-vfd-terminal",
-    "images": [
-      "/media/enclosure_preview_sheet.jpg"
-    ],
-    "cover": "/media/enclosure_preview_sheet.jpg"
-  },
-  {
-    "title": "esp32-thinks：SenseCAP Watcher 变身多模型语音 Muse",
-    "channel": "GITHUB",
-    "author": "raullenchai",
-    "time": "2026-10-12T23:47:40Z",
-    "desc": "一块 ESP32 就能当能说话的桌面语音助手：唤醒词或旋钮触发，STT、聊天、TTS 三个端点随便换脑，边生成边往外说，基于官方 muse-gadget-sdk，263 星。",
-    "url": "https://github.com/raullenchai/esp32-thinks",
-    "tags": [
-      "ESP32",
-      "AI 语音",
-      "语音助手",
-      "Muse"
-    ],
-    "slug": "esp32-thinks",
-    "images": [
-      "/media/ee7031ee-0ad3-4559-ad28-30c26c858a9c.jpg"
-    ],
-    "cover": "/media/ee7031ee-0ad3-4559-ad28-30c26c858a9c.jpg"
-  },
-  {
-    "title": "ESP32-C6 桌宠：Waveshare 触摸 AMOLED 小屏养一只电子宠物",
-    "channel": "GITHUB",
-    "author": "theroadw",
-    "time": "2026-12-27T01:47:49Z",
-    "desc": "给 Waveshare ESP32-C6-Touch-AMOLED-2.16 小屏养只桌宠：32 种眼神表情、七种心情行为，触摸和陀螺仪都有交互，翻面即睡，刷固件就能复刻。",
-    "url": "https://github.com/theroadw/ESP32-C6-PET",
-    "tags": [
-      "ESP32",
-      "桌宠",
-      "AMOLED",
-      "固件"
-    ],
-    "slug": "esp32-c6-pet",
-    "images": [
-      "/media/Eyes.jpg"
-    ],
-    "cover": "/media/Eyes.jpg"
   }
 ]
