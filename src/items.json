@@ -3900,5 +3900,32 @@
       "homepage": null,
       "branch": "main"
     }
+  },
+  {
+    "title": "糖盒掌上电脑 Barkley PC V2：ESP32-S3 赛博甲板，薄荷糖铁盒里塞下 23 键和整套自制系统",
+    "channel": "GITHUB",
+    "author": "STERN-SOLDER",
+    "time": "2026-12-17T21:30:54Z",
+    "desc": "这两天被捷克和英文推友一起翻出来的成品：定制 4 层板 89×54mm 整个塞进 Barkleys 薄荷糖铁盒，ESP32-S3（32MB flash / 16MB PSRAM）带 2.4 寸 TFT、0.96 寸 OLED、23 键、滚轮编码器和 1500mAh 电池。自研 STERN OS：文件管理、终端、ESP-NOW 双机互发消息、浏览器 Wi-Fi 传文件，音乐/看图/视频播放器拷 SD 卡即装，还有实验性 GBA 播放器。docs 附 31 页 PDF 手册（原理图/PCB/装配全有），PCBWay 有硬件工程页可直接打板复刻，Hackster.io 也报过。",
+    "url": "https://github.com/STERN-SOLDER/BARKLEY-PC-V2",
+    "tags": [
+      "赛博甲板",
+      "ESP32-S3",
+      "自制电脑",
+      "掌机",
+      "键盘"
+    ],
+    "slug": "barkley-pc-v2",
+    "summary": "An ESP32-S3 pocket cyberdeck inside a Barkleys mint tin: custom 4-layer 89x54mm board with 32MB flash / 16MB PSRAM, 2.4\" TFT + 0.96\" OLED, 23 keys, rotary encoder and 1500mAh battery, running the author's STERN OS with terminal, ESP-NOW messenger, Wi-Fi file transfer, SD-card apps and an experimental GBA player; 31-page hardware manual and PCBWay project page.",
+    "images": [
+      "/media/barkley-pc-v2/cover.jpg"
+    ],
+    "gh": {
+      "stars": 3,
+      "forks": 0,
+      "language": "C++",
+      "topics": [],
+      "branch": "main"
+    }
   }
 ]
