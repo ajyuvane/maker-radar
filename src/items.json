@@ -4443,5 +4443,42 @@
     "images": [
       "/media/dolphink-cat-reader.jpg"
     ]
+  },
+  {
+    "title": "万圣南瓜灯：159 颗 WS2812B 藏进嘴里一座墓地，天黑自亮、有人路过睁眼",
+    "channel": "GITHUB",
+    "author": "snckwf",
+    "time": "2026-12-27T07:52:08Z",
+    "desc": "ESP8266 + 159 颗 WS2812B 的 3D 打印南瓜：墓碑鬼屋骨架手全在嘴里，光敏天黑自启，PIR 感应触发 15 秒三版动画。",
+    "url": "https://github.com/snckwf/haunted-pumpkin-halloween-ws2812b-esp8266",
+    "tags": [
+      "ESP8266",
+      "WS2812B",
+      "3D 打印",
+      "灯光"
+    ],
+    "slug": "haunted-pumpkin-halloween-ws2812b-esp8266",
+    "summary": "意大利创客博客 emgi.it 的万圣节大作：两块 8×8 板做会眨的眼睛、夜光幽灵和骨架手靠 4 颗 UV LED 充电，壳体 1.6/3.2 mm 变厚度复刻石版画透光，无 WiFi 无 App。仓库带完整 BOM、英/意双语装配与接线 PDF，博客有全程图文。",
+    "images": [
+      "/media/haunted-pumpkin-halloween-ws2812b-esp8266/cover.png"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "topics": [
+        "3d-printing",
+        "arduino",
+        "esp8266",
+        "fastled",
+        "glow-in-the-dark",
+        "halloween",
+        "pumpkin",
+        "uv-led",
+        "ws2812b"
+      ],
+      "homepage": "https://www.emgi.it/2026/08/01/zucca-halloween-stregata-led-esp8266/",
+      "branch": "main"
+    }
   }
 ]
