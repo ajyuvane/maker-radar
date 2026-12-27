@@ -94,21 +94,23 @@
     }
   },
   {
-    "title": "PU 桌面机器人：ESP32-S3 当脑子、micro:bit 当身子，接 Gemini 实时语音",
+    "title": "PU-Robot：给 micro:bit 小机器人背个 3D 打印背包，就能陪你聊天",
     "channel": "GITHUB",
     "author": "NextBuilder",
-    "time": "2026-12-27T06:02:00Z",
-    "desc": "会说话会动会记事的桌面小黑机器人：ESP32-S3 语音大脑+micro:bit V2 身体（喇叭/麦克风/加速度计全用上），语音走 Gemini 4 Live，记忆存本地；3D 打印壳加背部背包夹层藏电子，接线实拍图 4000×3000 清晰到每个焊点，浏览器网页直接刷固件，仓库带装配动画。",
+    "time": "2026-12-27T06:02:58Z",
+    "desc": "给 ELECFREAKS PU Robot 加上语音和记忆，原来的 micro:bit V2 身体一处都不用改。ESP32-S3、麦克风、喇叭和电池全塞进 3D 打印的背包里。接上 Gemini 4 Live 就能实时对话，机器人自己能记住 40 条信息，不用订阅，也不用装手机 App。打开 nextbuilder.github.io/PU-Robot 就能一键刷机，仓库里还有制作指南（Docs/Build-Guide.md）、接线图和装配图。@NextBuilder 于 2026 年 12 月 27 日建仓，GitHub 1★，MIT 开源。",
     "url": "https://github.com/NextBuilder/PU-Robot",
     "tags": [
       "机器人",
       "ESP32-S3",
+      "3D打印",
+      "语音",
+      "桌搭",
       "micro:bit",
-      "Gemini",
-      "语音"
+      "Gemini"
     ],
     "slug": "pu-robot",
-    "summary": "PU is a desk robot with an ESP32-S3 voice brain on a micro:bit V2 body: Gemini 4 Live speech, local memory, 3D-printed shell, browser-based firmware install, real wiring photos.",
+    "summary": "A 3D-printed ESP32-S3 backpack gives an unmodified ELECFREAKS PU Robot live Gemini 4 voice chat and 40 onboard memories. Flash it from a browser without a phone app or subscription.",
     "images": [
       "/media/pu-robot/cover.jpg"
     ],
@@ -117,7 +119,6 @@
       "forks": 0,
       "language": "C++",
       "topics": [],
-      "homepage": "",
       "branch": "main"
     }
   },
@@ -4028,6 +4029,52 @@
         "retro",
         "vfd",
         "waveshare"
+      ],
+      "branch": "main"
+    }
+  },
+  {
+    "title": "CircuitPlan：手机拍张原理图，跟着 3D 面包板一步步接线",
+    "channel": "GITHUB",
+    "author": "boraiks",
+    "time": "2026-12-02T18:56:07Z",
+    "desc": "看得懂原理图，到了面包板上却不知道线该插哪个孔？手机拍张照片传到 CircuitPlan，网页先列出元件让你核对，再用 3D 面包板一步步演示接线，跳线、扁平线都行。最后选好 Arduino、ESP32 等开发板和模块，把板子也摆上去。免费开源，免登录、免安装。@boraiks 在 2026 年 12 月 2 日建仓，12 月 26 日更新，TypeScript 写的，GitHub 432★、40 forks，上过 Hacker News 首页（108 分，帖号 50818495）。今天被 @ziyouzhixu 在 X 上带火了。",
+    "url": "https://github.com/boraiks/circuitplan.com",
+    "tags": [
+      "面包板",
+      "电路",
+      "Arduino",
+      "ESP32",
+      "DIY"
+    ],
+    "slug": "circuitplan",
+    "summary": "CircuitPlan reads a schematic photo, lets you check the parts list and walks you through wiring a 3D breadboard with jumper or flat wires, boards and modules.",
+    "images": [
+      "/media/circuitplan/cover.jpg"
+    ],
+    "gh": {
+      "stars": 432,
+      "forks": 40,
+      "language": "TypeScript",
+      "topics": [
+        "arduino",
+        "breadboard",
+        "circuit",
+        "circuit-diagram",
+        "edtech",
+        "education",
+        "electrical-engineering-student",
+        "electronics",
+        "electronics-education",
+        "esp32",
+        "kicad",
+        "ltspice",
+        "mcp",
+        "pinout",
+        "react",
+        "schematic",
+        "threejs",
+        "typescript"
       ],
       "branch": "main"
     }
