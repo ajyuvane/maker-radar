@@ -2826,5 +2826,174 @@
       "topics": [],
       "homepage": null
     }
+  },
+  {
+    "title": "Motor Test Stand：给 FPV 小电机配个桌面推力台",
+    "channel": "GITHUB",
+    "author": "zhuxiazx-max",
+    "time": "2026-12-27T02:00:51Z",
+    "desc": "给 0802/0803 这类 1S 空心杯电机做的 DIY 推力测试台：ESP32-C3 读 1kg 杆式称重传感器（HX711）测推力、INA226 带 10mΩ 采样电阻测电压电流功率、双向 DShot 直接从 ESC 反向拿转速，固件算 g/W 效率；PC 端一键油门扫掠（10–60% 每档 4 秒）并存档对比曲线，tools/tests 里有 12 月中的实测数据；固件支持网页直刷，docs 里有爆炸图和接线图，换大量程传感器即可测更大电机。",
+    "url": "https://github.com/zhuxiazx-max/motor-test-stand",
+    "tags": [
+      "ESP32",
+      "FPV",
+      "测试仪器",
+      "DIY"
+    ],
+    "slug": "motor-test-stand",
+    "summary": "A DIY thrust stand for tiny FPV motors: ESP32-C3 reads a load cell, INA226 and bidirectional DShot telemetry for thrust, RPM and efficiency.",
+    "images": [
+      "/media/motor-test-stand/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C",
+      "topics": [
+        "dshot",
+        "esp32-c3",
+        "fpv",
+        "thrust-stand"
+      ],
+      "homepage": "https://zhuxiazx-max.github.io/motor-test-stand/"
+    }
+  },
+  {
+    "title": "Pico Phone：两块 Pico 2 W 组一对全双工 WiFi 对讲机",
+    "channel": "GITHUB",
+    "author": "GuillaumeAhhot",
+    "time": "2026-12-27T02:23:30Z",
+    "desc": "Cornell ECE 4760 期末项目：两台树莓派 Pico 2 W（INMP441 I2S 麦克风 + MCP4822 DAC + 小喇叭和按键）自组 WiFi 热点走 UDP，免路由器全双工对讲；core1 跑 256 抽头双滤波 NLMS 声学回声消除，实测对端回声功率降 93.7%（约 12dB），8ms 帧最坏延迟 5.76ms；固件纯 C，仓库附完整项目报告页和 YouTube 演示视频，figures 里有面包板实拍和 AEC 频谱对比。",
+    "url": "https://github.com/GuillaumeAhhot/pico-phone",
+    "tags": [
+      "Pico",
+      "对讲机",
+      "回声消除",
+      "音频"
+    ],
+    "slug": "pico-phone",
+    "summary": "Two Raspberry Pi Pico 2 W speakerphones doing full-duplex UDP audio over a Pico-hosted WiFi network, with a 256-tap dual-filter NLMS acoustic echo canceller.",
+    "images": [
+      "/media/pico-phone/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "topics": [],
+      "homepage": "https://guillaumeahhot.github.io/pico-phone/"
+    }
+  },
+  {
+    "title": "ORCA：五块钱的 ESP32-S3 伪基站探测仪",
+    "channel": "GITHUB",
+    "author": "christopherwoodall",
+    "time": "2026-12-27T02:47:38Z",
+    "desc": "把 EFF Rayhunter 的 IMSI 捕获器检测启发式移植到没有蜂窝基带的 ESP32-S3：利用 WiFi 射频里一条未公开的接收调试通路拿原始 10-bit I/Q，被动监听 LTE B41/B7/B40/B2 下行频段，只收不发；定点数 DSP 做 PSS 相关和 Viterbi，检 SIB6/7 降级、SIB1 残缺、PCI/TAC/PLMN 突变等 rogue-tower 特征，局域网网页仪表盘实时报警；Rust no_std 固件已真机验证，orca 是虎鲸——虎鲸是海豹的天敌（stingray 指伪基站）。",
+    "url": "https://github.com/christopherwoodall/orca",
+    "tags": [
+      "ESP32",
+      "信息安全",
+      "射频",
+      "隐私"
+    ],
+    "slug": "orca",
+    "summary": "A passive cell-site simulator (IMSI-catcher) detector on a $5 ESP32-S3, porting EFF Rayhunter heuristics onto a receive-only SDR built from the WiFi radio's debug path.",
+    "images": [
+      "/media/orca/cover.png"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Rust",
+      "topics": [
+        "cellular-security",
+        "embedded",
+        "esp32",
+        "esp32-s3",
+        "imsi-catcher",
+        "lte",
+        "rayhunter",
+        "rust",
+        "sdr",
+        "stingray-detector"
+      ],
+      "homepage": null
+    }
+  },
+  {
+    "title": "VA-11 Hall-A 灯板：酒吧通行证做成双面沉金 PCB 艺术卡",
+    "channel": "GITHUB",
+    "author": "Ibn5100suzuha",
+    "time": "2026-12-27T02:37:14Z",
+    "desc": "赛博朋克酒保游戏《VA-11 Hall-A》主题的双面 PCB 艺术卡：正面是吧台边的调酒师 Jill，背面是 Moonblast 酒配方和下班后的小公寓场景；黑色阻焊当夜色、白色丝印勾人物陈设、铜面开窗沉金出金色，纯装饰板无需焊接供电；嘉立创 EDA 专业版工程和 Gerber ZIP 全套开源，导出下单即可复刻（图为 Gerber 回渲，作者尚未实物打样）。",
+    "url": "https://github.com/Ibn5100suzuha/VA11-Hall-A-PCB",
+    "tags": [
+      "PCB",
+      "艺术卡",
+      "沉金",
+      "嘉立创"
+    ],
+    "slug": "va11-hall-a-pcb",
+    "summary": "A double-sided ENIG PCB art card themed on VA-11 Hall-A: Jill at the bar on the front, her apartment on the back, with full JLCEDA project and Gerbers for direct fabrication.",
+    "images": [
+      "/media/va11-hall-a-pcb/cover.png"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": [],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": null,
+      "topics": [],
+      "homepage": null
+    }
+  },
+  {
+    "title": "脱·拉兹派 e-finder：ESP32-P4 版天文电子取景器",
+    "channel": "BLOG",
+    "author": "hamasan_telesco",
+    "time": "2026-12-27T02:34:00Z",
+    "desc": "树莓派价格高腾买不下手，天文博主把自制的 cedar 电子取景器（望远镜寻星用，配 plate solving）搬到 ESP32-P4 上：嵌入式开发板阿里速卖通约 3000 日元，尺寸、功耗、价格都只要树莓派一半，启动 4 秒；博客记录了移植过程和实机照片，是给被拉兹派价格劝退的天文器材党的替代路线。",
+    "url": "https://25inch-dobsonian.blogspot.com/2026/12/e-finder.html",
+    "tags": [
+      "ESP32-P4",
+      "天文",
+      "DIY",
+      "替代方案"
+    ],
+    "slug": "e-finder-esp32-p4",
+    "summary": "An astronomy e-finder rebuilt on an ESP32-P4 board: half the size, power and price of a Raspberry Pi, booting in 4 seconds, for plate-solving telescope finding.",
+    "images": [
+      "/media/e-finder-esp32-p4/cover.jpg"
+    ],
+    "stats": {
+      "views": null,
+      "comments": null
+    },
+    "meta": null,
+    "siteTags": []
   }
 ]
