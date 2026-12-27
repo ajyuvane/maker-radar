@@ -4078,5 +4078,40 @@
       ],
       "branch": "main"
     }
+  },
+  {
+    "title": "ESP32-DAP：一块 ESP32-S3 变身无线调试探针，USB 和 Wi-Fi 双路给 STM32 烧录调试",
+    "channel": "GITHUB",
+    "author": "makabaka2240",
+    "time": "2026-12-27T12:45:05Z",
+    "desc": "把 ESP32-S3（16MB flash + Octal PSRAM）刷成 CMSIS-DAP 探针：原生 USB 同时出 DAP HID 和 CDC 串口，启用 Wi-Fi 后走 EDAP 协议无线下载、RFC2217 无线串口；给外部 MCU 接 SWD 最少只要 SWCLK/SWDIO/GND 三根线，带串口回环自检和 TESTING.md 验证记录；配套 PC-DAP 上位机做图形化烧录、校验和串口波形。Apache-2.0，今天 12:45Z 建仓，Releases 已挂 v0.1.0 测试包。",
+    "url": "https://github.com/makabaka2240/ESP32-DAP",
+    "tags": [
+      "ESP32-S3",
+      "CMSIS-DAP",
+      "调试器",
+      "SWD",
+      "嵌入式"
+    ],
+    "slug": "esp32-dap",
+    "summary": "Turn an ESP32-S3 into a CMSIS-DAP debug probe: USB HID + CDC serial out of the box, wireless flashing over EDAP and RFC2217 serial over Wi-Fi, three-wire SWD hookup, full guide, self-test loop and a PC-DAP host app. Apache-2.0, v0.1.0 test release out.",
+    "images": [
+      "/media/esp32-dap/cover.jpg"
+    ],
+    "gh": {
+      "stars": 1,
+      "forks": 0,
+      "language": "C",
+      "topics": [
+        "cmsis-dap",
+        "debug-probe",
+        "esp-idf",
+        "esp32",
+        "esp32s3",
+        "openocd"
+      ],
+      "homepage": "",
+      "branch": "main"
+    }
   }
 ]
