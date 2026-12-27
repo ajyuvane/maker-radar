@@ -4113,5 +4113,77 @@
       "homepage": "",
       "branch": "main"
     }
+  },
+  {
+    "title": "MiaooAim · 喵哎",
+    "channel": "GITHUB",
+    "author": "666miaomiao",
+    "time": "2026-12-27T14:10:00Z",
+    "desc": "ESP32-S3 搭配 4.2 寸墨水屏，桌面相框也能当时钟和计划板。用手机打开设备自带的中文网页，就能裁剪照片、手绘备忘、安排日程。支持 9 种 4.2 寸屏，固件 v2.4.4 可直接下载，硬件文件见 https://oshwhub.com/team_voosogmo/project_fxbcjhaa",
+    "url": "https://github.com/666miaomiao/MiaooAim",
+    "tags": [
+      "esp32",
+      "墨水屏",
+      "相框"
+    ],
+    "slug": "miaooaim",
+    "cover": "/media/miaooaim.jpg",
+    "images": [
+      "/media/miaooaim.jpg"
+    ]
+  },
+  {
+    "title": "Sylkron",
+    "channel": "GITHUB",
+    "author": "reynsys",
+    "time": "2026-12-27T14:13:00Z",
+    "desc": "为 Waveshare ESP32-S3-Touch-AMOLED-2.06 开发的科幻 HUD 风智能手表固件，支持天气、计步和闹钟。通过 Gadgetbridge 接收安卓消息和来电提醒，还能控制音乐播放，无需账号或云服务。浏览器打开 https://reynsys.github.io/Sylkron/ 即可预览表盘。",
+    "url": "https://github.com/reynsys/Sylkron",
+    "tags": [
+      "esp32",
+      "智能手表",
+      "固件"
+    ],
+    "slug": "sylkron",
+    "cover": "/media/sylkron.png",
+    "images": [
+      "/media/sylkron.png"
+    ]
+  },
+  {
+    "title": "Pico Synthesizer",
+    "channel": "GITHUB",
+    "author": "ice458",
+    "time": "2026-12-27T10:37:00Z",
+    "desc": "树莓派 Pico 2 上的 GM/GS 多音色合成器，所有音色都实时合成，不用采样，双核并发最高支持 256 音复音。README 介绍了如何用 GPIO0/1/2 连接 PT8211 DAC，以及如何超频到 380 MHz，YouTube 上有实机录音演示。",
+    "url": "https://github.com/ice458/pico_synthesizer",
+    "tags": [
+      "树莓派",
+      "pico",
+      "音频"
+    ],
+    "slug": "pico-synth",
+    "cover": "/media/pico-synth.png",
+    "images": [
+      "/media/pico-synth.png"
+    ]
+  },
+  {
+    "title": "CTBOT",
+    "channel": "GITHUB",
+    "author": "memi394",
+    "time": "2026-12-27T13:44:00Z",
+    "desc": "ROS 2 自主移动机器人，ESP32 通过 micro-ROS 控制电机，树莓派 4 运行 SLAM 和 Nav2。搭载 RPLIDAR C1 激光雷达，使用 BTS7960 驱动 JGB37-520 编码器电机。提供 BOM、接线图、上电检查清单和 CAD 文档，采用 Apache 2.0 许可。",
+    "url": "https://github.com/memi394/ctbot-open",
+    "tags": [
+      "树莓派",
+      "机器人",
+      "ros2"
+    ],
+    "slug": "ctbot",
+    "cover": "/media/ctbot.png",
+    "images": [
+      "/media/ctbot.png"
+    ]
   }
 ]
