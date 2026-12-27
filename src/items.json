@@ -1,5 +1,119 @@
 [
   {
+    "title": "粟粒级日语 TTS：声的模型只有 2KB，ESP32-S3 单芯片开口说话",
+    "channel": "GITHUB",
+    "author": "kyoro353",
+    "time": "2026-12-27T19:02:12Z",
+    "desc": "把 sizumita 的超小日语 TTS「awa-tts」移植到 ESP32-S3/P4：声的模型仅 2016 字节，汉字读音表 5619 字节，最小配置 flash 39KB / RAM 27KB，不要 PSRAM；汉字假名混排整句直接念，31ms 出第一声，实时 6.25 倍。I2S 直推 MAX98357A 小功放，Arduino 和 ESP-IDF 双接口，仓库带基准测试、架构文档和移植记录；是继 kome-tts（自由长文朗读档）之后又缩一号的姐妹仓。",
+    "url": "https://github.com/kyoro/awa-tts-esp32",
+    "tags": [
+      "TTS",
+      "语音合成",
+      "ESP32-S3",
+      "ESP32-P4",
+      "日语"
+    ],
+    "slug": "awa-tts-esp32",
+    "summary": "C++ port of awa-tts: 2KB voice model, 39KB flash / 27KB RAM, no PSRAM, kanji-kana input, 31ms first audio at 6.25x realtime, I2S out, Arduino & ESP-IDF support.",
+    "images": [
+      "/media/awa-tts-esp32/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "topics": [
+        "arduino",
+        "esp-idf",
+        "esp32",
+        "esp32-p4",
+        "esp32-s3",
+        "japanese",
+        "speech-synthesis",
+        "text-to-speech",
+        "tts"
+      ],
+      "homepage": null,
+      "branch": "main"
+    }
+  },
+  {
+    "title": "ShapoGFX：ESP32 没有 GPU 也能跑 3D，扫描线渲染器 320×240 约 20 帧",
+    "channel": "GITHUB",
+    "author": "shapoco",
+    "time": "2026-12-27T19:30:00Z",
+    "desc": "嵌入式 2D/3D 图形库：软件渲染器按扫描线跨度做片元着色（不是逐像素），320×240 屏上跑出约 20 FPS 的雪山/城市/水族箱 demo，全程零动态内存分配（应用启动时交一块 arena）；2D 支持仿射变换、DragonBones/SVG 骨骼动画、LVGL 字体，3D 支持透视校正纹理映射、Metaballs、环境映射和自定义 shader，光栅化和 DMA 流水线衔接不需要大缓冲。今天刚发 Arduino 库 sgfx-arduino，另有 WASM/PC/M5Stack demo 仓和在线文档，136 星。",
+    "url": "https://github.com/shapoco/shapo-gfx",
+    "tags": [
+      "图形库",
+      "3D渲染",
+      "ESP32",
+      "M5Stack",
+      "嵌入式"
+    ],
+    "slug": "shapo-gfx",
+    "summary": "Embedded 2D/3D graphics library: scanline-span fragment shading runs textured 3D at ~20 FPS on 320x240, zero dynamic allocation, DMA-pipelined stream rendering; Arduino lib released today.",
+    "images": [
+      "/media/shapo-gfx/cover.jpg"
+    ],
+    "gh": {
+      "stars": 136,
+      "forks": 3,
+      "language": "C++",
+      "topics": [],
+      "homepage": null,
+      "branch": "main"
+    }
+  },
+  {
+    "title": "RuView：两个 ESP32-S3 变穿墙传感器，Wi-Fi 信号测呼吸心率人在不在",
+    "channel": "GITHUB",
+    "author": "ruvnet",
+    "time": "2026-12-27T19:34:17Z",
+    "desc": "Wi-Fi CSI 人体感知全家桶，GitHub 11 万星：ESP32-S3 固件逐子载波抓 I/Q，UDP 推给主机端 Rust 管线，出在座检测、呼吸（0.1-0.5Hz 带通）、心率（0.8-2Hz，实验性）、跌倒阈值判断，还支持 HTTP 热插 WASM 感知模块；一个 --mqtt 参数并入 Home Assistant（每节点 21 个实体 + 3 套蓝图），也能作为 Matter 桥进 Apple/Google/Alexa。固件 MIT/Apache-2.0，README 对实验性指标交代得很老实（要拿参照物标定、不是医疗设备）。$7 一块的开发板就能当感知节点。",
+    "url": "https://github.com/ruvnet/RuView",
+    "tags": [
+      "ESP32-S3",
+      "WiFi-CSI",
+      "人体感知",
+      "Home-Assistant",
+      "传感器"
+    ],
+    "slug": "ruview",
+    "summary": "WiFi CSI sensing platform: ESP32-S3 firmware streams subcarrier I/Q for presence, breathing, heart-rate and fall detection, MQTT/Matter into Home Assistant, MIT/Apache-2.0.",
+    "images": [
+      "/media/ruview/cover.jpg"
+    ],
+    "gh": {
+      "stars": 110577,
+      "forks": 14232,
+      "language": "Rust",
+      "topics": [
+        "claude",
+        "claude-code",
+        "esp32",
+        "firmware",
+        "home-assistant",
+        "home-automation",
+        "iot",
+        "mcp",
+        "monitoring",
+        "networking",
+        "pose-estimation",
+        "react",
+        "rf",
+        "self-learning",
+        "spatial-intelligence",
+        "typescript",
+        "webassembly",
+        "wifi",
+        "wifi-security"
+      ],
+      "homepage": null,
+      "branch": "main"
+    }
+  },
+  {
     "title": "DaaCoo：ESP32-S3 跑实时语音 AI，100+ 模型随便换，$3 板子就能开口说话",
     "channel": "GITHUB",
     "author": "deepopen-com",
