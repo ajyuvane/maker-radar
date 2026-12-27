@@ -4338,5 +4338,89 @@
     "images": [
       "/media/pocket-wave.png"
     ]
+  },
+  {
+    "title": "Patternflow：四颗旋钮玩转 8192 点光阵，开源 LED 合成器人人可焊",
+    "channel": "GITHUB",
+    "author": "engmung",
+    "time": "2026-12-27T16:32:15Z",
+    "desc": "开源 LED 合成器（MIT + CC BY-SA）：四颗实体旋钮实时改变 8192 点 LED 光阵的图案，每一帧都在设备上现算、不回放任何素材；图案本身是个小文件，在哪台做的哪台都能播。官网有可旋转的 3D 交互教程（英/韩双语）带逐步搭建指引，裸件自焊约 $100–200，也上 Crowd Supply 卖成品件；首尔媒体艺术家 SeungHun Lee 发起，Ins 实拍播放破 50 万。",
+    "url": "https://github.com/engmung/Patternflow",
+    "tags": [
+      "ESP32",
+      "LED",
+      "合成器",
+      "开源硬件"
+    ],
+    "slug": "patternflow",
+    "summary": "An open-source LED synthesizer (MIT + CC BY-SA): four knobs reshape an 8,192-point light matrix in real time, every frame computed on-device; patterns are tiny files that play identically on any unit. A 3D interactive guide (EN/KO) walks a US$100-200 scratch build, with assembled units on Crowd Supply. Started by Seoul media artist SeungHun Lee.",
+    "cover_ext": "jpg",
+    "cover": "/media/patternflow.jpg",
+    "images": [
+      "/media/patternflow.jpg"
+    ]
+  },
+  {
+    "title": "Spectrum One：OSHWA 认证的 ESP32 WiFi 频谱监视器，连说明书都是一本书",
+    "channel": "GITLAB",
+    "author": "currenari",
+    "time": "2026-12-27T16:25:11Z",
+    "desc": "把 2.4GHz WiFi 扫描做成看得见的仪表：ESP32 反复扫描周边活动，把包密度和 RSSI 转成 16×2 LCD 读数与 10 段 LED 光柱。仓库按产品标准打包：完整工程手册 PDF（电路理论/原理图/BOM/烧录校准）、KiCad 原理图与 PCB、Gerber、ESP-IDF 固件源码加一键烧录参考固件，并通过 OSHWA 开源硬件认证（UK000086），MIT + CERN-OHL-S + CC BY 三许可证。",
+    "url": "https://gitlab.com/currenari/spectrum-one",
+    "tags": [
+      "ESP32",
+      "OSHWA",
+      "PCB",
+      "WiFi工具"
+    ],
+    "slug": "spectrum-one",
+    "summary": "An ESP32 WiFi activity monitor that turns repeated 2.4 GHz scans into a 16x2 LCD readout and a 10-segment LED bar. Packaged like a product: a complete build-book PDF, KiCad schematics/PCB/Gerbers/BOM, ESP-IDF firmware plus one-click binaries, OSHWA-certified (UK000086) under MIT, CERN-OHL-S and CC BY.",
+    "cover_ext": "jpg",
+    "cover": "/media/spectrum-one.jpg",
+    "images": [
+      "/media/spectrum-one.jpg"
+    ]
+  },
+  {
+    "title": "SegmentCrew：CYD 触摸屏上的像素小人施工队，每分钟爬梯子把时间搭出来",
+    "channel": "GITHUB",
+    "author": "pcupit",
+    "time": "2026-12-27T09:50:01Z",
+    "desc": "跑在 ESP32-2432S028（CYD）4MB 双 USB 板 + ILI9341 屏上的动画时钟：一群像素小人爬梯子、传递发光条，每分钟把时钟重新\"搭\"出来。MIT 协议，Linux 下一条 deploy.sh 完成构建烧录，手机扫码走 Espressif BLE Provisioning 安全配网，NTP 对时（悉尼时区含夏令时），配网会话密钥走 QR 私有下发。",
+    "url": "https://github.com/pcupit/SegmentCrew",
+    "tags": [
+      "ESP32",
+      "CYD",
+      "时钟",
+      "动画"
+    ],
+    "slug": "segment-crew",
+    "summary": "An animated clock for the 4MB ESP32-2432S028 CYD with an ILI9341 panel: a crew of pixel workers climbs ladders and passes glowing bars to rebuild the time every minute. MIT-licensed, one-command Linux deploy via PlatformIO, QR-based BLE provisioning through Espressif Security 1, NTP time in Sydney TZ with DST.",
+    "cover_ext": "jpg",
+    "cover": "/media/segment-crew.jpg",
+    "images": [
+      "/media/segment-crew.jpg"
+    ]
+  },
+  {
+    "title": "一盆晴雨 PlantLab：STM32F429 上养一盆会看天气、会被摇醒的像素植物",
+    "channel": "GITHUB",
+    "author": "zhouyuankui",
+    "time": "2026-12-27T10:09:14Z",
+    "desc": "正点原子阿波罗 STM32F429 综合实验（v3.2）：DHT11 温湿度决定像素植物生长还是萎蔫，手靠近\"浇水\"、摇动底板抖落叶子，红外/按键/触摸加 MPU9250 加速度手势交互，RGB LCD 与 OLED 双屏可切换，接网线后浏览器直接照看同一盆植物（网页控制台上板运行），EEPROM 存档；README 带系统结构图、接线与操作、编译烧录和代码导览，中文文档齐全。",
+    "url": "https://github.com/zhouyuankui/PlantLab-STM32F429",
+    "tags": [
+      "STM32",
+      "传感器",
+      "电子盆栽",
+      "网页控制台"
+    ],
+    "slug": "plantlab",
+    "summary": "A pixel plant you keep alive on an ALIENTEK Apollo STM32F429 board (v3.2): DHT11 temperature/humidity decides growth, proximity gestures water it, shaking the board shakes leaves off, with IR/button/touch and MPU9250 motion input, switchable RGB LCD/OLED displays and an on-board web console over Ethernet, EEPROM saves and a complete Chinese build guide.",
+    "cover_ext": "jpg",
+    "cover": "/media/plantlab.jpg",
+    "images": [
+      "/media/plantlab.jpg"
+    ]
   }
 ]
