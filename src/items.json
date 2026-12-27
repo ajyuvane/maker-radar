@@ -1,5 +1,98 @@
 [
   {
+    "title": "IoT Radar：舵机扫场加毫米波，ESP32-S3 和树莓派联手看家",
+    "channel": "GITHUB",
+    "author": "rhdmsrb",
+    "time": "2026-12-26T20:14:10Z",
+    "desc": "USC EE 250 期末作品（Danny Ko 和 Nathan Ngo）：ESP32-S3 带着舵机扫 HC-SR04 超声波，另挂一颗 LD2410C 毫米波传感器，数据走 MQTT 交给树莓派 4——先学一遍空房间的基线，中值滤波去毛刺，再用卡尔曼滤波跟目标，发现新东西就点亮警报。README 写得很认真，docs/demo.gif 是真实机扫描录像。",
+    "url": "https://github.com/rhdmsrb/iot-radar",
+    "tags": [
+      "ESP32-S3",
+      "树莓派",
+      "毫米波",
+      "MQTT"
+    ],
+    "slug": "iot-radar",
+    "summary": "ESP32-S3 sweeps an HC-SR04 and an LD2410C mmWave sensor on a servo; a Pi 4 brokers MQTT, learns the empty room, Kalman-tracks intruders and fires the alarm.",
+    "images": [
+      "/media/iot-radar/cover.jpg"
+    ]
+  },
+  {
+    "title": "ESP32-C5 不外挂射频芯片，内置 radio 直接发 PAL 模拟视频",
+    "channel": "GITHUB",
+    "author": "RomanLut",
+    "time": "2026-12-26T16:11:53Z",
+    "desc": "概念验证狠活：不给 ESP32-C5 外挂任何射频芯片，直接用它内置 2.4G radio 的测试模式，手写汇编按每样本 6 周期算 I/Q，把 OV5640 的彩色画面以 PAL 制式发出去，FPV 眼镜直接收看，还带 OSD 原型。作者自嘲\"没有实用价值、不再继续开发\"，但 384KB RAM 怎么塞下双缓冲和相位查表的每个细节都写得极细。",
+    "url": "https://github.com/RomanLut/hx-esp32c5cam-analog-vtx",
+    "tags": [
+      "ESP32-C5",
+      "FPV",
+      "模拟视频",
+      "OV5640"
+    ],
+    "slug": "esp32c5-analog-vtx",
+    "summary": "ESP32-C5's internal radio transmits PAL video from an OV5640 — hand-written I/Q assembly, double-buffered sample banks, received directly on FPV goggles. A deeply documented proof of concept.",
+    "images": [
+      "/media/esp32c5-analog-vtx/cover.jpg"
+    ]
+  },
+  {
+    "title": "三百日元的手机副屏改天气站：ESP32-S3 走 USB OTG 直出画面，不用手机不用电脑",
+    "channel": "BLOG",
+    "author": "touchlab",
+    "time": "2026-12-26T12:29:22Z",
+    "desc": "touchlab.jp 系列第 6 回：3COINS 卖的智能手机小副屏，这回彻底甩开手机——ESP32-S3 的 USB OTG 直接把天气画面推给屏幕，显示明日天气、气温、逐时预报和降水概率，插根 USB 线就独立运行。日文原文步骤完整。",
+    "url": "https://touchlab.jp/2026/12/3coins-sub-monitor-weather/",
+    "tags": [
+      "ESP32-S3",
+      "3COINS",
+      "副屏",
+      "DIY"
+    ],
+    "slug": "3coins-sub-monitor-weather",
+    "summary": "A 3COINS phone sub-monitor driven purely by an ESP32-S3 over USB OTG: a standalone weather display with forecast and precipitation, no phone or PC needed.",
+    "images": [
+      "/media/3coins-sub-monitor-weather/cover.jpg"
+    ]
+  },
+  {
+    "title": "Snap32：ESP32-CAM 口袋相机，带取景小屏，拍完 Wi-Fi 直连看图",
+    "channel": "GITHUB",
+    "author": "omerfarukkocaoglu",
+    "time": "2026-12-26T09:56:15Z",
+    "desc": "口袋尺寸的 ESP32-CAM 数码相机：小 LCD 实时取景，快门键拍照存 microSD，三种预览配置，拍完 Wi-Fi 直连用手机看图，USB-C 供电。3D 打印外壳全套放出，README 十张实拍图从整机拍到内部结构。",
+    "url": "https://github.com/omerfarukkocaoglu/Snap32",
+    "tags": [
+      "ESP32-CAM",
+      "相机",
+      "3D 打印"
+    ],
+    "slug": "snap32",
+    "summary": "A pocket-sized ESP32-CAM camera with live LCD viewfinder, three preview profiles, wireless photo access and a 3D-printed enclosure — ten real photos in the README.",
+    "images": [
+      "/media/snap32/cover.jpg"
+    ]
+  },
+  {
+    "title": "电子烟板改口袋节拍器：屏、电池、USB-C 全复用，重刷一颗 PUYA 芯片",
+    "channel": "GITHUB",
+    "author": "fernangus",
+    "time": "2026-12-25T01:09:12Z",
+    "desc": "拆一支电子烟（MRG009-Y54-V1.3 板，PUYA C616EE15 芯片），屏幕、电池、USB-C 充电全保留，给芯片重刷固件变成口袋节拍器：旋转编码器调 BPM，蜂鸣器打拍。Hackaday 今天报道了它，README 西英双语，带板子正反面拆解照片和运行视频。",
+    "url": "https://github.com/fernangus/metronomo-vaper",
+    "tags": [
+      "电子烟改造",
+      "节拍器",
+      "硬件重刷"
+    ],
+    "slug": "metronomo-vaper",
+    "summary": "A vape's MRG009 board (PUYA C616EE15) reborn as a pocket metronome — keeps the display, battery and USB-C charging; encoder sets tempo, buzzer keeps the beat. Featured by Hackaday.",
+    "images": [
+      "/media/metronomo-vaper/cover.jpg"
+    ]
+  },
+  {
     "title": "Proteus：手机大小的随身树莓派 5，AR 眼镜当屏幕",
     "channel": "GITHUB",
     "author": "keenanhabeeb",
