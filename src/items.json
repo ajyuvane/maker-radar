@@ -4422,5 +4422,26 @@
     "images": [
       "/media/plantlab.jpg"
     ]
+  },
+  {
+    "title": "小猫背词机：给 Waveshare 3.97 寸墨水屏阅读器换上猫咪首页，拨轮离线背单词",
+    "channel": "GITHUB",
+    "author": "Chloema66",
+    "time": "2026-12-27T11:59:24Z",
+    "desc": "基于 Dev-dolphink/dolphink-esp32（xiaozhi-esp32 二开的商品固件）的非官方社区改版，跑在 Waveshare ESP32-S3-ePaper-3.97 竖屏 Reader 上：文字入口换成小猫图标首页，拨轮上下选择、按下进入；新增「每日单词」离线背词——正面藏答案，翻面分段显示翻译/搭配/例句，顶部统计剩余、会与不会，词卡用 TSV 自制。作者已在实机验证，v0.1.0-beta.2 走 GitHub Releases 刷 ZIP/bin，README 附安装指南与常见问题。",
+    "url": "https://github.com/Chloema66/Dolphink-Cat-Reader-Community",
+    "tags": [
+      "ESP32",
+      "电子墨水屏",
+      "固件",
+      "背单词"
+    ],
+    "slug": "dolphink-cat-reader",
+    "summary": "An unofficial community fork of the Dolphink ESP32 firmware (itself a xiaozhi-esp32-based product firmware) for the Waveshare ESP32-S3-ePaper-3.97 portrait reader: cat-icon home screen with wheel navigation, plus an offline daily-vocabulary flashcard mode with flip cards, segmented translations, progress stats and TSV decks. Hardware-verified by the author; install via the v0.1.0-beta.2 release ZIP/bin.",
+    "cover_ext": "jpg",
+    "cover": "/media/dolphink-cat-reader.jpg",
+    "images": [
+      "/media/dolphink-cat-reader.jpg"
+    ]
   }
 ]
