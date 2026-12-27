@@ -1,5 +1,329 @@
 [
   {
+    "title": "乐高搭的 3D 扫描转台：ESP32+MicroPython 双轴转，BLE 遥控手机快门连拍出 3D 模型",
+    "channel": "GITHUB",
+    "author": "GoHoHa",
+    "time": "2026-12-09T23:09:00Z",
+    "desc": "照 OpenScan 思路用乐高积木搭光度测量转台：ESP32-WROOM 跑 MicroPython 控旋转+俯仰双轴，同时当 BLE-HID 相机快门（模拟音量上键）触发安卓手机连拍，照片丢 OpenScan Cloud 或 Meshroom 就能出 3D 模型；44★ 今天 X 热传，仓库带实物照和电路图，乐高零件照着拼就行。",
+    "url": "https://github.com/GoHoHa/OpenScan-Bricked",
+    "tags": [
+      "3D扫描",
+      "乐高",
+      "ESP32",
+      "MicroPython",
+      "光度测量"
+    ],
+    "slug": "openscan-bricked",
+    "summary": "A DIY photogrammetry turntable built from LEGO and an ESP32-WROOM running MicroPython: dual-axis rotation plus a BLE-HID camera shutter, photos go to Meshroom or OpenScan Cloud for 3D models.",
+    "images": [
+      "/media/openscan-bricked/cover.jpg"
+    ],
+    "gh": {
+      "stars": 44,
+      "forks": 2,
+      "language": "Python",
+      "topics": [],
+      "homepage": null,
+      "branch": "main"
+    }
+  },
+  {
+    "title": "PU 桌面机器人：ESP32-S3 当脑子、micro:bit 当身子，接 Gemini 实时语音",
+    "channel": "GITHUB",
+    "author": "NextBuilder",
+    "time": "2026-12-27T06:02:00Z",
+    "desc": "会说话会动会记事的桌面小黑机器人：ESP32-S3 语音大脑+micro:bit V2 身体（喇叭/麦克风/加速度计全用上），语音走 Gemini 4 Live，记忆存本地；3D 打印壳加背部背包夹层藏电子，接线实拍图 4000×3000 清晰到每个焊点，浏览器网页直接刷固件，仓库带装配动画。",
+    "url": "https://github.com/NextBuilder/PU-Robot",
+    "tags": [
+      "机器人",
+      "ESP32-S3",
+      "micro:bit",
+      "Gemini",
+      "语音"
+    ],
+    "slug": "pu-robot",
+    "summary": "PU is a desk robot with an ESP32-S3 voice brain on a micro:bit V2 body: Gemini 4 Live speech, local memory, 3D-printed shell, browser-based firmware install, real wiring photos.",
+    "images": [
+      "/media/pu-robot/cover.jpg"
+    ],
+    "gh": {
+      "stars": 1,
+      "forks": 0,
+      "language": "C++",
+      "topics": [],
+      "homepage": "",
+      "branch": "main"
+    }
+  },
+  {
+    "title": "Pi Zero 2 W 改显微镜相机：手机开网页就能对焦拍照，海绵纹路数得清",
+    "channel": "GITHUB",
+    "author": "Colorado-State-University-Stasevich-Lab",
+    "time": "2026-12-27T04:04:00Z",
+    "desc": "实验室自用小改装：Pi Zero 2 W 接显微镜，局域网里任何手机/电脑开网页实时取景、对焦、拍全分辨率照片；电池或电源两用、上电自启，README 那张海绵实拍连 11-20µm 的棕色细线都看得清，还附同倍率标尺照片做放大标定。",
+    "url": "https://github.com/Colorado-State-University-Stasevich-Lab/pi-microscope-camera",
+    "tags": [
+      "树莓派",
+      "Pi Zero 2 W",
+      "显微镜",
+      "相机",
+      "Web 控制"
+    ],
+    "slug": "pi-microscope-camera",
+    "summary": "A web-controlled microscope camera on a Raspberry Pi Zero 2 W: live view, focus and full-res capture from any phone on Wi-Fi, real sponge photos with a ruler photo for scale calibration.",
+    "images": [
+      "/media/pi-microscope-camera/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Shell",
+      "topics": [],
+      "homepage": null,
+      "branch": "main"
+    }
+  },
+  {
+    "title": "reTerminal Sticky 社区固件：墨水屏小贴片变仪表盘，四阶灰度+配网门户",
+    "channel": "GITHUB",
+    "author": "WangZhiYao",
+    "time": "2026-12-27T07:16:00Z",
+    "desc": "给 Seeed reTerminal Sticky（ESP32-S3 墨水屏小贴片）写的独立社区固件：横竖两套 DASHBOARD 版式（800×480 / 480×800）、WiFi+时间配网门户、四阶灰度抖动；甩开原厂固件自己玩墨水屏 UI 的，可以直接照它起步。",
+    "url": "https://github.com/WangZhiYao/inkstick",
+    "tags": [
+      "墨水屏",
+      "ESP32-S3",
+      "Seeed",
+      "仪表盘",
+      "固件"
+    ],
+    "slug": "inkstick",
+    "summary": "Independent community firmware for the Seeed reTerminal Sticky (ESP32-S3 e-ink): landscape/portrait dashboards, Wi-Fi and time provisioning portal, 4-level grayscale dithering.",
+    "images": [
+      "/media/inkstick/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "topics": [
+        "e-paper",
+        "embedded",
+        "esp-idf",
+        "esp32-s3",
+        "firmware",
+        "inkstick",
+        "reterminal-sticky",
+        "seeed-studio"
+      ],
+      "homepage": null,
+      "branch": "master"
+    }
+  },
+  {
+    "title": "圆屏弹珠台：1.75 寸 AMOLED 跑完整街机弹珠+物理游乐场",
+    "channel": "GITHUB",
+    "author": "keylimesoda",
+    "time": "2026-12-27T07:11:00Z",
+    "desc": "微雪 ESP32-S3-Touch-AMOLED-1.75C（466×466 圆屏）上的全尺寸滚动弹珠台：CST9217 双指触摸、QMI8658 六轴摇台碰撞（物理倾斜真的带动弹珠）、ES8311+ES7210 音效，ESP-IDF v5.5 写的；同屏还能切物理游乐场随便玩小球，preview.gif 可见滚动轨迹。",
+    "url": "https://github.com/keylimesoda/clockwork-theatre-esp32s3",
+    "tags": [
+      "ESP32-S3",
+      "AMOLED",
+      "弹珠",
+      "游戏",
+      "ESP-IDF"
+    ],
+    "slug": "clockwork-theatre",
+    "summary": "A full scrolling arcade pinball and physics playground for the Waveshare ESP32-S3-Touch-AMOLED-1.75C round display: dual-touch, IMU nudge and tilt, ES8311 audio, ESP-IDF v5.5.",
+    "images": [
+      "/media/clockwork-theatre/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C",
+      "topics": [
+        "amoled",
+        "arcade-pinball",
+        "co5300",
+        "cst9217",
+        "embedded-game",
+        "es7210",
+        "es8311",
+        "esp-idf",
+        "esp32-s3",
+        "esp32s3",
+        "pinball",
+        "qmi8658",
+        "waveshare",
+        "waveshare-esp32-s3-touch-amoled-1-75"
+      ],
+      "homepage": null,
+      "branch": "main"
+    }
+  },
+  {
+    "title": "480×480 圆屏打斗地主：单机三人局，还会喊「叫地主」「王炸」",
+    "channel": "GITHUB",
+    "author": "123RDST",
+    "time": "2026-12-27T06:56:00Z",
+    "desc": "微雪 ESP32-S3-Touch-AMOLED-2.16 上的单机斗地主：你 vs 右家 vs 左家完整规则（叫地主/提示/不出/炸弹王炸翻倍/春天/积分结算），点牌选中抬起带金边、连续点提示切换候选，ES8311 放 BGM 加合成音效还有中文喊话；preview 图全套，圆屏牌桌排版值得抄。",
+    "url": "https://github.com/123RDST/poker-esp32",
+    "tags": [
+      "ESP32-S3",
+      "斗地主",
+      "AMOLED",
+      "游戏",
+      "固件"
+    ],
+    "slug": "poker-esp32",
+    "summary": "Offline three-player Dou Dizhu on a Waveshare ESP32-S3 Touch AMOLED 2.16: full bidding and doubling rules, tap-to-select cards, ES8311 BGM and synthesized Chinese voice calls.",
+    "images": [
+      "/media/poker-esp32/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "topics": [],
+      "homepage": "",
+      "branch": "main"
+    }
+  },
+  {
+    "title": "STM32 指夹血氧终端：基线+三级报警+W25Q64 断网续传，还有上位机",
+    "channel": "GITHUB",
+    "author": "yaoyanhang",
+    "time": "2026-12-27T05:45:00Z",
+    "desc": "STM32F103C8+MAX30102+FreeRTOS 的穿戴心率血氧终端，比普通课设多一整圈工程：50Hz PPG 滤波与峰值检测、个性化静息基线、三级声光报警、W25Q64 断网续传、ESP8266-01S WiFi 远程改阈值，配 Python 上位机网页端；仓库「实物图片」目录有真机照。",
+    "url": "https://github.com/yaoyanhang/SpO2_Monitor",
+    "tags": [
+      "STM32",
+      "MAX30102",
+      "FreeRTOS",
+      "心率血氧",
+      "上位机"
+    ],
+    "slug": "spo2-monitor",
+    "summary": "Wearable heart-rate and SpO2 terminal on STM32F103C8 + MAX30102 + FreeRTOS: 50 Hz PPG processing, personalized baseline, three-level alarms, W25Q64 offline buffering, ESP8266 Wi-Fi threshold sync and a Python web console.",
+    "images": [
+      "/media/spo2-monitor/cover.jpg"
+    ],
+    "gh": {
+      "stars": 1,
+      "forks": 0,
+      "language": "C",
+      "topics": [],
+      "homepage": null,
+      "branch": "main"
+    }
+  },
+  {
+    "title": "一根 37.5cm 的体感乐器：倾斜弹和弦，WebGL 3D 工作室同步渲染",
+    "channel": "GITHUB",
+    "author": "Arsh-Pathan",
+    "time": "2026-12-27T06:54:00Z",
+    "desc": "手搓 37.5cm 长杆里塞 ESP32+MPU-6050，六轴四元数实时追踪：倾斜弹弦、甩动换音色，10 种乐器音源在 Windows 桌面应用/WebGL2 3D 工作室里实时渲染成琴弦键盘；MicroPython 固件+接线指南全开源，demo.mp4 有演示，CAD 渲染图照着做杆子就行。",
+    "url": "https://github.com/Arsh-Pathan/TheStick",
+    "tags": [
+      "ESP32",
+      "MPU-6050",
+      "乐器",
+      "体感",
+      "MicroPython"
+    ],
+    "slug": "thestick",
+    "summary": "A handcrafted 37.5 cm stick with an ESP32 and MPU-6050 playing 10 studio instruments via 6-DOF motion tracking, rendered live in a WebGL2 3D studio; MicroPython firmware and wiring guide included.",
+    "images": [
+      "/media/thestick/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "topics": [
+        "esp32",
+        "micropython",
+        "motion-controller",
+        "mpu6050",
+        "musical-instrument",
+        "python",
+        "synthesizer",
+        "threejs",
+        "webgl2"
+      ],
+      "homepage": null,
+      "branch": "main"
+    }
+  },
+  {
+    "title": "TOTEM 分体键盘外壳参数化 CAD：38 键左右半、倾角底座随改随打印",
+    "channel": "GITHUB",
+    "author": "cadbuildr",
+    "time": "2026-12-27T07:04:00Z",
+    "desc": "用 Python 写 CAD 给 GEIST 的 TOTEM 38 键分体键盘做外壳：顶盖/底盖/带倾角底座、左右手、有线无线全参数化，改个数值重新生成就能打印；按 v0.8 版本对齐开关/键帽/电路装配，还带 pytest 验几何，cadbuildr 参数化 CAD 平台的官方示例。",
+    "url": "https://github.com/cadbuildr/totem-keyboard-cad",
+    "tags": [
+      "键盘",
+      "参数化 CAD",
+      "3D 打印",
+      "TOTEM",
+      "Python"
+    ],
+    "slug": "totem-keyboard-cad",
+    "summary": "Parametric Python CAD for the TOTEM 38-key split keyboard case by GEIST: tops, bottoms, tented bottoms, wired or wireless halves — tweak parameters, regenerate, print.",
+    "images": [
+      "/media/totem-keyboard-cad/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "topics": [
+        "3d-printing",
+        "cad",
+        "cadbuildr",
+        "code-cad",
+        "keyboard",
+        "mechanical-keyboard",
+        "open-hardware",
+        "python",
+        "split-keyboard"
+      ],
+      "homepage": "https://cadbuildr--totem-keyboard.cadbuildr.io/",
+      "branch": "main"
+    }
+  },
+  {
+    "title": "Hackclub Advent 名片日：KiCad 自己画 NFC 触碰名片，天线点亮 LED",
+    "channel": "GITHUB",
+    "author": "doctor-in-japanese",
+    "time": "2026-12-27T06:22:00Z",
+    "desc": "Hackclub Advent Day 3 作业：KiCad 画 NFC 名片，25×48mm NFC 天线从场里取电点亮一颗 2V LED，碰一下手机直接弹数字名片；BOM 便宜到 47Ω 电阻 $0.0028，渲染图/PCB 设计/原理图截图齐全，照着画一版周末就能打样。",
+    "url": "https://github.com/doctor-in-japanese/PCB-NFC-Business-Card",
+    "tags": [
+      "NFC",
+      "PCB",
+      "KiCad",
+      "名片",
+      "Hackclub"
+    ],
+    "slug": "nfc-business-card",
+    "summary": "An NFC business card designed in KiCad for Hackclub Advent Day 3: a 25×48mm antenna powers a 2V LED from the NFC field, tap to open a digital contact profile; full BOM, render and schematic screenshots.",
+    "images": [
+      "/media/nfc-business-card/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": null,
+      "topics": [],
+      "homepage": null,
+      "branch": "main"
+    }
+  },
+  {
     "title": "HAPanel：四寸 ESP32 触摸屏变 Home Assistant 墙面板，浏览器一键刷",
     "channel": "GITHUB",
     "author": "hudsonbrendon",
@@ -419,34 +743,6 @@
       "language": "HTML",
       "topics": [],
       "homepage": "https://guillaumeahhot.github.io/pico-phone/"
-    }
-  },
-  {
-    "title": "显微镜相机：树莓派 Zero 2 W 加 3D 打印壳，网页取景对焦拍照",
-    "channel": "GITHUB",
-    "author": "Colorado-State-University-Stasevich-Lab",
-    "time": "2026-12-27T02:06:52Z",
-    "desc": "树莓派 Zero 2 W 接官方相机，手机或电脑连上同一 Wi-Fi 就能在网页上实时取景、看分数辅助对焦，调曝光、增益和白平衡，拍 12MP 全分辨率 JPEG，也可同时保存 DNG RAW。电池供电，开机自启，网页能看电量并安全关机。仓库提供一键安装脚本 install_microscope_camera_v7.sh，case/ 下有上盖和底托两个 STL 及 OpenSCAD 源码 microscope_camera.scad，文档配图是 OpenSCAD 渲染拆解图和用模拟细胞样本演示的桌面、手机端相机网页实测截图。",
-    "url": "https://github.com/Colorado-State-University-Stasevich-Lab/pi-microscope-camera",
-    "tags": [
-      "Raspberry Pi",
-      "相机",
-      "显微镜",
-      "3D 打印",
-      "Web"
-    ],
-    "slug": "pi-microscope-camera",
-    "summary": "A battery-powered Raspberry Pi Zero 2 W microscope camera with a 3D-printed case, live browser preview, a focus score, and 12MP JPEG capture with optional DNG raw files.",
-    "images": [
-      "/media/pi-microscope-camera/cover.jpg"
-    ],
-    "gh": {
-      "stars": 0,
-      "forks": 0,
-      "language": "Shell",
-      "topics": [],
-      "homepage": null,
-      "branch": "main"
     }
   },
   {
