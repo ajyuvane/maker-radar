@@ -4253,5 +4253,90 @@
     "images": [
       "/media/ctbot.png"
     ]
+  },
+  {
+    "title": "Family Files：树莓派 Zero W 上的端到端加密家庭网盘，1W 功耗全天静音",
+    "channel": "GITHUB",
+    "author": "apotox",
+    "time": "2026-12-27T16:16:20Z",
+    "desc": "树莓派 Zero W + 一张 microSD 变成家庭私有网盘：每台手机在浏览器里先做 AES-256 加密再上传，Pi 上只存密文，连文件名、目录和缩略图都是加密的；Cloudflare DNS 自动 HTTPS，每夜加密备份到 Google Drive，约 1W 功耗零噪音，Pi 端 Node.js 标准库零 npm 依赖，手机电脑免安装任何 App。",
+    "url": "https://github.com/apotox/family-files",
+    "tags": [
+      "树莓派",
+      "NAS",
+      "加密",
+      "自托管"
+    ],
+    "slug": "family-files",
+    "summary": "A Raspberry Pi Zero W and one microSD become an encrypted family file share: browsers AES-256-encrypt before upload so the Pi stores only ciphertext (filenames and thumbnails included), with Cloudflare DNS HTTPS, nightly encrypted Google Drive backups, ~1W draw and zero npm dependencies.",
+    "cover_ext": "jpg",
+    "cover": "/media/family-files.jpg",
+    "images": [
+      "/media/family-files.jpg"
+    ]
+  },
+  {
+    "title": "一块 ESP32-S3 做人体感知雷达：WiFi CSI 看板，不用电脑不用热点",
+    "channel": "GITHUB",
+    "author": "zhui-zhu",
+    "time": "2026-12-27T16:14:24Z",
+    "desc": "单块 ESP32-S3 N16R8 完成 WiFi CSI 采集、人体活动检测与网页实时可视化：板子以 ~100Hz 向网关自发 UDP 小包，用 ICMP 回包产生 CSI 帧，板载 HTTP 服务（网页 gzip 内嵌固件）+ WebSocket 推原始帧，内置小 CNN 动作识别与灵敏度滑块，BLE/网页配网，快照存 LittleFS 可下载，全程不需要电脑连热点或跑服务端。",
+    "url": "https://github.com/zhui-zhu/esp32_wifi_csi",
+    "tags": [
+      "ESP32",
+      "传感器",
+      "CSI",
+      "雷达"
+    ],
+    "slug": "esp32-wifi-csi",
+    "summary": "One ESP32-S3 N16R8 does WiFi CSI sensing end to end: it self-excites with ~100Hz UDP pings, serves a gzipped web dashboard with WebSocket raw CSI streaming, on-device CNN activity detection, BLE provisioning and LittleFS snapshots - no PC, no hotspot needed.",
+    "cover_ext": "png",
+    "cover": "/media/esp32-wifi-csi.png",
+    "images": [
+      "/media/esp32-wifi-csi.png"
+    ]
+  },
+  {
+    "title": "智能抽水器 V2.2：嘉立创 EDA 双层板 + 全 3D 打印外壳 + 双仿真验证",
+    "channel": "GITHUB",
+    "author": "hurecue",
+    "time": "2026-12-27T14:46:01Z",
+    "desc": "面向家用 17L 桶装水（桶口外径 60mm）的全栈开源智能抽水器：嘉立创 EDA 专业版双层 PCB 源工程与一键打样生产包（Gerber/BOM/贴片坐标，0 DRC 0 飞线）、全 3D 打印 5 件套饮水机外壳（含食品级硅胶管穿心式出水臂）、ESP32-C3 SuperMini PlatformIO 固件 + Wokwi 交互仿真 + 39 项自动化测试，另有 Ngspice 44.2 电路瞬态仿真验证。",
+    "url": "https://github.com/hurecue/SmartWaterPump-V2.2",
+    "tags": [
+      "ESP32",
+      "PCB",
+      "3D 打印",
+      "嘉立创",
+      "智能家居"
+    ],
+    "slug": "smart-water-pump",
+    "summary": "Full-stack open-source smart water pump for 17L bottled water: LCEDA Pro dual-layer PCB with one-click fab package, fully 3D-printed 5-piece dispenser enclosure with food-grade silicone tube, ESP32-C3 SuperMini firmware with Wokwi simulation, 39 automated tests and Ngspice transient verification.",
+    "cover_ext": "png",
+    "cover": "/media/smart-water-pump.png",
+    "images": [
+      "/media/smart-water-pump.png"
+    ]
+  },
+  {
+    "title": "Pocket Wave：CYD 2.8 寸触摸板变身便携游戏机 + 传感器实验室",
+    "channel": "GITHUB",
+    "author": "mskk1122",
+    "time": "2026-12-27T16:03:29Z",
+    "desc": "跑在 ESP32-2432S028（CYD）2.8 寸触摸板上的便携游戏机与实验工具（v2.4.9）：内置游戏、计算器、图表与 OTA 应用框架，SD 文件管理/网络/设备管理工具，光照、FFT、WiFi CSI、触摸与硬件诊断的传感器实验室，外加 MP3 曲库与蓝牙播放，Arduino IDE 即可构建，韩语文档附 PC 实测报告。",
+    "url": "https://github.com/mskk1122/Pocket-Wave",
+    "tags": [
+      "ESP32",
+      "CYD",
+      "游戏机",
+      "传感器"
+    ],
+    "slug": "pocket-wave",
+    "summary": "A handheld game console and lab toolbox for the ESP32-2432S028 CYD 2.8-inch touch board (v2.4.9): built-in games with OTA app framework, SD file/network tools, a sensor lab (light, FFT, WiFi CSI, touch, hardware diagnostics) plus MP3 and Bluetooth playback, all buildable in Arduino IDE.",
+    "cover_ext": "png",
+    "cover": "/media/pocket-wave.png",
+    "images": [
+      "/media/pocket-wave.png"
+    ]
   }
 ]
