@@ -1,5 +1,71 @@
 [
   {
+    "title": "SL2.1A 四口 USB Hub：Type-C 进 4 路 USB-A，Gerber 照单打样就成",
+    "channel": "GITHUB",
+    "author": "Z-orwy",
+    "time": "2026-12-27T09:49:00Z",
+    "desc": "基于 SL2.1A 的 USB 2.0 一分四 HUB 扩展坞：Type-C 输入、4 路 USB-A 输出，原理图、PCB、Gerber、BOM 全套开源，README 挂了成品实拍正反面照，照单打样焊接就能复刻。",
+    "url": "https://github.com/Z-orwy/USB2.0-Hub",
+    "tags": [
+      "PCB",
+      "USB Hub",
+      "SL2.1A",
+      "Type-C",
+      "开源硬件"
+    ],
+    "slug": "usb2-hub",
+    "summary": "An open-source four-port USB 2.0 hub built on SL2.1A: Type-C input, four USB-A ports, full schematic/PCB/Gerber/BOM published with real build photos in the README.",
+    "images": [
+      "/media/usb2-hub/cover.jpg"
+    ],
+    "gh": {
+      "stars": 1,
+      "forks": 0,
+      "language": null,
+      "topics": [],
+      "homepage": null,
+      "branch": "main"
+    }
+  },
+  {
+    "title": "DualSense 中继：树莓派 5 变无线手柄桥，Switch 2 手柄不够自己造",
+    "channel": "GITHUB",
+    "author": "0x0ndra",
+    "time": "2026-12-27T09:44:33Z",
+    "desc": "玩 Split Fiction 少一只手柄：把树莓派 5 变成 DualSense 无线桥接器，免 dongle 直连 Switch 2，陀螺仪、震动、扳机效果全保真，还带可交互按键映射面板，部署文档齐全，X 上有实机演示视频。",
+    "url": "https://github.com/0x0ndra/dualsense-relay",
+    "tags": [
+      "树莓派",
+      "Pi 5",
+      "手柄",
+      "Switch 2",
+      "DualSense"
+    ],
+    "slug": "dualsense-relay",
+    "summary": "Turn a Raspberry Pi 5 into a wireless DualSense bridge for the Nintendo Switch 2: no dongle, gyro, rumble, trigger effects and an interactive button-map panel all pass through.",
+    "images": [
+      "/media/dualsense-relay/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "topics": [
+        "bluetooth",
+        "bluez",
+        "dualsense",
+        "gamepad",
+        "gyro",
+        "linux",
+        "nintendo-switch",
+        "raspberry-pi",
+        "switch-2"
+      ],
+      "homepage": null,
+      "branch": "main"
+    }
+  },
+  {
     "title": "乐高搭的 3D 扫描转台：ESP32+MicroPython 双轴转，BLE 遥控手机快门连拍出 3D 模型",
     "channel": "GITHUB",
     "author": "GoHoHa",
