@@ -1,5 +1,33 @@
 [
   {
+    "title": "显微镜相机：树莓派 Zero 2 W 加 3D 打印壳，网页取景对焦拍照",
+    "channel": "GITHUB",
+    "author": "Colorado-State-University-Stasevich-Lab",
+    "time": "2026-12-27T02:06:52Z",
+    "desc": "树莓派 Zero 2 W 接官方相机，手机或电脑连上同一 Wi-Fi 就能在网页上实时取景、看分数辅助对焦，调曝光、增益和白平衡，拍 12MP 全分辨率 JPEG，也可同时保存 DNG RAW。电池供电，开机自启，网页能看电量并安全关机。仓库提供一键安装脚本 install_microscope_camera_v7.sh，case/ 下有上盖和底托两个 STL 及 OpenSCAD 源码 microscope_camera.scad，文档配图是 OpenSCAD 渲染拆解图和用模拟细胞样本演示的桌面、手机端相机网页实测截图。",
+    "url": "https://github.com/Colorado-State-University-Stasevich-Lab/pi-microscope-camera",
+    "tags": [
+      "Raspberry Pi",
+      "相机",
+      "显微镜",
+      "3D 打印",
+      "Web"
+    ],
+    "slug": "pi-microscope-camera",
+    "summary": "A battery-powered Raspberry Pi Zero 2 W microscope camera with a 3D-printed case, live browser preview, a focus score, and 12MP JPEG capture with optional DNG raw files.",
+    "images": [
+      "/media/pi-microscope-camera/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Shell",
+      "topics": [],
+      "homepage": null,
+      "branch": "main"
+    }
+  },
+  {
     "title": "Round Gauge：出风口旁的圆屏车表，16 种表盘加离线地图",
     "channel": "GITHUB",
     "author": "zhengnanli",
