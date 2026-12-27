@@ -3993,5 +3993,43 @@
       "topics": [],
       "branch": "main"
     }
+  },
+  {
+    "title": "复古桌面时钟 Phosphor：百来块的 ESP32-S3 长条屏，敲敲桌子就能玩 21 点",
+    "channel": "GITHUB",
+    "author": "melihkoray",
+    "time": "2026-11-20T00:25:22Z",
+    "desc": "百来块的微雪 ESP32-S3-Touch-LCD-3.49，640×172 长条屏刷完能看时间和天气、听网络电台、跑番茄钟，闲下来还有像素风景屏保。四套皮肤可不只是换色，每一页都按老机器的分辨率和色数重新画了一遍：VFD 荧光管、C64 的 16 色、Amiga 的 32 色，到了 Atari 2600 每行只能用 4 色。还塞了 3 款小游戏，靠板载运动传感器识别敲击，敲桌子就能玩 21 点，还有作者自创的掌机风游戏 Lighthouse Keeper。免装开发工具，接上 USB 在浏览器里就能一键刷机。GitHub 318★，今天被 @ziyouzhixu 在 X 上带火了。",
+    "url": "https://github.com/melihkoray/phosphor",
+    "tags": [
+      "ESP32-S3",
+      "复古",
+      "桌搭",
+      "桌面摆件",
+      "游戏"
+    ],
+    "slug": "phosphor",
+    "summary": "Phosphor turns a Waveshare ESP32-S3 wide display into a retro desk clock with weather, internet radio, a Pomodoro timer, pixel landscapes and three games, all redrawn for four vintage display styles.",
+    "images": [
+      "/media/phosphor/cover.jpg"
+    ],
+    "gh": {
+      "stars": 318,
+      "forks": 40,
+      "language": "C++",
+      "topics": [
+        "arduino",
+        "desk-clock",
+        "esp-web-tools",
+        "esp32",
+        "esp32-s3",
+        "internet-radio",
+        "pixel-art",
+        "retro",
+        "vfd",
+        "waveshare"
+      ],
+      "branch": "main"
+    }
   }
 ]
