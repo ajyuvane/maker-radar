@@ -1,5 +1,190 @@
 [
   {
+    "title": "Jcorp Nomad：U 盘大小的 ESP32-S3 离线媒体服务器，插上就是局域网片库",
+    "channel": "GITHUB",
+    "author": "Jstudner",
+    "time": "2026-12-27T21:16:23Z",
+    "desc": "拇指盘形态的离线媒体服务器：ESP32-S3 插 USB 取电，自建 Wi-Fi 热点，浏览器界面放电影/剧集/书/音乐，多人同时各看各的、不依赖外网；固件+网页 GPL-3.0 全开源，带可选 3D 打印外壳，官方说照说明插个 U 盘一小时能装好（也有成品卖）。1509★。",
+    "url": "https://github.com/Jstudner/jcorp-nomad",
+    "tags": [
+      "ESP32-S3",
+      "媒体服务器",
+      "离线",
+      "3D打印"
+    ],
+    "slug": "jcorp-nomad",
+    "summary": "2025-07 建仓的成熟项目，今天被科技评论号 Psalteric 提及（「有人把电影、地图和维基装进了 ESP32-S3 U 盘」）首见收录。状态 Stable，固件和 Web 界面可自己刷最新版；nomad-lite 分仓支持更宽的 ESP32 板型；成品与 DIY 版跑同一套开源固件。",
+    "images": [
+      "/media/jcorp-nomad/cover.jpg"
+    ],
+    "gh": {
+      "stars": 1509,
+      "forks": 80,
+      "language": "JavaScript",
+      "topics": [
+        "esp32",
+        "homelab",
+        "jellyfin",
+        "low-power",
+        "media-server",
+        "offline-server",
+        "selfhosted",
+        "server",
+        "usb-server",
+        "wifi-hotspot"
+      ],
+      "homepage": "http://nomad.jcorptech.net",
+      "branch": "main"
+    }
+  },
+  {
+    "title": "OOMWOO 开源扫地机压到 95mm 薄：主板缩板、LiDAR 挪上电池顶",
+    "channel": "GITHUB",
+    "author": "makerspet",
+    "time": "2026-12-27T20:53:41Z",
+    "desc": "13.5K★ 的开源扫地机器人今日更新设计：机身厚度压到 95mm 钻矮家具，主板缩小、LiDAR 挪到电池层顶；兼容 LDROBOT LD14P、YDLIDAR SCL/X2/X2L/X3/X3 PRO、RPLIDAR A1 等 2D 激光头（Xiaomi LDS02RR、Camsense X1 太高装不下）。PCB/CAD/固件/ROS2 全家桶开源。",
+    "url": "https://github.com/makerspet/oomwoo",
+    "tags": [
+      "机器人",
+      "扫地机",
+      "ROS2",
+      "3D打印",
+      "LiDAR"
+    ],
+    "slug": "oomwoo",
+    "summary": "开源扫地机全套生态：主仓 + oomwoo-pcb（STM32G473 I/O 板）+ oomwoo-cad（3D CAD）+ oomwoo-firmware + oomwoo-ros2-tools + oomwoo-install（ROS2 Docker）。实机已验证自动回充、已清洁区域跟踪、爬约 1 英寸门槛；也可用安卓手机（Termux）替代树莓派跑计算。今天推文是 95mm 超薄改版进展，作者确认所有结构件都 3D 打印实测过。",
+    "images": [
+      "/media/oomwoo/cover.jpg"
+    ],
+    "gh": {
+      "stars": 13486,
+      "forks": 845,
+      "language": "Python",
+      "topics": [
+        "3d-printing",
+        "arduino",
+        "diy-electronics",
+        "diy-project",
+        "esp32",
+        "esp32-arduino",
+        "home-assistant",
+        "lidar",
+        "lidar-slam",
+        "raspberry-pi",
+        "ros2",
+        "slam",
+        "vacuum-cleaner",
+        "vacuum-robot"
+      ],
+      "homepage": "https://oomwoo.com",
+      "branch": "main"
+    }
+  },
+  {
+    "title": "树莓派+Arduino 自制 3×3 采样机：手打节奏的 16 步音序器，代码和 STL 全开源",
+    "channel": "GITHUB",
+    "author": "seryio2004",
+    "time": "2026-12-27T20:40:24Z",
+    "desc": "用家里现成零件攒的音乐采样机：树莓派 3B 当主机，9 个按键当 pad，LCD1602 屏 + 4×4 LED 矩阵显示步进，Arduino UNO 经 USB 接三个电位器和 OK/FN 键；C 写的 16 步音序器带 9 轨采样、合成贝斯和双效果链（滤波/失真/bitcrush/回声/stutter/reverse 等），GPIO 接线表齐全，建造全程在作者博客，v2 打算换 ESP32。",
+    "url": "https://github.com/seryio2004/sampler",
+    "tags": [
+      "树莓派",
+      "音乐",
+      "Arduino",
+      "3D打印"
+    ],
+    "slug": "rpi3-arduino-sampler",
+    "summary": "作者的参赛作品第 4 弹，README 从按键 GPIO 编号到 HD44780 并口 LCD（RS=17/E=27/D4-D7）、4×4 LED 矩阵行列引脚全给了表；不带 Arduino 也能跑（上排三键变导航）。西语/英语双语建造博客：continuousdisintegration.com/posts/sampler-raspberry-pi/，含照片、视频、3D 件交互查看和电路图。0★ 新仓但文档质量高，实机演示见推文视频。",
+    "images": [
+      "/media/rpi3-arduino-sampler/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C",
+      "topics": [],
+      "homepage": null,
+      "branch": "main"
+    }
+  },
+  {
+    "title": "没有蓝牙的 ESP8266 也能当 HA 的 BLE 代理：借 2.4GHz 收音机空隙软解 BLE",
+    "channel": "GITHUB",
+    "author": "kaboom748",
+    "time": "2026-12-26T16:57:17Z",
+    "desc": "D1 mini 只用板载 Wi-Fi 射频就能收 BLE 广播：在毫秒级采样窗口里借道解 BLE 广播包，间隙照常保持 ESPHome 加密连接回传 Home Assistant；支持 37/38/39 信道 LE 1M 广播（ADV_IND/ADV_NONCONN_IND/ADV_SCAN_IND），BTHome 温度计这类周期广播传感器可用；只收不发、实验性，可能连丢几包。",
+    "url": "https://github.com/kaboom748/ESP8266-HA-BtProxy",
+    "tags": [
+      "ESP8266",
+      "ESPHome",
+      "蓝牙",
+      "Home Assistant"
+    ],
+    "slug": "esp8266-ha-btproxy",
+    "summary": "ESP8266 没有蓝牙控制器，这个项目靠同一颗 2.4GHz 收音机分时复用：采样→软件解 BLE→切回 Wi-Fi 关联，循环往复。README 有原理图解、能力表、台架测试结果和排障指南。10★ 新仓（12-26 建），适合不想为 BLE 代理多买 ESP32 的场景；一次性按键类设备不适合（广播可能整包丢）。",
+    "images": [
+      "/media/esp8266-ha-btproxy/cover.jpg"
+    ],
+    "gh": {
+      "stars": 10,
+      "forks": 0,
+      "language": "C++",
+      "topics": [
+        "bluetooth-le",
+        "bluetooth-proxy",
+        "esp8266",
+        "esphome",
+        "home-assistant"
+      ],
+      "homepage": "",
+      "branch": "main"
+    }
+  },
+  {
+    "title": "T-Kit：把 LilyGO T-Embed CC1101 旋钮机刷成 21 应用多面手",
+    "channel": "GITHUB",
+    "author": "elikenemore",
+    "time": "2026-12-26T04:15:05Z",
+    "desc": "T-Embed CC1101 的社区固件：按一下任意射频遥控器报出频率/强度/编码类型，两按识别滚动码安全性；扫 Wi-Fi 信道拥挤度、读标签、检测身边跟踪器，天气/门磁/胎压传感器带历史记录；浏览器直刷、手机全遥控，还能让 Claude 现场写新应用推上设备。",
+    "url": "https://github.com/elikenemore/t-kit",
+    "tags": [
+      "ESP32",
+      "固件",
+      "RF",
+      "LilyGO"
+    ],
+    "slug": "t-kit",
+    "summary": "21 个应用每个都用大白话解释看到的东西；自带 build CI、releases 和浏览器安装页（elikenemore.github.io/t-kit），应用脚本框架见 docs/SCRIPTING.md。2★ 新仓但完成度高：demo gif、应用截图、文档齐全，照 Sylkron/Dolphink 社区固件先例收录。",
+    "images": [
+      "/media/t-kit/cover.jpg"
+    ],
+    "gh": {
+      "stars": 2,
+      "forks": 0,
+      "language": "C",
+      "topics": [
+        "arduino",
+        "ble",
+        "cc1101",
+        "esp32",
+        "esp32-s3",
+        "firmware",
+        "infrared",
+        "lilygo",
+        "multitool",
+        "nfc",
+        "platformio",
+        "pn532",
+        "subghz",
+        "t-embed",
+        "t-embed-cc1101",
+        "wifi-analyzer"
+      ],
+      "homepage": "https://elikenemore.github.io/t-kit/",
+      "branch": "main"
+    }
+  },
+  {
     "title": "粟粒级日语 TTS：声的模型只有 2KB，ESP32-S3 单芯片开口说话",
     "channel": "GITHUB",
     "author": "kyoro353",
