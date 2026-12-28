@@ -6619,5 +6619,204 @@
       "branch": "main",
       "topics": []
     }
+  },
+  {
+    "title": "只接 24 伏：Blue Pill 过零再点燃可控硅",
+    "channel": "GITHUB",
+    "author": "yagizcumen",
+    "time": "2026-12-28T17:22:02Z",
+    "desc": "课设，STM32F103 蓝丸焊在自制单面板上，H11AA1 抓过零，电位器定角度，MOC3023 触发 BTA16，点一盏 24 伏白炽灯。90° 时示波器 18.8 Vrms，理论和实测差 0.2 V。作者写明间隙不够，千万别接 230 伏市电。无许可证，0★。",
+    "url": "https://github.com/yagizcumen/stm32-triac-dimmer",
+    "tags": [
+      "STM32",
+      "PCB",
+      "电源"
+    ],
+    "slug": "stm32-triac-dimmer",
+    "summary": "仓创建 2026-12-28T17:22:02Z。0★ 0 fork，语言 C，main，无许可证。封面用 board_assembled.jpg 台面实拍（蓝丸、电位器、灯亮着、表笔）。隔离 24 VAC，触发角限 20°–160°，40 ms 没有过零就停火。KiCad 和固件都在仓里。",
+    "images": [
+      "/media/stm32-triac-dimmer/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "手里的三角翼：一歪，两片副翼往回扳",
+    "channel": "GITHUB",
+    "author": "Mariam-Gahlan",
+    "time": "2026-12-28T17:34:36Z",
+    "desc": "200 mm 的 3D 打印三角翼，没有电机。ESP32 加 MPU6050，大约 100 Hz 互补滤波估俯仰和横滚，两片 SG90 副翼按 0.6 倍角度往回扳，死区 1.5°。笔记本上的 MATLAB 跟着实物一起动。无许可证，0★。",
+    "url": "https://github.com/Mariam-Gahlan/delta-wing-stabilizer",
+    "tags": [
+      "ESP32",
+      "3D打印",
+      "传感器"
+    ],
+    "slug": "delta-wing-stabilizer",
+    "summary": "仓创建 2026-12-28T17:34:36Z。0★ 0 fork，语言 C++，main，无许可证。封面用 test.jpg 手持实拍（灰壳、USB 线、桌上笔记本开着仿真）。爆炸图是 CAD，不当封面。洞洞板插 ESP32，STL 在 cad/STL。",
+    "images": [
+      "/media/delta-wing-stabilizer/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "拆开 GL-S10：蓝牙问一声，人在不在家",
+    "channel": "GITHUB",
+    "author": "TheNico14",
+    "time": "2026-12-28T17:49:58Z",
+    "desc": "给 GL.iNet GL-S10 v2.1 刷的在家检测。ESP32 用经典蓝牙向手机要名字，回了就是在，MQTT 报给 Home Assistant。不装 App、不配对。作者写明自家混凝土楼每层一台，测过锁着的 iPhone 和安卓；手机耗电没量。只支持这一块板。GPL-3.0，0★。",
+    "url": "https://github.com/TheNico14/esp-test",
+    "tags": [
+      "ESP32",
+      "Home Assistant",
+      "蓝牙"
+    ],
+    "slug": "gl-s10-presence",
+    "summary": "仓创建 2026-12-28T17:49:58Z。0★ 0 fork，语言 C，main，GPL-3.0，topics bluetooth/esp-idf/esp32/firmware/home-assistant/mqtt/presence-detection。封面用 gl-s10-board.jpg 开盖实拍（GL-S10-V2、GL-AR150POE、ESP32 模组叠在一起）。不是自研板。README 徽章还指向不存在的 TheNico14/ESP32-Presence。作者写明暂不收 PR，每个 release 在自己的追踪器上测过。",
+    "images": [
+      "/media/gl-s10-presence/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C",
+      "homepage": "",
+      "branch": "main",
+      "topics": [
+        "bluetooth",
+        "esp-idf",
+        "esp32",
+        "firmware",
+        "home-assistant",
+        "mqtt",
+        "presence-detection"
+      ]
+    }
+  },
+  {
+    "title": "不调 SimpleFOC 库：F446 自己转电流环",
+    "channel": "GITHUB",
+    "author": "Jung-JJ",
+    "time": "2026-12-28T18:05:12Z",
+    "desc": "NUCLEO-F446RE 加 SimpleFOC Shield v3.2，2804 电机、AS5600。Clarke/Park 和电流环是自己写的，不用库。电流带宽因为噪声从更高收到 10 Hz。无负载 100 RPM 平均 102.4，位置 360° 平均误差 0.61°。无许可证，0★。",
+    "url": "https://github.com/Jung-JJ/stm32-bldc-foc",
+    "tags": [
+      "STM32",
+      "电机",
+      "传感器"
+    ],
+    "slug": "stm32-bldc-foc",
+    "summary": "仓创建 2026-12-28T18:05:12Z。0★ 0 fork，语言 C，main，无许可证。封面用 docs/hardware.jpg 台面实拍（SimpleFOC 盾、Nucleo、电机、杜邦线，红灯亮着）。ACS712 是 5 V 器件，盾上原来给 3.3 V，作者改成 5 V 再电阻分压进 ADC。30 RPM 仍抖（平均 35.3，标准差 18.3）。同一作者还有六步对照仓。",
+    "images": [
+      "/media/stm32-bldc-foc/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "同一台电机，换六步再对一次",
+    "channel": "GITHUB",
+    "author": "Jung-JJ",
+    "time": "2026-12-28T18:06:33Z",
+    "desc": "NUCLEO-F103RB 加同一块 SimpleFOC Shield，给同一台 2804 做六步换相，好跟电流环对照。三相 PWM 原来各走一个定时器，差了 3.3 µs，改成 TIM2 带着另外两个一起走。无许可证，0★。",
+    "url": "https://github.com/Jung-JJ/stm32-bldc-6step",
+    "tags": [
+      "STM32",
+      "电机"
+    ],
+    "slug": "stm32-bldc-6step",
+    "summary": "仓创建 2026-12-28T18:06:33Z。0★ 0 fork，语言 C，main，无许可证。封面用 docs/hardware.jpg 实拍（盾插在 Nucleo 上，丝印 SimpleFOCShield V3.2 / DRV8313 可读）。不用 SimpleFOC 库。基准角存在 Flash 最后 1KB，CRC 不对才重新对齐。和 stm32-bldc-foc 是对照，不是同一份固件。",
+    "images": [
+      "/media/stm32-bldc-6step/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "六路舵机板：24 伏先降到 6 伏",
+    "channel": "GITHUB",
+    "author": "Jung-JJ",
+    "time": "2026-12-28T18:07:33Z",
+    "desc": "四层板，24 V 降到 6 V 再带 6 个舵机，STM32 走 CAN。贴片在正面，排针自己焊。电感从 2.2 µH 改成 3.3 µH。CAN 能让 6 个舵机一起动。无许可证，0★。",
+    "url": "https://github.com/Jung-JJ/stm32-6ch-servo-controller",
+    "tags": [
+      "STM32",
+      "PCB",
+      "电机"
+    ],
+    "slug": "stm32-6ch-servo",
+    "summary": "仓创建 2026-12-28T18:07:33Z。0★ 0 fork，语言 C，main，无许可证。封面用 hardware/pic/board_assembled.jpg 实拍（绿板、红色电解、丝印 TP/CAN/SWD 可读，不是渲染）。KiCad、Gerber、BOM 都在。电流测试写在 docs 的 PDF 里。同一分钟还传了显示器臂固件，那条白底图存疑且写明整理版没再上板复测，本班不收。",
+    "images": [
+      "/media/stm32-6ch-servo/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "胶带粘在桌上的地平线和罗盘",
+    "channel": "GITHUB",
+    "author": "OrhanErtugrul",
+    "time": "2026-12-28T18:14:55Z",
+    "desc": "ESP32-C6 加 MPU6050 和磁力计，200 Hz 跑九轴 Madgwick，1.9 寸屏上画人工地平线和罗盘，大约 25 帧。屏上的 200Hz、25fps、方位 GB 和固件对得上。校准后 120° 横滚里航向误差在 ±8°。MIT，0★。",
+    "url": "https://github.com/OrhanErtugrul/esp32c6-ahrs",
+    "tags": [
+      "ESP32-C6",
+      "传感器",
+      "显示"
+    ],
+    "slug": "esp32c6-ahrs",
+    "summary": "仓创建 2026-12-28T18:14:55Z。0★ 0 fork，语言 C++，main，MIT，topics ahrs/arduino/embedded/esp32/esp32-c6/freertos/imu/madgwick/sensor-fusion。封面用 docs/device.jpg 实拍（胶带固定，屏上 207°、GB、25fps、200Hz）。固件里方位名含 GB，帧率格式是 %2dfps，Hz 来自 sensorHz 实测。背光是低电平有效。磁力计要先打开 MPU6050 bypass 才出现在总线上。",
+    "images": [
+      "/media/esp32c6-ahrs/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "homepage": "",
+      "branch": "main",
+      "topics": [
+        "ahrs",
+        "arduino",
+        "embedded",
+        "esp32",
+        "esp32-c6",
+        "freertos",
+        "imu",
+        "madgwick",
+        "sensor-fusion"
+      ]
+    }
   }
 ]
