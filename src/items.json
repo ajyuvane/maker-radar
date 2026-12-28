@@ -7032,5 +7032,31 @@
     "summary": "仓创建 2026-12-28T21:18:17Z。0★ 0 fork，语言 Python，main，MIT。封面用赛道实拍（窗边、圣诞树、黑黄 Carrera 轨道和手柄），不是帽板图。Pi 3B 面包板加 nRF24L01+ 作者写明从 12-25 起在用，协议是测出来的，四路虚拟手柄进过真比赛，六路只干跑。Rev A 帽板只设计、没打样。绑定没复刻。视觉网只认识这一间房和四辆车。和 Carrera 官方无关。",
     "images": ["/media/carrera-pirf/cover.jpg"],
     "gh": {"stars": 0, "forks": 0, "language": "Python", "homepage": "", "branch": "main", "topics": ["blender", "carrera", "computer-vision", "nrf24l01", "raspberry-pi", "sim-to-real", "simulation", "slot-car"]}
+  },
+  {
+    "title": "实验台上的木风洞",
+    "channel": "GITHUB",
+    "author": "rtx727",
+    "time": "2026-12-28T21:22:30Z",
+    "desc": "三段木板风洞加 Arduino Uno 和 HX711，测 1:15 栅格翼阻力。7.5 m/s 下 50° 阻力最大。无许可证，0★。",
+    "url": "https://github.com/rtx727/diy-wind-tunnel",
+    "tags": ["Arduino", "DIY", "传感器"],
+    "slug": "gridfin-tunnel",
+    "summary": "仓创建 2026-12-28T21:22:30Z。0★ 0 fork，语言 Python，main，无许可证。封面用实验台实拍：左侧木肋收缩段、中间开窗试验段、右侧工业风扇。测力是 Arduino Uno、HX711 和 1 kg 称重传感器，固件在 firmware/Scale_code。试验段 600×200×200 mm，窗是旧 3D 打印机亚克力。进气蜂窝没做，接缝漏风用胶带封。九个角度在 7.5 m/s 测过，50° 平均阻力 0.179 N，60° 降到 0.168 N，阻力系数从 1.09 升到 1.23。平板、圆柱和乒乓球做过对照。IB 物理个人项目。网格翼模型改自 Jacob Blomdahl，PLA 打印。",
+    "images": ["/media/gridfin-tunnel/cover.jpg"],
+    "gh": {"stars": 0, "forks": 0, "language": "Python", "homepage": "", "branch": "main", "topics": ["aerodynamics", "arduino", "data-acquisition", "data-analysis", "diyproject", "fluid-mechanics", "grid-fins", "instrumentation"]}
+  },
+  {
+    "title": "仪表台里的机油屏",
+    "channel": "GITHUB",
+    "author": "RaulRodal",
+    "time": "2026-12-28T21:29:58Z",
+    "desc": "ESP32-S3 加 ST7735 自己测机油温度和压力，嵌进 E46 仪表。不接 ECU。压力没跟独立压力表对过。无许可证，0★。",
+    "url": "https://github.com/RaulRodal/oil-monitor",
+    "tags": ["ESP32-S3", "传感器", "显示"],
+    "slug": "e46-oil-monitor",
+    "summary": "仓创建 2026-12-28T21:29:58Z。0★ 0 fork，GitHub 还没标语言，固件是 Arduino C++，main，无许可证。仓内没有照片，封面用作者站点夜间实拍，屏上 OIL TEMP 92、OIL PRESS 0.8，和 sketch 里的 OIL TEMP / OIL PRESS 七段数字对得上。只从车上取 12 V 和地，NTC 在 GPIO4，压力在 GPIO5。作者写明压力精度还没跟独立压力表对比，固件注释写校准待验证、不能当唯一润滑报警。屏偶发白屏的重绘只在初次测试里没再闪，没证明能修所有接触故障。站点说明装车的是这份 Recovery v2，PRESS_OFFSET_PSI 保持 0。",
+    "images": ["/media/e46-oil-monitor/cover.jpg"],
+    "gh": {"stars": 0, "forks": 0, "language": null, "homepage": "", "branch": "main", "topics": []}
   }
 ]
