@@ -5583,5 +5583,68 @@
       "branch": "main",
       "topics": []
     }
+  },
+  {
+    "title": "ESPgotchi：把自家小狗放进 ESP-Mosaico，点阵屏上喂食、摇晃、舔屏",
+    "channel": "GITHUB",
+    "author": "yungbose",
+    "time": "2026-12-28T03:35:49Z",
+    "desc": "乐鑫 ESP-Mosaico 上的电子宠物固件。作者用自家吉娃娃 Lēbu 的照片做成点阵小狗，实机视频里能看到手持方屏在跑；仓库另有电脑端 3D 预览片，别把预览片当成屏上的真 3D。固件是 ESP-IDF 的 C，Apache-2.0，附改成自己宠物的提示词。板子要另买。",
+    "url": "https://github.com/yungbose/ESPgotchi",
+    "tags": [
+      "ESP32",
+      "ESP-Mosaico",
+      "电子宠物",
+      "游戏"
+    ],
+    "slug": "espgotchi",
+    "summary": "2026-12-27 建仓（14:41Z），作者原推 16:20Z；本窗 @ziyouzhixu 03:35:49Z 推荐首见。0★。封面用作者实机视频 8 秒处抽帧，单色点阵屏，不是 README 里的毛绒渲染。",
+    "images": [
+      "/media/espgotchi/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C",
+      "homepage": "https://yungbose.github.io/ESPgotchi/",
+      "branch": "main",
+      "topics": [
+        "blender",
+        "embedded",
+        "esp-mosaico",
+        "esp32",
+        "esp32-s31",
+        "graphics",
+        "ragdoll",
+        "virtual-pet"
+      ]
+    }
+  },
+  {
+    "title": "跟着人走的木板小车：ESP32-CAM 认人，另一块 ESP32 开车",
+    "channel": "GITHUB",
+    "author": "Srichandrahas21",
+    "time": "2026-12-28T04:10:40Z",
+    "desc": "教室里的胶合板小车。ESP32-CAM 把画面送到笔记本，YOLO11 跟踪你点中的人，车上另一块 ESP32 驱动两个编码器电机跟着走，超声波太近就停。仓库有 C++ 固件、硬件说明和三张实拍（侧面、电子舱、正面）。奥尔巴尼大学 IECE 442 课程作业，但是真车真线。AGPL-3.0。",
+    "url": "https://github.com/Srichandrahas21/Autonomous-Following-Shopping-Cart",
+    "tags": [
+      "ESP32",
+      "ESP32-CAM",
+      "小车",
+      "视觉"
+    ],
+    "slug": "following-cart",
+    "summary": "2026-12-28 建（created 04:10:40Z）。1★。封面用 docs/images/side.jpg 教室实拍，电子舱照能看到面包板、ESP32 和电池。",
+    "images": [
+      "/media/following-cart/cover.jpg"
+    ],
+    "gh": {
+      "stars": 1,
+      "forks": 0,
+      "language": "C++",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
   }
 ]
