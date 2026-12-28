@@ -5750,5 +5750,38 @@
       "branch": "main",
       "topics": []
     }
+  },
+  {
+    "title": "TagosBook 电源板：STM32G0B1 管 4S 电池、USB-C PD 和太阳能",
+    "channel": "GITHUB",
+    "author": "tagoslabs",
+    "time": "2026-12-28T06:36:00Z",
+    "desc": "16 寸离网 Linux 笔记本 TagosBook 的电源/BMS 板。STM32G0B1 配 BQ25756 充电和 BQ76920 电量计，4S 电池，USB-C 一口进两口出，J5 接直流或太阳能。仓库是固件、Linux 电量工具和 BOM/网表，原理图在立创 OSHWLab。作者说开发板上跑的是 typec5v v85，OTA 时系统不用下电。演示视频是 12 月 26 日的，固件仓今天才建。0★，CC BY-NC-SA 4.0，商用要另获许可。",
+    "url": "https://github.com/tagoslabs/tagos-power-board",
+    "tags": [
+      "STM32",
+      "笔记本",
+      "PCB",
+      "电源"
+    ],
+    "slug": "tagos-power-board",
+    "summary": "GitHub 建仓 2026-12-28 06:36:00Z。0★ 0 fork，C，默认分支 main，主题 bms/linux/open-hardware/stm32/usb-pd。许可证 CC BY-NC-SA 4.0（GitHub 标成 NOASSERTION）。仓内没有实拍，封面用 12 月 26 日演示视频缩略图。硬件文件在 OSHWLab，不在本仓。",
+    "images": [
+      "/media/tagos-power-board/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C",
+      "homepage": "https://oshwlab.com/tagoslabs/project_jfepxtgx",
+      "branch": "main",
+      "topics": [
+        "bms",
+        "linux",
+        "open-hardware",
+        "stm32",
+        "usb-pd"
+      ]
+    }
   }
 ]
