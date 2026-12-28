@@ -7,6 +7,19 @@ const tagCounts = new Map<string, number>();
 for (const it of items) for (const t of it.tags) tagCounts.set(t, (tagCounts.get(t) ?? 0) + 1);
 const tags = [...tagCounts.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'zh'));
 
+const groups = {
+  'ESP32': ['ESP32', 'ESP32-S3', 'ESP32-P4', 'ESP32-C3', 'ESP32-C5', 'ESP32-C6', 'ESP32-S31', 'ESP8266', 'esp32', 'XIAO', 'M5Stack', 'ESP32-CAM', 'CYD'],
+  '树莓派': ['树莓派', 'Raspberry Pi', 'Pi 5', 'Pi Zero 2 W', '树莓派5', 'Raspberry Pi 5', 'Luckfox'],
+  'Pico': ['Raspberry Pi Pico', 'RP2040', 'Pico', 'pico', '树莓派Pico', 'PicoCalc', 'micro:bit', 'Teensy'],
+  'STM32': ['STM32', 'CH32', 'RISC-V'],
+  'PCB': ['PCB', 'PCB艺术', 'KiCad', '嘉立创', '嘉立创EDA', '沉金', 'OSHWA', '电路'],
+  '显示/灯': ['AMOLED', '显示', '墨水屏', 'ePaper', '显示屏', 'LCD', '圆屏', '触摸屏', '触屏', '点阵屏', '电子墨水屏', '反射屏', '大屏', 'Display', 'ST7735', 'HUB75', 'LED Matrix', 'LED矩阵', 'LED', 'WS2812B', '灯', '氛围灯', '灯光', '辉光钟', '辉光管', 'Nixie', 'VFD'],
+  '键盘/外设': ['键盘', '手柄', '摇杆', '按键板', 'ZMK', '旋钮', 'Stream Deck'],
+  '3D打印': ['3D打印', '3D 打印'],
+};
+const grouped = new Set(Object.values(groups).flat());
+const detailTags = tags.filter(([t]) => !grouped.has(t));
+
 const latest = sorted[0]?.time.slice(0, 10) ?? '';
 const hosts = sorted.map(it => { try { return new URL(it.url).host.replace(/^www\./, ''); } catch { return ''; } });
 const channels = [...new Set(sorted.map(i => i.channel))];
@@ -110,6 +123,10 @@ function dataText(it: (typeof items)[number]) {
     .chip.active { background: var(--green); color: #061006; border-color: var(--green); font-weight: 700; }
     .chip.active small { color: #061006; }
 
+    #details { max-height: 0; overflow-y: auto; transition: max-height .2s ease; }
+    #details:not([inert]) { max-height: 45vh; }
+    #details .chip { font-size: .74rem; padding: .15rem .45rem; overflow-wrap: anywhere; }
+
     .resultline { color: var(--dim); font-size: .78rem; margin: .6rem 0 1rem; }
     .resultline b { color: var(--green); }
 
@@ -186,7 +203,15 @@ function dataText(it: (typeof items)[number]) {
       </label>
       <div class="chips" id="chips">
         <button class="chip active" data-tag="">全部 <small>{items.length}</small></button>
-        {tags.map(([t, c]) => <button class="chip" data-tag={t}>{t} <small>{c}</small></button>)}
+        {Object.entries(groups).map(([name, members]) => (
+          <button class="chip" data-tag={name} data-any={members.join('|')}>
+            {name} <small>{items.filter(it => it.tags.some(t => members.includes(t))).length}</small>
+          </button>
+        ))}
+        <button class="chip" id="more" aria-controls="details" aria-expanded="false">更多标签</button>
+      </div>
+      <div class="chips" id="details" inert>
+        {detailTags.map(([t, c]) => <button class="chip" data-tag={t}>{t} <small>{c}</small></button>)}
       </div>
     </div>
 
@@ -237,18 +262,28 @@ function dataText(it: (typeof items)[number]) {
 
   <script>
     const q = document.getElementById('q') as HTMLInputElement;
-    const chips = [...document.querySelectorAll<HTMLElement>('.chip')];
+    const chips = [...document.querySelectorAll<HTMLElement>('.chip[data-tag]')];
     const cardTags = [...document.querySelectorAll<HTMLElement>('[data-set-tag]')];
     const items = [...document.querySelectorAll<HTMLElement>('.item')];
     const shown = document.getElementById('shown')!;
     const empty = document.getElementById('empty')!;
-    let activeTag = '';
+    const more = document.getElementById('more')!;
+    const details = document.getElementById('details')!;
+    let activeTag = chips[0];
+
+    function updatePanel(open: boolean) {
+      details.inert = !open;
+      more.setAttribute('aria-expanded', String(open));
+      more.textContent = !open && details.contains(activeTag) ? '更多标签 (1)' : '更多标签';
+    }
+    more.addEventListener('click', () => updatePanel(details.inert));
 
     function apply() {
       const s = q.value.trim().toLowerCase();
+      const anyList = activeTag.dataset.any?.split('|') ?? [activeTag.dataset.tag];
       let n = 0;
       for (const el of items) {
-        const okTag = !activeTag || el.dataset.tags!.split('|').includes(activeTag);
+        const okTag = !activeTag.dataset.tag || el.dataset.tags!.split('|').some(t => anyList.includes(t));
         const okQ = !s || el.dataset.text!.includes(s);
         const vis = okTag && okQ;
         el.style.display = vis ? '' : 'none';
@@ -256,11 +291,23 @@ function dataText(it: (typeof items)[number]) {
       }
       shown.textContent = String(n);
       empty.style.display = n ? 'none' : 'block';
-      for (const c of chips) c.classList.toggle('active', c.dataset.tag === activeTag);
+      for (const c of chips) c.classList.toggle('active', c === activeTag);
+      updatePanel(!details.inert);
     }
 
-    for (const c of chips) c.addEventListener('click', () => { activeTag = c.dataset.tag || ''; apply(); });
-    for (const t of cardTags) t.addEventListener('click', () => { activeTag = t.dataset.setTag || ''; apply(); window.scrollTo({ top: 0, behavior: 'smooth' }); });
+    for (const c of chips) c.addEventListener('click', () => { activeTag = c; apply(); });
+    for (const t of cardTags) t.addEventListener('click', () => {
+      const tag = t.dataset.setTag!;
+      const chip = chips.find(c => (c.dataset.any?.split('|') ?? [c.dataset.tag]).includes(tag));
+      if (!chip) return;
+      activeTag = chip;
+      if (details.contains(chip)) {
+        updatePanel(true);
+        details.scrollTop = chip.getBoundingClientRect().top - details.getBoundingClientRect().top + details.scrollTop;
+      }
+      apply();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
     q.addEventListener('input', apply);
     apply();
   </script>
