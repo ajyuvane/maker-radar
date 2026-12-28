@@ -7058,5 +7058,44 @@
     "summary": "仓创建 2026-12-28T21:29:58Z。0★ 0 fork，GitHub 还没标语言，固件是 Arduino C++，main，无许可证。仓内没有照片，封面用作者站点夜间实拍，屏上 OIL TEMP 92、OIL PRESS 0.8，和 sketch 里的 OIL TEMP / OIL PRESS 七段数字对得上。只从车上取 12 V 和地，NTC 在 GPIO4，压力在 GPIO5。作者写明压力精度还没跟独立压力表对比，固件注释写校准待验证、不能当唯一润滑报警。屏偶发白屏的重绘只在初次测试里没再闪，没证明能修所有接触故障。站点说明装车的是这份 Recovery v2，PRESS_OFFSET_PSI 保持 0。",
     "images": ["/media/e46-oil-monitor/cover.jpg"],
     "gh": {"stars": 0, "forks": 0, "language": null, "homepage": "", "branch": "main", "topics": []}
+  },
+  {
+    "title": "木纹桌上的心电面包板",
+    "channel": "GITHUB",
+    "author": "Semih317",
+    "time": "2026-12-28T22:35:46Z",
+    "desc": "Arduino Nano 加 TL084 面包板做教学用心电，三电极，没有隔离。不是医疗器械。无许可证，0★。",
+    "url": "https://github.com/Semih317/EKG_Arduino_Nano",
+    "tags": ["Arduino", "传感器", "面包板"],
+    "slug": "nano-ecg",
+    "summary": "仓创建 2026-12-28T22:35:46Z。0★ 0 fork，C++，main，无许可证。封面是木纹桌俯拍的面包板，Nano 在下方；电极线和绿黄红黑按扣另有一张实拍。信号图纵轴约 2.60–2.66 V，横轴写着 Zaman (s)。README 写三电极进 TL084 仪表放大（增益约 43.6），50 Hz 双 T 陷波算出来 49.7 Hz，RC 低通约 159 Hz，TL072 再放大约 5.3，再抬到 2.5 V 进 A7，总增益约 116。模拟部分用 ±9 V 电池。固件只做 10 次平均、中值、滑动平均和 EMA，串口打 Ham/Medyan/Ortalama/EMA。作者写明不是医疗器械，没有电气隔离和电极保护电阻；电极接在身上时电脑不能接充电器或其他市电设备，只许用电池笔记本，有起搏器或心脏病不要试。",
+    "images": ["/media/nano-ecg/cover.jpg"],
+    "gh": {"stars": 0, "forks": 0, "language": "C++", "homepage": "", "branch": "main", "topics": []}
+  },
+  {
+    "title": "墨水屏上的三张脸",
+    "channel": "GITHUB",
+    "author": "9nut",
+    "time": "2026-12-28T22:42:18Z",
+    "desc": "XIAO ESP32-S3 加 2.13 寸墨水屏，9P 文件系统换脸和二维码。MIT，0★。",
+    "url": "https://github.com/9nut/badgefs",
+    "tags": ["ESP32-S3", "电子纸", "显示"],
+    "slug": "xiao-9p-badge",
+    "summary": "仓创建 2026-12-28T22:42:18Z。0★ 0 fork，Go，main，MIT。封面用 12-26 的 Pixel 8a 实拍（badgefs_dmr.jpg，EXIF 2026-12-26 12:57:24 Google Pixel 8a）；Ken 那张是 11-23 的，TD 那张是 12-26 12:23。Seeed XIAO EE05（ESP32-S3）加 2.13 寸墨水屏，display.go 写 250×128、构建标签 esp32s3，驱动是 waveshare-epd/epd2in9v2。TinyGo 刷 toyfs，9P 文件系统不认证，face/qr/text/ctl 四个文件，写 clearshow 刷新。main.go 顶部注释还写着 xiao-esp32c3，和 README 的 xiao-esp32s3 不一致，以 display.go 的 esp32s3 为准。作者写 SSD1680 驱动还不够好，tinyfont 支持不完整。",
+    "images": ["/media/xiao-9p-badge/cover.jpg"],
+    "gh": {"stars": 0, "forks": 0, "language": "Go", "homepage": "", "branch": "main", "topics": []}
+  },
+  {
+    "title": "键盘前的番茄钟面包板",
+    "channel": "GITHUB",
+    "author": "Elivenn",
+    "time": "2026-12-28T22:43:58Z",
+    "desc": "ESP32 面包板接 OLED、温湿度和番茄钟，笔记本网页能改屏上的字。无许可证，0★。",
+    "url": "https://github.com/Elivenn/esp32-smart-desk-hub",
+    "tags": ["ESP32", "OLED", "传感器"],
+    "slug": "esp32-desk-hub",
+    "summary": "仓创建 2026-12-28T22:43:58Z。0★ 0 fork，C++，main，无许可证。封面是笔记本前的面包板实拍，屏上能读到 DESK HUB、11:57:51 和番茄钟 05:00，和网页仪表对得上（网页截图是 26.12.2026 11:48:27，笔记写着 HEYYY）。ESP32 + SSD1306（SDA 21 / SCL 22，地址 0x3C）+ DHT11（D4，10k 上拉）+ 蜂鸣器 D27 + 按键 D32。短按切屏，长按开始或暂停番茄钟。Wi-Fi 名和密码是占位符 YOUR_WIFI_SSID / YOUR_WIFI_PASSWORD，时区写死 GMT+3。固件约 377 行 Arduino。",
+    "images": ["/media/esp32-desk-hub/cover.jpg"],
+    "gh": {"stars": 0, "forks": 0, "language": "C++", "homepage": "", "branch": "main", "topics": ["arduino", "dht11", "display", "esp32", "iot", "oled", "pomodoro", "web-dashboard"]}
   }
 ]
