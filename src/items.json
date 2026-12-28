@@ -5454,5 +5454,134 @@
       "branch": "main",
       "topics": []
     }
+  },
+  {
+    "title": "口袋放映：ESP32-S3 迷你哔哩哔哩播放器，拼音搜索加可调弹幕",
+    "channel": "GITHUB",
+    "author": "ghkjgod",
+    "time": "2026-12-28T02:52:14Z",
+    "desc": "ESP32-S3（16MB Flash、8MB 八线 PSRAM，JD9853 圆角屏、CST816D 触摸、ES8156 音频）负责浏览和解码，一台 Linux 主机用 FFmpeg 把片子转成 240×136、约 20fps 的 H.264 再推过来。支持拼音逐字选字、BV 号、横屏控件和三档弹幕密度。README 写明截图来自实板帧缓冲，并给了局域网自检帧率。MIT。",
+    "url": "https://github.com/ghkjgod/pocket-s3",
+    "tags": [
+      "ESP32-S3",
+      "哔哩哔哩",
+      "播放器",
+      "弹幕"
+    ],
+    "slug": "pocket-s3",
+    "summary": "2026-12-28 建（created 02:52:14Z，推到 03:21Z）。ESP-IDF 6.0.1 + LVGL，引脚表和帧率实测写在 README。封面是实板 296×240 帧缓冲截图，没有整机外拍。",
+    "images": [
+      "/media/pocket-s3/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "卧室小电视：树莓派播 YouTube，旋钮遥控器能开口点片",
+    "channel": "GITHUB",
+    "author": "jakedcl",
+    "time": "2026-12-28T02:57:28Z",
+    "desc": "树莓派 3 B+ 全屏播 YouTube，手机打开网页就能当遥控，同 Wi-Fi 扫码让客人加入。另做一个 ESP32-S3 旋钮：转一下调音量，按一下出指南，按住说话，让 Claude 去搜片子。旋钮在面包板上有实拍；电视界面截图作者标明是 Mac 上的脚本演示，不是实机画面。MIT。",
+    "url": "https://github.com/jakedcl/bedroomtv",
+    "tags": [
+      "树莓派",
+      "ESP32-S3",
+      "YouTube",
+      "遥控器"
+    ],
+    "slug": "bedroom-tv",
+    "summary": "2026-12-28 建（created 02:57:28Z）。Python 标准库加纯 HTML，目标是 1GB 内存的 Pi 3。封面用旋钮面包板实拍；电视截图作者自认是脚本演示。",
+    "images": [
+      "/media/bedroom-tv/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "homepage": "",
+      "branch": "main",
+      "topics": [
+        "claude",
+        "esp32",
+        "raspberry-pi",
+        "remote-control",
+        "youtube"
+      ]
+    }
+  },
+  {
+    "title": "Deskbot：圆屏眼睛加两个舵机的桌面小机器人，固件和外壳都开源",
+    "channel": "GITHUB",
+    "author": "summer-exe",
+    "time": "2026-12-28T03:12:10Z",
+    "desc": "Waveshare ESP32-S3 圆屏 AMOLED 做眼睛，MG90S 舵机转头，PCA9685 驱动。face_loop 固件不联网就能动眼睛；voice_buddy 接 Grok Voice，喊名字才回应。外壳 STL、Fritzing 接线图和编译命令都在仓库，Apache-2.0。作者标明机身 CAD 和 NFC「肚皮点一下」还没定稿，文件还会变。58★。",
+    "url": "https://github.com/summer-exe/deskbot",
+    "tags": [
+      "ESP32-S3",
+      "桌面机器人",
+      "语音",
+      "3D打印"
+    ],
+    "slug": "deskbot",
+    "summary": "2026-12-07 建仓，今天 @aloneyue1988 推荐推 03:12Z 首见。58★ 10 fork。眼睛动画和接线图在库里，整机实拍在作者的 Instagram/YouTube 系列；CAD 与 NFC 作者自认 WIP。",
+    "images": [
+      "/media/deskbot/cover.jpg"
+    ],
+    "gh": {
+      "stars": 58,
+      "forks": 10,
+      "language": "C",
+      "homepage": "",
+      "branch": "main",
+      "topics": [
+        "3d-printing",
+        "amoled",
+        "arduino",
+        "deskbot",
+        "esp32",
+        "esp32-s3",
+        "grok",
+        "grokbot",
+        "open-hardware",
+        "open-hardware-electronics",
+        "robot",
+        "robotics",
+        "voice-assistant",
+        "voice-assistant-ai"
+      ]
+    }
+  },
+  {
+    "title": "SuperSpotX：ESP32-S3 触屏数字语音热点，一块 MMDVM 帽通六种模式",
+    "channel": "GITHUB",
+    "author": "lrizio",
+    "time": "2026-12-28T03:23:04Z",
+    "desc": "Waveshare ESP32-S3-Touch-LCD-5 加 MMDVM_HS_Hat，做成 D-STAR、YSF、DMR、P25、NXDN、M17 一次开一种的数字语音热点，带 Wi-Fi 和网页。仓库有 PlatformIO 固件、调制解调器 bin、3D 外壳和建站 PDF；照片是屏板背面、MMDVM 帽和 TF 转接板。GPL-2.0。",
+    "url": "https://github.com/lrizio/SuperSpotX",
+    "tags": [
+      "ESP32-S3",
+      "业余无线电",
+      "MMDVM",
+      "热点"
+    ],
+    "slug": "superspotx",
+    "summary": "2026-12-28 建（created 03:23:04Z，一次推上完整包）。建站 PDF 写了零件、接线和已知限制；外壳细节作者说尚未补完。封面用 MMDVM 帽实拍。",
+    "images": [
+      "/media/superspotx/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
   }
 ]
