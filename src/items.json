@@ -5950,5 +5950,66 @@
       "branch": "main",
       "topics": []
     }
+  },
+  {
+    "title": "SPI 从机课设：ESP32-S3 给 FPGA 喂字节，LED 亮着收",
+    "channel": "GITHUB",
+    "author": "pedhuy20",
+    "time": "2026-12-28T09:39:56Z",
+    "desc": "课设。ESP32-S3 当 SPI 主机，Mode 0、100 kHz，大约每 3 秒发一个字节，一轮 5 个。Arty A7-35T 上的 VHDL 从机用 100 MHz 时钟采样，低 4 位打到 LED，高 4 位送进 ILA。台面实拍里开发板叠在 Digilent 板上，杜邦线接着，红灯亮着。",
+    "url": "https://github.com/pedhuy20/spi-slave-fpga",
+    "tags": [
+      "ESP32",
+      "FPGA"
+    ],
+    "slug": "spi-slave",
+    "summary": "GitHub 建仓 2026-12-28 09:39:56Z。0★ 0 fork，VHDL，main，无许可证、无主题。封面用 docs/anh_nap_kit.jpg，木桌实拍。",
+    "images": [
+      "/media/spi-slave/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "VHDL",
+      "homepage": null,
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "床头城铁牌：便宜黄板显示下一班慕尼黑 S-Bahn",
+    "channel": "GITHUB",
+    "author": "mapeit04",
+    "time": "2026-12-28T10:16:48Z",
+    "desc": "便宜黄板（CYD）加自己打的黑壳，放在窗边当床头城铁牌。上面三班去慕尼黑，下面两班去施塔恩贝格，晚点用红字。车一开走，像素小火车带着一句情话滚过屏幕。固件问的是 MVG 接口，默认车站是高廷，可以改成自己的站。壳是 FreeCAD 参数模型，正面有一颗心。",
+    "url": "https://github.com/mapeit04/traincatcher",
+    "tags": [
+      "ESP32",
+      "显示",
+      "3D打印"
+    ],
+    "slug": "traincatcher",
+    "summary": "GitHub 建仓 2026-12-28 10:16:48Z。0★ 0 fork，C++，main，MIT。主题有 cheap-yellow-display、departure-board、freecad、mvg、s-bahn。封面用 docs/images/foto_abfahrten.jpg，窗边实拍，不是渲染。",
+    "images": [
+      "/media/traincatcher/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "homepage": null,
+      "branch": "main",
+      "topics": [
+        "3d-printing",
+        "bambu-lab",
+        "cheap-yellow-display",
+        "departure-board",
+        "esp32",
+        "freecad",
+        "mvg",
+        "platformio",
+        "s-bahn"
+      ]
+    }
   }
 ]
