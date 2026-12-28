@@ -5646,5 +5646,83 @@
       "branch": "main",
       "topics": []
     }
+  },
+  {
+    "title": "雪糕棍四轴臂：Blue Pill 手焊洞洞板，摇杆一步一步推舵机",
+    "channel": "GITHUB",
+    "author": "AbdallaElgaylani",
+    "time": "2026-12-28T04:39:03Z",
+    "desc": "叙利亚和苏丹学生工坊的个人作品，2025 年决赛第五。结构是雪糕棍加四颗舵机，主控 STM32F103C8T6 Blue Pill，驱动板是手焊的洞洞板。摇杆给方向、松手停住，脉宽按微秒步进。仓库有 CubeIDE 工程、引脚表和台面实拍（洞洞板走线、整机接线）。电位器主从模式作者写明修法还没上板验证，现在能用的是摇杆版。仓库没有许可证声明。",
+    "url": "https://github.com/AbdallaElgaylani/robotic-arm-workshop-2025",
+    "tags": [
+      "STM32",
+      "机械臂",
+      "舵机"
+    ],
+    "slug": "popsicle-arm",
+    "summary": "2026-12-28 建（created 04:39:03Z）。0★。封面用 Media/7.full_arm_connections.jpg 台面实拍，能看到雪糕棍臂、Blue Pill 和手焊板。",
+    "images": [
+      "/media/popsicle-arm/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "STM32F407 教学小车固件：编码器闭环、五轴臂、中文 OLED",
+    "channel": "GITHUB",
+    "author": "rabbitc999",
+    "time": "2026-12-28T04:46:42Z",
+    "desc": "给 WHEELTEC L150Pro_C30D 这块 STM32F407VET6 板写的固件。编码器测速加 PI 速度环，五自由度总线舵机臂能做末端逆解，SSD1306 中文菜单，串口同时有字符串命令和带 CRC32 的 HEX 帧，按 ROS 下位机来设计。仓库是完整 Keil/CMake 工程。封面正视实拍能看到摄像头云台、前部超声波和补光。MIT。",
+    "url": "https://github.com/rabbitc999/STM32F4-SmartCar",
+    "tags": [
+      "STM32",
+      "小车",
+      "机械臂"
+    ],
+    "slug": "stm32f4-smartcar",
+    "summary": "2026-12-28 建（created 04:46:42Z）。1★。封面用 doc/Image/robot-front-view.jpg 整机正视实拍。",
+    "images": [
+      "/media/stm32f4-smartcar/cover.jpg"
+    ],
+    "gh": {
+      "stars": 1,
+      "forks": 0,
+      "language": "C",
+      "homepage": "",
+      "branch": "master",
+      "topics": []
+    }
+  },
+  {
+    "title": "CYD 像素钟：每个数字是一个会眨眼的小人",
+    "channel": "GITHUB",
+    "author": "Mini2023",
+    "time": "2026-12-28T05:03:51Z",
+    "desc": "Cheap Yellow Display（ESP32-2432S028R）上的像素钟固件。每一位数字是一个小人，举着牌子，相同数字会同步眨眼。PlatformIO 工程，滑动切换七种模式，含番茄钟、计数、USB 看电脑占用、Wi-Fi 控 Spotify。仓库 12 月 25 日建，今天才在 X 上被推到眼前。推文实拍是浅灰壳、插着 USB-C 的板子，屏上正在走时间。1★，仓库没有许可证声明。",
+    "url": "https://github.com/Mini2023/ESP-r34-Clock",
+    "tags": [
+      "ESP32",
+      "CYD",
+      "时钟"
+    ],
+    "slug": "cyd-pixel-clock",
+    "summary": "X 首见 2026-12-28 05:03:51Z（@ahm3dhub 推开源链接，仓 created 12-25 13:10Z）。1★。封面用这条推文的台面实拍，仓库 docs 里是界面截图。",
+    "images": [
+      "/media/cyd-pixel-clock/cover.jpg"
+    ],
+    "gh": {
+      "stars": 1,
+      "forks": 0,
+      "language": "C++",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
   }
 ]
