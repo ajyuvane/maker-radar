@@ -6915,5 +6915,57 @@
       "branch": "main",
       "topics": []
     }
+  },
+  {
+    "title": "手里捏着的紫色学位帽",
+    "channel": "GITHUB",
+    "author": "CaptainAfabs",
+    "time": "2026-12-28T19:41:45Z",
+    "desc": "皇后大学迎新周的学位帽形直插板，一颗 74HC4060 自己振荡，八颗灯轮流闪，纽扣电池供电，不用写程序。紫色空板和焊好的成品都是实拍。频率按手册估算，示波器没测过。无许可证，0★。",
+    "url": "https://github.com/CaptainAfabs/TamBadgePCB",
+    "tags": ["PCB", "LED", "DIY"],
+    "slug": "tam-badge",
+    "summary": "仓创建 2026-12-28T19:41:45Z。0★ 0 fork，语言空，main，无许可证，topics 空。KiCad 在 hardware，gerber 和 bom 都在。封面用 images/finished_badge.jpg：手里捏着焊好的紫板，丝印 QUEEN'S O-WEEK，芯片 CD74HC4060E，八颗红黄灯。同目录 bare_board.jpg 是木桌上的空板，对得上外形。作者写明振荡大约 85 Hz，板子没上过示波器。",
+    "images": ["/media/tam-badge/cover.jpg"],
+    "gh": {"stars": 0, "forks": 0, "language": null, "homepage": "", "branch": "main", "topics": []}
+  },
+  {
+    "title": "窗框里那团二十四伏线",
+    "channel": "GITHUB",
+    "author": "sruetzler",
+    "time": "2026-12-28T19:49:06Z",
+    "desc": "Shelly Plus Uni 带动 24 伏直流窗机，原来的旋钮开关还留着，蓝牙墙开关也能开。方向互锁，开满 15 分钟会自己关上。盒子里的继电器和线束是实拍，作者说在原来的窗上测过。不是自研主控。软件 MIT，硬件 CERN-OHL-P-2.0，照片 CC BY 4.0，0★。",
+    "url": "https://github.com/sruetzler/shelly-24v-window-controller",
+    "tags": ["ESP32", "智能家居", "3D打印"],
+    "slug": "shelly-window",
+    "summary": "仓创建 2026-12-28T19:49:06Z。0★ 0 fork，语言 JavaScript，main。软件和配置 MIT，自有硬件/STL 是 CERN-OHL-P-2.0，照片 CC-BY-4.0。封面用 hardware/photos/assembled.jpg（约 470960 字节）：白盒子里两只 JQC-3FF 继电器、彩虹排线和扎带，不是渲染。作者写明 1.0.0 已在原来的窗上测过。docs/images/quick-guide.png 是 ChatGPT 画的，许可证也把它排除了，不要当封面。",
+    "images": ["/media/shelly-window/cover.jpg"],
+    "gh": {"stars": 0, "forks": 0, "language": "JavaScript", "homepage": "", "branch": "main", "topics": ["24v-dc", "3d-printing", "bluetooth", "bthome", "diy", "home-automation", "kicad", "open-hardware", "openscad", "relay", "shelly", "shelly-blu", "shelly-plus-uni", "smart-home", "window-controller"]}
+  },
+  {
+    "title": "拆开的门磁换了固件",
+    "channel": "GITHUB",
+    "author": "kuzin2006",
+    "time": "2026-12-28T19:35:42Z",
+    "desc": "给速卖通门磁换上 ESPHome，拆掉涂鸦云。板子是 WG-PCB68-V7，模组 CB3S（BK7231N）。开盖照对得上丝印和 20240314 日期码。不是自研板，别的改版引脚可能不同。无许可证，0★。",
+    "url": "https://github.com/kuzin2006/door_sensor_esphome_cb3s",
+    "tags": ["ESPHome", "传感器", "固件"],
+    "slug": "cb3s-door",
+    "summary": "仓创建 2026-12-28T19:35:42Z。0★ 0 fork，语言空，main，无许可证。封面用 images/pcb_top.jpg：绿板丝印 WG-PCB68-V7、日期 20240314，右侧蓝模组标 Model CB3S。作者说配置来自拆原厂固件 oem_bk7231n_gate_magnet 1.0.10。不是自研板。不要把标签上的序列号写进条目。",
+    "images": ["/media/cb3s-door/cover.jpg"],
+    "gh": {"stars": 0, "forks": 0, "language": null, "homepage": "", "branch": "main", "topics": []}
+  },
+  {
+    "title": "面包板上的两道眼睛",
+    "channel": "GITHUB",
+    "author": "latiddo",
+    "time": "2026-12-28T20:09:55Z",
+    "desc": "非官方补丁，让自己搭的 ESP32-S3 N16R8 面包板跑 Muse Gadgets 固件。屏上是 Ready 和两道青色条，旁边有麦、MAX98357 功放和喇叭。和 Meta 无关，只供个人非商用。Apache-2.0，0★。",
+    "url": "https://github.com/latiddo/muse-gadget-diy-esp32s3",
+    "tags": ["ESP32-S3", "DIY", "语音"],
+    "slug": "muse-diy",
+    "summary": "仓创建 2026-12-28T20:09:55Z。0★ 0 fork，语言 HTML（仓里主要是补丁和文档），main，Apache-2.0。封面用 docs/images/diy-muse-front.jpg：面包板上 ESP32-S3-N16R8 模组、SPI 小屏显示 Ready 和两道青色条、MAX98357 和喇叭、I2S 麦，USB 线插着。不是已收的 MuseDive（那个是蓝牙 HID 操作手机）。作者写明非官方、与 Meta/Muse 无关，按 Gadget SDK 只供个人非商用。",
+    "images": ["/media/muse-diy/cover.jpg"],
+    "gh": {"stars": 0, "forks": 0, "language": "HTML", "homepage": "", "branch": "main", "topics": ["ai-assistant", "diy", "esp-idf", "esp32-s3", "meta-muse", "muse"]}
   }
 ]
