@@ -6062,5 +6062,131 @@
       "branch": "main",
       "topics": []
     }
+  },
+  {
+    "title": "气压软管当保险杠：捏一下，机器人以为碰到了微动开关",
+    "channel": "GITHUB",
+    "author": "Algo-giti",
+    "time": "2026-12-28T11:12:41Z",
+    "desc": "BMP280 塞进 TPU 75A 打印的气密软管，管子被挤，气压变了，电路就把保险杠输入拉到地，跟微动开关一样。手机连 ESP32 看实时曲线、学阈值。装到机器人上可以换成 ATtiny85。作者写明台架上 ESP32 加传感器能用；成品软管、上车、以及拿掉 ESP32 只用 ATtiny，都还没测。不是认证安全装置。",
+    "url": "https://github.com/Algo-giti/BaroBumper",
+    "tags": [
+      "ESP32",
+      "传感器",
+      "3D打印",
+      "机器人"
+    ],
+    "slug": "baro-bumper",
+    "summary": "GitHub 建仓 2026-12-28 11:12:41Z。0★ 0 fork，C++，main，GPL-3.0。封面用 docs/bilder/foto-aufbau.jpg，洞洞板、ESP32、ATtiny 座和打印软管都在，是实拍。台架能用，成品软管和上车未测，写进摘要。",
+    "images": [
+      "/media/baro-bumper/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "homepage": null,
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "咖啡机显示线中间夹一块 ESP8266，全菜单进 Home Assistant",
+    "channel": "GITHUB",
+    "author": "Olaf-laboratory",
+    "time": "2026-12-28T11:36:23Z",
+    "desc": "在 Krups EA872 显示板和主板之间的命令线上夹一块 NodeMCU，帧照常转发，延迟大约 3 毫秒，机器自己的屏幕还能用。Home Assistant 能点浓缩、美式、卡布，选浓度和毫升，待机也能唤醒，煮完再关机。水位、渣盒、水槽状态也读得回来。作者在 EA872B10、面板固件 V1.9.10 上测过。全程本地，机器本身不上网。",
+    "url": "https://github.com/Olaf-laboratory/krups-ea872-coffee-machine-esphome",
+    "tags": [
+      "ESP8266",
+      "Home Assistant",
+      "ESPHome",
+      "智能家居"
+    ],
+    "slug": "krups-ea872",
+    "summary": "GitHub 建仓 2026-12-28 11:36:23Z。0★ 0 fork，C++，main，MIT。封面用 docs/inside-top.jpg，打开机器的实拍，不是渲染。",
+    "images": [
+      "/media/krups-ea872/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "homepage": "https://ko-fi.com/honza26255",
+      "branch": "main",
+      "topics": [
+        "coffee-machine",
+        "esp8266",
+        "esphome",
+        "home-assistant",
+        "krups",
+        "reverse-engineering"
+      ]
+    }
+  },
+  {
+    "title": "小圣巡场：给 ESP-Hi 机器狗加红金背甲和会看现场的摄像头",
+    "channel": "GITHUB",
+    "author": "jia-qiii",
+    "time": "2026-12-28T11:37:47Z",
+    "desc": "在乐鑫 ESP-Hi 四足上加红色背甲、金箍、金箍棒和卷尾。背甲里另放一块 ESP32-S3 和 OV3660，和原机分开供电。它会停下来看画面，再转身或迈步，并用小智语音说一句现场点评。已有白机可以只加改装件；从零做要先打原机结构。新增外观模型是 CC BY-NC 4.0，运动固件沿用小智 ESP32 的 MIT。",
+    "url": "https://github.com/jia-qiii/Xiaosheng-ESP-Hi",
+    "tags": [
+      "ESP32-S3",
+      "机器人",
+      "3D打印",
+      "语音"
+    ],
+    "slug": "xiaosheng-esp-hi",
+    "summary": "GitHub 建仓 2026-12-28 11:37:47Z。0★ 0 fork，C++，main。许可按文件：固件沿用小智 MIT / Apache，新增外观模型 CC BY-NC 4.0，白色原机结构来自 siduko/esp-hi。封面用 hardware/docs/img/xiaosheng.jpg，红金背甲实物照。",
+    "images": [
+      "/media/xiaosheng-esp-hi/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "homepage": null,
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "语音方块：120 毫米立方体里的房间节点，唤醒词在本地",
+    "channel": "GITHUB",
+    "author": "rossmarkflo",
+    "time": "2026-12-28T12:00:44Z",
+    "desc": "3D 打印的 120 毫米方块，ESP32-S3 做 Home Assistant 语音卫星，唤醒词在板上，音频交给 Assist。里面还有 12 颗灯环、SHT40、光照、可选毫米波、红外和 CC1101 433 MHz，硬件静音开关。载板 A 版用 INMP441，作者写明已装好在用；B 版 ReSpeaker 还没测。仓库 12 月 24 日就建了，Hackaday 今天报道，STL、KiCad 和手册都开着。",
+    "url": "https://github.com/rossmarkflo/voice-cube",
+    "tags": [
+      "ESP32-S3",
+      "Home Assistant",
+      "ESPHome",
+      "3D打印",
+      "语音",
+      "开源硬件"
+    ],
+    "slug": "voice-cube",
+    "summary": "首见 Hackaday 2026-12-28 12:00:44Z（https://hackaday.com/2026/12/28/the-cube-collective-is-listening/），仓创建 2026-12-24T20:14:21Z。0★ 0 fork，OpenSCAD，main。固件 MIT，外壳和 PCB CERN-OHL-S 2.0，手册 CC BY-SA 4.0。封面用 Hackaday 红方块实拍，仓内 PCB 图是渲染，不用。A 版已装在用，B 版未测。",
+    "images": [
+      "/media/voice-cube/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "OpenSCAD",
+      "homepage": "https://www.it-admins.com/lab-projects/voice-cube/",
+      "branch": "main",
+      "topics": [
+        "3d-printing",
+        "esp32",
+        "esp32-s3",
+        "esphome",
+        "home-assistant",
+        "kicad",
+        "open-hardware",
+        "voice-assistant"
+      ]
+    }
   }
 ]
