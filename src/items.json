@@ -6433,5 +6433,131 @@
       "branch": "main",
       "topics": []
     }
+  },
+  {
+    "title": "屏幕边缘的颜色爬上墙：ESP32 跟着 USB 把灯带点亮",
+    "channel": "GITHUB",
+    "author": "Jfizzel007",
+    "time": "2026-12-28T15:25:38Z",
+    "desc": "自己做的显示器灯带。Windows 小程序把画面边的颜色算出来，921600 波特经 USB 发给 ESP32，再点 WS2812B。作者写明真灯带在跑；机箱前面的 USB 偶尔卡住，插主板后面就稳。亮度会在灯带超过 2.5A 之前自己降下来。MIT，0★。",
+    "url": "https://github.com/Jfizzel007/Ambilight_ESP32",
+    "tags": [
+      "ESP32",
+      "灯",
+      "WS2812"
+    ],
+    "slug": "ambilight-esp32",
+    "summary": "仓创建 2026-12-28T15:25:38Z。0★ 0 fork，语言 C#，main，MIT。封面用 doku/Ambilight.jpg 显示器实拍。固件在 firmware/ambilight_esp32/ambilight_esp32.ino，电脑端是 C#。130 颗灯大约 135 帧，更快的显示器会丢帧。",
+    "images": [
+      "/media/ambilight-esp32/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C#",
+      "homepage": "",
+      "branch": "main",
+      "topics": [
+        "ambilight",
+        "arduino",
+        "csharp",
+        "dotnet",
+        "esp32",
+        "ws2812b"
+      ]
+    }
+  },
+  {
+    "title": "面包板当底盘：ESP8266 自己开热点，手机浏览器开车",
+    "channel": "GITHUB",
+    "author": "tahmin-siam009",
+    "time": "2026-12-28T15:26:02Z",
+    "desc": "NodeMCU、L298N 和一块 0.91 寸 OLED，两节电池绑在面包板顶上，木片和热熔胶把轮子粘在两侧。手机连它自己的热点，浏览器里前进后退、调速、按喇叭。600 毫秒没新指令就停车。MIT，1★。",
+    "url": "https://github.com/tahmin-siam009/ESP8266-WiFi-RC-Car",
+    "tags": [
+      "ESP8266",
+      "小车"
+    ],
+    "slug": "esp8266-wifi-rc-car",
+    "summary": "仓创建 2026-12-28T15:26:02Z。1★ 0 fork，语言 C++，main，MIT。封面用 images/top-view.webp 转的 JPEG，手持实拍。README 写明照片是作者原型，整理文档的人没有重新编译，也没有再上车测。左右电机共用一路 PWM。",
+    "images": [
+      "/media/esp8266-wifi-rc-car/cover.jpg"
+    ],
+    "gh": {
+      "stars": 1,
+      "forks": 0,
+      "language": "C++",
+      "homepage": "",
+      "branch": "main",
+      "topics": [
+        "arduino",
+        "esp8266",
+        "l298n",
+        "nodemcu",
+        "oled",
+        "rc-car",
+        "wifi"
+      ]
+    }
+  },
+  {
+    "title": "搁在 B&O 上的小屏：ESP32-C6 在局域网里按暂停",
+    "channel": "GITHUB",
+    "author": "jonasstrandstedt",
+    "time": "2026-12-28T16:01:13Z",
+    "desc": "微雪 ESP32-C6-Touch-LCD-1.47 触屏版，直接连局域网里的 Bang & Olufsen Mozart 设备，显示正在放的歌，也能暂停、切下一首、调音量和预设。不走云，也不用账号。Beoconnect Core 和 Beosound A5 作者测过，同平台的其他型号还没测。MIT，0★。",
+    "url": "https://github.com/jonasstrandstedt/esp32-mozart-remote",
+    "tags": [
+      "ESP32-C6",
+      "显示"
+    ],
+    "slug": "esp32-mozart-remote",
+    "summary": "仓创建 2026-12-28T16:01:13Z。0★ 0 fork，语言 C，main，MIT。封面用 docs/remote.jpg，小屏搁在 Beosound 上的实拍。必须是带触摸的那块板。编译说明只在 Linux 上试过，ESP-IDF 5.5。不是 B&O 官方项目。",
+    "images": [
+      "/media/esp32-mozart-remote/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C",
+      "homepage": "",
+      "branch": "main",
+      "topics": [
+        "bang-olufsen",
+        "beosound",
+        "esp-idf",
+        "esp32",
+        "esp32-c6",
+        "lvgl",
+        "remote-control",
+        "waveshare"
+      ]
+    }
+  },
+  {
+    "title": "窗帘链上的绿灯：ESP32-S3 板挂在墙上，电机自己数步",
+    "channel": "GITHUB",
+    "author": "Cian911",
+    "time": "2026-12-28T16:03:13Z",
+    "desc": "自己画的 Rev 0.2 板，丝印写着 @KeenOnTech，ESP32-S3-WROOM-1，USB-C，TMC2209 带动窗帘链条电机。ESPHome 进 Home Assistant，位置只数步，窗帘上没有传感器，漂了就推到头再同步。需要 ESPHome 2026.11.0 或更新。CC BY-NC-SA 4.0，1★。",
+    "url": "https://github.com/Cian911/esphome-smart-blinds",
+    "tags": [
+      "ESP32-S3",
+      "ESPHome",
+      "电机"
+    ],
+    "slug": "esphome-smart-blinds",
+    "summary": "仓创建 2026-12-28T16:03:13Z。1★ 0 fork，语言空，master，许可证 CC BY-NC-SA 4.0。封面用 images/mounted-controller.jpg 墙面安装实拍（绿灯、打印支架、链条电机）。板上还有 CH224A。点动不受已存的上下限约束。",
+    "images": [
+      "/media/esphome-smart-blinds/cover.jpg"
+    ],
+    "gh": {
+      "stars": 1,
+      "forks": 0,
+      "language": null,
+      "homepage": "",
+      "branch": "master",
+      "topics": []
+    }
   }
 ]
