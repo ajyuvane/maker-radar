@@ -5724,5 +5724,31 @@
       "branch": "main",
       "topics": []
     }
+  },
+  {
+    "title": "GameSir 中继盒：两块 ESP32-S3 把手机手柄变成电脑上的 Xbox 手柄",
+    "channel": "GITHUB",
+    "author": "ErrCode0987",
+    "time": "2026-12-28T06:16:25Z",
+    "desc": "GameSir X3 Type-C 直接插电脑不会被当成手柄，它要手机做 USB-PD 电源才会进入手柄模式。一块 ESP32-S3 N16R8 开发板扮手机（USB 主机 + PD 源），另一块 ESP32-S3 Super Mini 对电脑报成 Xbox 360（045E:028E），中间 UART 921600 传 16 字节帧。洞洞板手焊，3D 打印盒子卡在原来放手机的位置。作者确认电脑已认成 Xbox 360，按键和摇杆能用；便携外壳的 STL 还没打出来试装。固件、外壳和文档是用 Claude 写的。0★，仓库没有许可证。",
+    "url": "https://github.com/ErrCode0987/gamesir-relay",
+    "tags": [
+      "ESP32",
+      "游戏手柄",
+      "3D打印"
+    ],
+    "slug": "gamesir-relay",
+    "summary": "GitHub 建仓 2026-12-28 06:16:25Z。0★ 0 fork，C++，无许可证，默认分支 main。封面用仓内开盖实拍 docs/photos/inside.jpg（ESP32-S3、Super Mini、洞洞板和排线都在）。便携壳未试装，作者已写明。",
+    "images": [
+      "/media/gamesir-relay/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
   }
 ]
