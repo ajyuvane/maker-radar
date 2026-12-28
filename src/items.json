@@ -5269,5 +5269,190 @@
       "branch": "main",
       "topics": []
     }
+  },
+  {
+    "title": "空调狗去云化：ESP8266 固件让 AUX/Midea/Haier/TCL 空调只听本地网络",
+    "channel": "GITHUB",
+    "author": "zombu4",
+    "time": "2026-12-28T01:32:22Z",
+    "desc": "挂机空调 WiFi 加密狗刷这固件就不再连云：ESP8266 直讲 AUX/Midea/Haier/TCL 串口协议（AUX 档在 Della 真机实测），本地网页 UI、带版本 HTTP API+SSE、MQTT 带 Home Assistant 自动发现、1:1 TCP 调试桥、双 OTA；最多存 5 组 WiFi。reference 附 32KB AUX 协议逆向规格，hardware/ 有 3D 打印外壳 STL。source-available，个人非商用免费。",
+    "url": "https://github.com/zombu4/mini-split-buddy",
+    "tags": [
+      "ESP8266",
+      "家电改造",
+      "HomeAssistant",
+      "MQTT"
+    ],
+    "slug": "mini-split-buddy",
+    "summary": "2026-12-28 建（created 01:32:22Z，首发即 v2.0.0）。AUX 协议在真机 Della 上实测，附 32KB 协议逆向规格与 3D 打印外壳；source-available 个人非商用。",
+    "images": [],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "NM-EPD-420 墨水屏天气站：电池供电深睡，室内外传感器 + 24 小时曲线",
+    "channel": "GITHUB",
+    "author": "markseder",
+    "time": "2026-12-28T01:34:31Z",
+    "desc": "RockBase NM-EPD-420 4.2 寸墨水屏套上 ESP32-S3：电池供电 + deep sleep，室内 AHT20/DHT22 加室外数据经 Open-Meteo 出预报和 24 小时曲线，网页本地配网；docs 里板卡、电池仓、DHT22 接线全是实拍，英俄双语文档，GXEPD2 驱动。",
+    "url": "https://github.com/markseder/NM420-Weather",
+    "tags": [
+      "ESP32",
+      "天气站",
+      "墨水屏",
+      "低功耗"
+    ],
+    "slug": "nm420-weather",
+    "summary": "2026-12-28 建（created 01:34:31Z）。docs 带板卡/电池仓/接线实拍，英俄双语文档。",
+    "images": [
+      "/media/nm420-weather/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C",
+      "homepage": "",
+      "branch": "main",
+      "topics": [
+        "aht20",
+        "arduino",
+        "battery-powered",
+        "deep-sleep",
+        "dht22",
+        "e-ink",
+        "e-paper",
+        "epaper",
+        "esp32",
+        "esp32-s3",
+        "gxepd2",
+        "iot",
+        "low-power",
+        "nm-epd-420",
+        "open-meteo",
+        "ssd1619a",
+        "weather-station"
+      ]
+    }
+  },
+  {
+    "title": "Tailscale 塞进 $10 U 盘：ESP32-S3 无 PSRAM 跑通 VPN 网卡 + 旅行路由",
+    "channel": "GITHUB",
+    "author": "Player-96",
+    "time": "2026-12-28T01:35:49Z",
+    "desc": "$10 的 LILYGO T-Dongle-S3（或任何 4MB+ ESP32-S3）插电脑就是免驱动 USB 网卡：CDC-NCM 免客户端免管理员权限直连你的 Tailnet，同时开加密热点给手机。亮点是把标准实现要 2-8MB PSRAM 的 Tailscale 压进 320KB 内置 SRAM：流式解析 MapResponse、合并 DERP 帧收包、MSS 钳到 1220 防 PMTU 黑洞、lwIP 路由钩子里做 fail-close kill-switch；三种路由模式 + 内置 DNS/隧道泄漏审计 + 网页后台（12 组 WiFi 记忆 + 可选锁屏密码），release 有 M5Launcher 直刷 bin。",
+    "url": "https://github.com/Player-96/esp32-s3-pocket-tailscale",
+    "tags": [
+      "ESP32",
+      "VPN",
+      "网络",
+      "旅行路由"
+    ],
+    "slug": "esp32-s3-pocket-tailscale",
+    "summary": "2026-12-28 建（created 01:35:49Z）。约 120KB C 代码 + release v1.0.0 直刷 bin，topics 自带 wireguard/tailscale；单日新仓无实拍，实际效果待社区复刷验证。",
+    "images": [],
+    "gh": {
+      "stars": 1,
+      "forks": 0,
+      "language": "C",
+      "homepage": "",
+      "branch": "main",
+      "topics": [
+        "esp-idf",
+        "esp32-s3",
+        "lilygo",
+        "m5launcher",
+        "t-dongle-s3",
+        "tailscale",
+        "tinyusb",
+        "travel-router",
+        "vpn",
+        "wireguard"
+      ]
+    }
+  },
+  {
+    "title": "日蚀 Rishi：给 AI 写码配的棱镜桌灯，该你出手时才亮起",
+    "channel": "GITHUB",
+    "author": "1wpc",
+    "time": "2026-12-28T01:44:30Z",
+    "desc": "微雪 ESP32-C6-LCD-1.3 + 25.4mm 半透半反棱镜 + WS2812 16 灯环 + 两颗 MX 机械轴，3D 打印外壳 v5（body/back_cover/diffuser 全套 STL 加 STEP 总装）。电脑端监听 AI 编码会话：改文件、跑命令、要批准、出错、完成各有灯语和屏幕画面，棱镜里全息浮显；顺带番茄钟、日蚀钟、鱼缸彩蛋和额度显示。搭建步骤含 BOM 采购表（棱镜要有膜、轴要三脚五脚、胶用 B7000 别用 502），固件+电脑端+外壳源文件全开源。",
+    "url": "https://github.com/1wpc/rishi",
+    "tags": [
+      "ESP32",
+      "桌面摆件",
+      "3D打印",
+      "AI工具"
+    ],
+    "slug": "rishi",
+    "summary": "2026-12-28 建（created 01:44:30Z）。Waveshare ESP32-C6-LCD-1.3 + 分光棱镜 + 灯环 + 双机械键，全套 STL/STEP/固件/电脑端/搭建步骤开源；仓里图片是屏幕效果演示与结构图，无整机实拍。",
+    "images": [
+      "/media/rishi/cover.png"
+    ],
+    "gh": {
+      "stars": 2,
+      "forks": 0,
+      "language": "HTML",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "12V BLDC 逆变器工作台：XIAO ESP32-S3 闭环，台架实测有图有视频",
+    "channel": "GITHUB",
+    "author": "Dr-Ruby",
+    "time": "2026-12-28T02:10:55Z",
+    "desc": "12V 三相 BLDC 逆变器从仿真到台架：XIAO ESP32-S3 跑闭环固件，洞洞板台架实测照片 + 视频，Windows 端 Analog Discovery 2 监视器，KiCad 板级文档加单电机/四电机 PCB 渲染，附仿真报告 PDF——想入门自制逆变器闭环控制的可以照着搭。",
+    "url": "https://github.com/Dr-Ruby/bldc-motor-drive",
+    "tags": [
+      "ESP32",
+      "电机驱动",
+      "BLDC",
+      "台架实测"
+    ],
+    "slug": "bldc-motor-drive",
+    "summary": "2026-12-28 建（created 02:10:55Z）。台架实测照片 + 视频 + AD2 监视器 + 仿真报告 PDF，KiCad 文档与 PCB 渲染图齐。",
+    "images": [
+      "/media/bldc-motor-drive/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "SMK-37 救砖器：ESP32-S3 USB host 硬拉 JieLi 进 UBOOT 重装引导",
+    "channel": "GITHUB",
+    "author": "badvision",
+    "time": "2026-12-28T02:23:26Z",
+    "desc": "给 M-VAVE SMK-37 移植 A2DP sink + BLE MIDI 时把机器刷黑屏：ROM loader 活着但进不了 app、组合键也进不了下载模式。作者用 Heltec Wireless Tracker（ESP32-S3 USB host）在上电瞬间发 JieLi USB_KEY 0x16EF 强制进 UBOOT，再按 M-Flasher 的 vendor-SCSI 私有协议 dump 全 1MiB flash、重装 bootloader，免拆机救回真机；仓库含 1MiB flash dump 和安装脚本。",
+    "url": "https://github.com/badvision/mvave-rescue",
+    "tags": [
+      "ESP32",
+      "USB host",
+      "MIDI",
+      "修砖"
+    ],
+    "slug": "mvave-rescue",
+    "summary": "2026-12-28 建（created 02:23:26Z）。作者移植蓝牙刷黑真机后逆向 JieLi 救砖流程写成固件，chip key/flash ID 等细节都是第一手。",
+    "images": [],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
   }
 ]
