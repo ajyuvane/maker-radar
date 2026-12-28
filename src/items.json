@@ -4951,5 +4951,170 @@
       "homepage": "https://beowulf.karazajac.io",
       "branch": "main"
     }
+  },
+  {
+    "title": "The Oracle：按下生日的照相亭，热敏小票吐出你的 2027 运势",
+    "channel": "GITHUB",
+    "author": "lisawlf",
+    "time": "2026-12-27T23:46:27Z",
+    "desc": "树莓派新年占卜照相亭：触屏输生日、选个想多要一点的东西、摆姿势，热敏打印机当场吐一张带照片和 2027 运势的长长小票；整机离线可跑，Python 全套代码 + install.sh，实拍图和 12 秒演示视频都齐。",
+    "url": "https://github.com/lisawlf/the-oracle-raspberry-pi-project",
+    "tags": [
+      "树莓派",
+      "热敏打印",
+      "触屏",
+      "照相亭",
+      "离线"
+    ],
+    "slug": "oracle-photo-booth",
+    "summary": "2026-12-27 建仓，GitHub 新仓扫描窗内首见（23:46Z）。README 带实拍 booth.jpg、12 秒打印演示视频、完整 Python 代码与 install.sh，作者主页 lisawlf.com/oracle。0★ 新仓但成套可复刻，办公室/派对场景现成。",
+    "images": [
+      "/media/oracle-photo-booth/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "homepage": "https://lisawlf.com/oracle/",
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "AERIS：给 CYD 触摸屏塞一套精致天气站，免 API key 免云账号",
+    "channel": "GITHUB",
+    "author": "Plinty-hub",
+    "time": "2026-12-27T23:48:09Z",
+    "desc": "2.8 寸 240×320 触摸屏的 ESP32-2432S028（CYD）跑全套天气面板：24 小时温度曲线可拖动、逐时天气详情跟手、7 天预报、空气质量、缓冲动画图标；4MB flash 无 PSRAM，不接任何云；文档里的 gallery 直接从 ILI9341 GRAM 回读实拍，不是桌面 mock-up。",
+    "url": "https://github.com/Plinty-hub/aeris-weather-station",
+    "tags": [
+      "ESP32",
+      "CYD",
+      "天气站",
+      "触屏"
+    ],
+    "slug": "aeris-weather-station",
+    "summary": "2026-12-27 建仓，GitHub 新仓扫描窗内首见（23:48Z）。v1.0.1 的天气球动画修复记写得像开发日志（45×45 内存画布缓冲替代逐帧重绘）。CYD 是百元级常客板，README 即复刻指南。",
+    "images": [
+      "/media/aeris-weather-station/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "Halo Bridge：BenQ 屏幕挂灯改讲 MQTT，原装遥控器照常能用",
+    "channel": "GITHUB",
+    "author": "sebastienfouss",
+    "time": "2026-12-27T23:48:12Z",
+    "desc": "把一代 BenQ ScreenBar Halo 接进智能家居：ESP32-C3（ESPHome）走 UART 指挥 ESP32-S3，S3 用 2405MHz 直接跟灯体和遥控器通话，还学遥控器的方式回报状态帧；MQTT 客户端、Node-RED、HA 或一个脚本都能控，附网页控制台，wiring/pairing/protocol 文档全齐，原装遥控不受影响。",
+    "url": "https://github.com/sebastienfouss/halo-bridge-mqtt",
+    "tags": [
+      "ESP32",
+      "ESPHome",
+      "MQTT",
+      "Home Assistant",
+      "智能家居"
+    ],
+    "slug": "halo-bridge-mqtt",
+    "summary": "fork 自 ESPBoards/screenbar-halo-bridge v1.0.0 并保留原 README，新增 S3 状态回报帧 + C3 上的 MQTT 与网页控制。docs/img 有 halo-stack-photo.jpg 硬件堆叠实拍。2026-12-27 建仓，GitHub 新仓扫描窗内首见（23:48Z）。",
+    "images": [
+      "/media/halo-bridge-mqtt/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "Stream Deck+ 插上 ESP32-S3 变无线 HA 面板，旋钮触摸条全能用",
+    "channel": "GITHUB",
+    "author": "CoryC3K",
+    "time": "2026-12-27T23:58:41Z",
+    "desc": "Elgato Stream Deck+ 直插 ESP32-S3 的 USB host 口，板子自己当 USB 主机直连 Home Assistant：按键切灯/插座/风扇/场景/门锁/窗帘并实时显状态，旋钮调亮度音量温度，长按灯的键出色彩盘，触摸条即时显数值；浏览器打开板子地址就能改布局，中间不需要任何电脑。",
+    "url": "https://github.com/CoryC3K/esp32-stream-deck-plus",
+    "tags": [
+      "ESP32-S3",
+      "Stream Deck",
+      "USB",
+      "Home Assistant",
+      "控制面板"
+    ],
+    "slug": "esp32-stream-deck-plus",
+    "summary": "ESP32-S3 USB host 是主菜：固件 ESP-IDF（CMakeLists）+ 浏览器布局编辑器。docs/images 有 board-front.jpg / board-back.jpg 板子实拍。2026-12-27 建仓，GitHub 新仓扫描窗内首见（23:58Z）。",
+    "images": [
+      "/media/esp32-stream-deck-plus/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "FPV 模拟器遥控器：一块 ESP32 加两个摇杆，摔模拟器不心疼真机",
+    "channel": "GITHUB",
+    "author": "mirionix",
+    "time": "2026-12-28T00:17:15Z",
+    "desc": "自制 FPV 练习遥控：ESP32 读两路双轴摇杆，接电脑上的 FPV 模拟器练悬停和航线，炸机不花钱；实拍图 + 制作视频（YouTube Shorts）+ 英/阿塞拜疆双语说明，入门穿越机前最便宜的烧钱替代品。",
+    "url": "https://github.com/mirionix/fpv-sim-controller",
+    "tags": [
+      "ESP32",
+      "FPV",
+      "摇杆",
+      "自制遥控"
+    ],
+    "slug": "fpv-sim-controller",
+    "summary": "2026-12-28 建（GitHub 新仓扫描 00:17Z 窗内首见）。极简两文件仓：README + sim-controller.jpg 实拍，结构简单但真材实料能照着做。",
+    "images": [
+      "/media/fpv-sim-controller/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "BarePiphany：树莓派 4B 不装系统，裸跑 2B 大模型和目标检测",
+    "channel": "GITHUB",
+    "author": "AlirezaBeigiMech",
+    "time": "2026-12-28T00:21:10Z",
+    "desc": "没有 Linux，只有 Circle 裸机框架上的小内核：Pi 4B 直跑 Qwen3.5-2B 聊天、NanoDet 目标检测和 Camera Module 3 实时取景；同一套负载再跑 Linux 版做对比计时，results/ 有数据。README 里 llm.gif / camera.gif 都是真实运行录屏。",
+    "url": "https://github.com/AlirezaBeigiMech/barepiphany",
+    "tags": [
+      "树莓派",
+      "裸机",
+      "本地大模型",
+      "目标检测"
+    ],
+    "slug": "barepiphany",
+    "summary": "2026-12-28 建（GitHub 新仓扫描 00:21Z 窗内首见）。Circle bare-metal 框架（rsta2/circle），Makefile 构建，带 tests 与 Linux 对照组。0★ 新仓但 demo gif 与计时数据是硬证据。",
+    "images": [
+      "/media/barepiphany/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
   }
 ]
