@@ -6216,5 +6216,91 @@
       "branch": "main",
       "topics": []
     }
+  },
+  {
+    "title": "星星表情盒：两个键自己选，圆屏不猜你的心情",
+    "channel": "GITHUB",
+    "author": "meganammari",
+    "time": "2026-12-28T13:08:11Z",
+    "desc": "里斯本工作坊课设。Seeed XIAO ESP32-C3，Waveshare 1.28 寸圆屏（GC9A01），两颗按键，500 mAh 锂电池，黄色星星打印壳。25 个表情自己点，不推断情绪，也不跑模型。固件 MIT，外壳 STL 是 CC BY-NC。作者写明这份从档案里恢复的草图还没在板上重新编译验证，完整电源原理图也没核完。仓内有木桌实拍，但摄影另行保留版权，封面不转存。",
+    "url": "https://github.com/meganammari/mood-signal",
+    "tags": [
+      "ESP32-C3",
+      "显示",
+      "3D打印",
+      "课设"
+    ],
+    "slug": "mood-signal",
+    "summary": "仓创建 2026-12-28T13:08:11Z。0★ 0 fork，语言 C++，main，许可证 NOASSERTION（固件 MIT、外壳 CC BY-NC 4.0、文档 CC BY 4.0，摄影保留版权）。无封面。草图未在当前板上复测。",
+    "images": [],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "homepage": "",
+      "branch": "main",
+      "topics": [
+        "ai-education",
+        "arduino",
+        "creative-technology",
+        "digital-fabrication",
+        "esp32",
+        "interaction-design",
+        "physical-computing"
+      ]
+    }
+  },
+  {
+    "title": "木板超声小车：放下就找位置，再沿线开到墙",
+    "channel": "GITHUB",
+    "author": "joeljacob935-source",
+    "time": "2026-12-28T13:09:29Z",
+    "desc": "树莓派 Pico 两轮小车。四颗 HC-SR04，没有摄像头和陀螺仪。随机朝向放下后靠超声定位，开到看不见的目标放下东西，再沿胶带走到尽头。比赛五次 56.1 到 89.4 秒，限时 90 秒。电机经 4N25 光耦进 L298N，电池地和 Pico 地故意不接在一起。木板底盘、面包板、红外对管都有实拍。接线表和固件都在，无许可证。",
+    "url": "https://github.com/joeljacob935-source/echo-navigator",
+    "tags": [
+      "Pico",
+      "机器人",
+      "传感器",
+      "课设"
+    ],
+    "slug": "echo-navigator",
+    "summary": "仓创建 2026-12-28T13:09:29Z。0★ 0 fork，GitHub 语言显示 HTML（固件是 Arduino 草图），main，无许可证。封面用 images/robot_wiring.jpg 台面实拍（206742 字节）。",
+    "images": [
+      "/media/echo-navigator/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "轨道振动面包板：Nano 读加速度，ESP8266 拉蜂鸣器",
+    "channel": "GITHUB",
+    "author": "Nandan182",
+    "time": "2026-12-28T13:26:08Z",
+    "desc": "课设原型，还没上轨道。Arduino Nano 读 MPU6050，OLED 本地报警，ESP8266 NodeMCU 走 Wi-Fi 把数据送到 Express + SQLite，网页算 0 到 100 的轨道健康分。木桌面包板实拍能对上 Nano、ESP-12E、MPU6050 和蜂鸣器。固件在 firmware/，MIT，0★。",
+    "url": "https://github.com/Nandan182/rail-guard",
+    "tags": [
+      "ESP8266",
+      "传感器",
+      "课设"
+    ],
+    "slug": "rail-guard",
+    "summary": "仓创建 2026-12-28T13:26:08Z。0★ 0 fork，语言 TypeScript（板上是 Arduino 草图），main，MIT。封面用 docs/media/03-hardware-prototype.jpg 面包板实拍（249019 字节）。不是装在轨道上的成品。",
+    "images": [
+      "/media/rail-guard/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
   }
 ]
