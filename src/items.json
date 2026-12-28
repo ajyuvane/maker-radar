@@ -6559,5 +6559,65 @@
       "branch": "master",
       "topics": []
     }
+  },
+  {
+    "title": "课桌上一块小屏：Pico W 按着测心率，和血氧仪差几下",
+    "channel": "GITHUB",
+    "author": "Riveriiaa",
+    "time": "2026-12-28T16:51:22Z",
+    "desc": "Metropolia 的课设。Pico W，Crowtail 脉搏传感器接 GP26，SSD1306 的 SDA 在 GP14、SCL 在 GP15，旋转编码器在 GP10/GP11。菜单有心率、HRV、Kubios 和最近三条记录。跟血氧仪比了五次，差 2 到 4 下。HRV 没做验证，也不是医疗器械。无许可证，0★。",
+    "url": "https://github.com/Riveriiaa/micropicobeast",
+    "tags": [
+      "Raspberry Pi Pico",
+      "传感器",
+      "MicroPython"
+    ],
+    "slug": "micropicobeast",
+    "summary": "仓创建 2026-12-28T16:51:22Z。0★ 0 fork，语言 Python，main，无许可证。封面用 docs/recording.jpg，测 HRV 倒计时的屏实拍。课堂只核了心率，没核 HRV。Kubios 的 MQTT 代理和课程数据库不在仓里。",
+    "images": [
+      "/media/micropicobeast/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "homepage": "",
+      "branch": "main",
+      "topics": [
+        "embedded-systems",
+        "heart-rate",
+        "hrv",
+        "iot",
+        "micropython",
+        "oled-display",
+        "raspberry-pi-pico"
+      ]
+    }
+  },
+  {
+    "title": "纸盘当码盘：STM32 听着振动，判断电机停没停",
+    "channel": "GITHUB",
+    "author": "shadab-uchiha",
+    "time": "2026-12-28T17:18:46Z",
+    "desc": "STM32L432KC 面包板，ADXL345 走 SPI 听振动，纸盘加光电管数转速，L298N 驱动小电机，OLED 显示。学了 20 个窗之后，转着的相似度是 100%，停了是 0%。轴承磨损没测。无许可证，0★。",
+    "url": "https://github.com/shadab-uchiha/STM32-EdgeAI-Motor-Monitoring",
+    "tags": [
+      "STM32",
+      "传感器",
+      "电机"
+    ],
+    "slug": "stm32-motor-edge-ai",
+    "summary": "仓创建 2026-12-28T17:18:46Z。0★ 0 fork，语言 C，main，无许可证。封面用 prototype.webp 台面实拍（面包板、纸盘码盘、L298N、插线板）。屏上标题 MOTOR CONDITION 和固件 OLED_Show 对得上。只测了转和停，没测故障。",
+    "images": [
+      "/media/stm32-motor-edge-ai/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
   }
 ]
