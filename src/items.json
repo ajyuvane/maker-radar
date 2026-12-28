@@ -6011,5 +6011,56 @@
         "s-bahn"
       ]
     }
+  },
+  {
+    "title": "八路继电器板：拉高 GPIO 点不着，得移位",
+    "channel": "GITHUB",
+    "author": "blanquet03",
+    "time": "2026-12-28T10:56:48Z",
+    "desc": "市售 USB-C 八路继电器板的针脚笔记，不是作者自己画的板。八只蓝色 Songle 继电器走 74HC595，八路隔离输入走 74HC165，时钟还共用，所以拉高某个 GPIO 并不会吸合继电器。木桌实拍，模组丝印是 ESP-32E。示例含 Modbus RTU 从机。市电侧自己负责，作者写明这套笔记不是唯一保护。",
+    "url": "https://github.com/blanquet03/esp32-x8-relay-board",
+    "tags": [
+      "ESP32",
+      "智能家居"
+    ],
+    "slug": "x8-relay-notes",
+    "summary": "GitHub 建仓 2026-12-28 10:56:48Z。0★ 0 fork，C++，main，MIT。封面 images/board.jpg，木纹桌面实拍，不是渲染。原理图名 ESP32_Relay_X8_Modbus，常当作 LCTech 八路板卖，作者声明与厂家无关。",
+    "images": [
+      "/media/x8-relay-notes/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "homepage": null,
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "枣盒门锁：铁盒里的 ESP32，门外刷卡也能开",
+    "channel": "GITHUB",
+    "author": "omkarlhr9595",
+    "time": "2026-12-28T11:03:47Z",
+    "desc": "门框上拧着 12V 电磁锁，自制木挡块卡在锁舌后面。门外 RC522 走网线，从门上原有的孔伸出来刷卡。控制箱是一只装过椰枣的铁盒，绿灯亮着，里面是按钮、继电器和两路电源。手机网页输六位 PIN、NFC 快捷指令、Stream Deck 按键都能开。不钻孔。固件是一块普通 ESP32 的 Arduino 草图，项目在仓库的 door/ 子目录。",
+    "url": "https://github.com/omkarlhr9595/hobbie",
+    "tags": [
+      "ESP32",
+      "智能家居",
+      "传感器"
+    ],
+    "slug": "date-tin-lock",
+    "summary": "GitHub 建仓 2026-12-28 11:03:47Z。1★ 0 fork，C++，main，MIT。门锁在子目录 door/。封面用 docs/door/photos/lock-installed.jpg，门框实拍，电磁锁和木挡块都在，不是渲染。",
+    "images": [
+      "/media/date-tin-lock/cover.jpg"
+    ],
+    "gh": {
+      "stars": 1,
+      "forks": 0,
+      "language": "C++",
+      "homepage": null,
+      "branch": "main",
+      "topics": []
+    }
   }
 ]
