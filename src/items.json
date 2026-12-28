@@ -6302,5 +6302,136 @@
       "branch": "main",
       "topics": []
     }
+  },
+  {
+    "title": "十五个舵机摊在桌上：鸭子的底板背面还飞着一根供电线",
+    "channel": "GITHUB",
+    "author": "WhiteCodeLabbyZQF",
+    "time": "2026-12-28T13:42:09Z",
+    "desc": "MicroDuck S288 V1：在 Pollen Robotics 骨架上换 15 颗宇树 S288，CH32V203 底板加树莓派 4B。舵机总线和底板背面是实拍，整机四视图是 CAD。作者写明 V1 舵机 12V 要飞线，强化学习步态还没开源。固件 Apache-2.0，结构和 PCB 是 CC BY-NC-SA，0★。",
+    "url": "https://github.com/WhiteCodeLabbyZQF/MicroDuck-S288-OpenHardware",
+    "tags": [
+      "机器人",
+      "树莓派",
+      "PCB",
+      "3D打印",
+      "开源硬件"
+    ],
+    "slug": "microduck-s288",
+    "summary": "仓创建 2026-12-28T13:42:09Z。0★ 0 fork，语言 C，main，代码 Apache-2.0，硬件 CC BY-NC-SA 4.0。封面用 assets/images/servo_bus_wiring.jpg 舵机总线实拍（461043 字节）。README 里的整机四视图和轴测是 CAD，不是实拍。作者称底板已做 110.4 Hz 闭环，本站未复测。",
+    "images": [
+      "/media/microduck-s288/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "按住才说话：面包板上的 ESP32 把问题送到自己的服务器",
+    "channel": "GITHUB",
+    "author": "RossKvit",
+    "time": "2026-12-28T14:06:25Z",
+    "desc": "按住录音键说乌克兰语，松手后回答从喇叭播出来。板子只负责听和说，理解走同一 Wi-Fi 里的 FastAPI，Gemini 出文字，Piper 在本地合成。面包板实拍上 OLED 写着 READY。作者写明板子手测过。无许可证，0★。",
+    "url": "https://github.com/RossKvit/esp32-Ai-assistant",
+    "tags": [
+      "ESP32",
+      "语音",
+      "音频"
+    ],
+    "slug": "esp32-ptt-assistant",
+    "summary": "仓创建 2026-12-28T14:06:25Z。0★ 0 fork，语言 Python（服务器；板上是 PlatformIO），main，无许可证。封面用 docs/assembled.jpg 面包板实拍（265245 字节）。语音理解不在板上。",
+    "images": [
+      "/media/esp32-ptt-assistant/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "四颗蓝键的贪吃蛇：ESP32-C3 面包板上写着 Push to start",
+    "channel": "GITHUB",
+    "author": "GeForce-daksh",
+    "time": "2026-12-28T14:44:02Z",
+    "desc": "旧 Arduino 贪吃蛇移植到 ESP32-C3，128×64 SPI OLED 加四个按下接地的键。高分从 EEPROM 换成 Preferences。手持面包板实拍，屏上是蛇和 Push to start。无许可证，0★。",
+    "url": "https://github.com/GeForce-daksh/esp32c3-oled-snake",
+    "tags": [
+      "ESP32-C3",
+      "显示",
+      "游戏"
+    ],
+    "slug": "oled-snake",
+    "summary": "仓创建 2026-12-28T14:44:02Z。0★ 0 fork，语言 C++，main，无许可证。封面用 Image.jpg 手持面包板实拍（1947259 字节）。",
+    "images": [
+      "/media/oled-snake/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "继电器有多慢：ESP32-S3 量十次吸合和释放",
+    "channel": "GITHUB",
+    "author": "dimamarjandeveloper",
+    "time": "2026-12-28T14:46:00Z",
+    "desc": "ESP32-S3 用 2N2222 驱动继电器模块，GPIO17 盯触点第一次变电平。十次平均吸合约 3.59 毫秒、释放约 4.22 毫秒，是作者串口输出，本站没复测。面包板实拍能对上 ESP32、继电器模块和杜邦线。无许可证，0★。",
+    "url": "https://github.com/dimamarjandeveloper/ESP32-LED-RELEY-TIMING",
+    "tags": [
+      "ESP32-S3",
+      "传感器"
+    ],
+    "slug": "relay-timing",
+    "summary": "仓创建 2026-12-28T14:46:00Z。0★ 0 fork，语言 C++，main，无许可证。封面用 images/breadboard.png 转的 JPEG（303336 字节）。测量数字来自作者 README 的串口样例。",
+    "images": [
+      "/media/relay-timing/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "两根铂电阻，一块打印壳：开盖能看见两块 MAX31865",
+    "channel": "GITHUB",
+    "author": "swalker2600",
+    "time": "2026-12-28T15:10:18Z",
+    "desc": "ESP32-C3 加两块 MAX31865，读两根三线 PT100，2 寸屏画温度和曲线，还有网页和 JSON。一节 18650，按钮开机，电压低了自己放开电源，壳里没有充电电路。打印壳实拍，开盖能对上紫板、洞洞板和电池。GPL-3.0，0★。",
+    "url": "https://github.com/swalker2600/rtd-reader",
+    "tags": [
+      "ESP32-C3",
+      "传感器",
+      "3D打印"
+    ],
+    "slug": "rtd-reader",
+    "summary": "仓创建 2026-12-28T15:10:18Z。0★ 0 fork，语言 C，main，GPL-3.0。封面用 images/rtd-reader.jpg 打印壳实拍（251719 字节）。三线探头要先改 MAX31865 跳线，README 写了隐藏连线要割断。",
+    "images": [
+      "/media/rtd-reader/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
   }
 ]
