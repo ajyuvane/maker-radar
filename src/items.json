@@ -6818,5 +6818,102 @@
         "sensor-fusion"
       ]
     }
+  },
+  {
+    "title": "手里捏着的圆屏小情绪",
+    "channel": "GITHUB",
+    "author": "mitcr006",
+    "time": "2026-12-28T18:27:33Z",
+    "desc": "Waveshare 1.75 寸圆 AMOLED 上的开源 fidget，ESP-IDF，本地就能改表情和动画。手里实拍，屏上写着 BOG。固件里有 MET A BOG! 和 BOG.FIDGET。仓是 12-22 建的，这条按 X 首见时间记。成品套件还在等名单，不是自研板。GPL-3.0，14★。",
+    "url": "https://github.com/mitcr006/bog.cool",
+    "tags": [
+      "ESP32-S3",
+      "显示",
+      "传感器"
+    ],
+    "slug": "bog-fidget",
+    "summary": "X 首见 @Alacritic_Super 2026-12-28T18:27:33Z，仓创建 2026-12-22T22:33:30Z，pushed 2026-12-27T11:35:10Z。14★ 1 fork，语言 C，main，GPL-3.0，homepage https://bog.cool，topics diy/esp-idf/esp32/esp32-s3/fidget/lvgl/maker/open-source。封面用推文海报（手里圆屏，屏上 BOG），不要用官网那张卡通恐龙。固件 face_engine.c 有 \"MET A BOG!\"，settings.c 有 \"GO TO BOG.FIDGET\"。板子是市售 Waveshare ESP32-S3-Touch-AMOLED-1.75C，Kconfig 区分 Bog Classic 和带 GPIO17 振动马达的 Bog Pulse。",
+    "images": [
+      "/media/bog-fidget/cover.jpg"
+    ],
+    "gh": {
+      "stars": 14,
+      "forks": 1,
+      "language": "C",
+      "homepage": "https://bog.cool",
+      "branch": "main",
+      "topics": [
+        "diy",
+        "esp-idf",
+        "esp32",
+        "esp32-s3",
+        "fidget",
+        "lvgl",
+        "maker",
+        "open-source"
+      ]
+    }
+  },
+  {
+    "title": "校园木桌上的相扑机器人",
+    "channel": "GITHUB",
+    "author": "jana-kandil",
+    "time": "2026-12-28T18:36:28Z",
+    "desc": "MSA 大学课设，PETG 打印的两轮相扑，ESP32-S3 加三颗 VL53L1X、四路红外看白边。校徽前木桌和相扑圈都是实拍。固件状态串是 BO3BO3 / THE SUMO ROBOT。作者写明真圈标定和策略调参还没做完，Wi-Fi 密码是占位符。0★，无许可证。",
+    "url": "https://github.com/jana-kandil/autonomous-sumo-robot",
+    "tags": [
+      "ESP32-S3",
+      "机器人",
+      "3D打印"
+    ],
+    "slug": "sumo-robot",
+    "summary": "仓创建 2026-12-28T18:36:28Z。0★ 0 fork，语言 C++，main，无许可证，topics 3d-printing/arduino/cad/esp32-s3/mechatronics/robotics/student-project/sumo-robot/vl53l1x。封面用 media/photos/robot-01.jpg 木桌实拍（贴纸写着 MECHATRONICS，背景是 MSA LOVES YOU）。视频 clip-02 里它在白边相扑圈对另一台车。固件 BO3BO3_SumoRobot.ino 有 VL53L1X、Mux 0x70、OLED 0x3C，屏文案 RobotName BO3BO3 / RobotSubtitle THE SUMO ROBOT。README 写明真圈上的传感器标定和策略调参还没做完，海报数字是设计值；Wi-Fi 密码和 API token 是 REPLACE_ME。",
+    "images": [
+      "/media/sumo-robot/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "homepage": "",
+      "branch": "main",
+      "topics": [
+        "3d-printing",
+        "arduino",
+        "cad",
+        "esp32-s3",
+        "mechatronics",
+        "robotics",
+        "student-project",
+        "sumo-robot",
+        "vl53l1x"
+      ]
+    }
+  },
+  {
+    "title": "打字机印出一只细线狗",
+    "channel": "GITHUB",
+    "author": "tofergregg",
+    "time": "2026-12-28T18:40:59Z",
+    "desc": "RP2350 插在 Wheelwriter Series II 的选件总线上，电脑能让它印字，也能把按键送出来。作者说在 30 Series II 和 1500 上测过。演示视频里纸上换了字体，还印了一只细线狗。仓内图是机械核对图，封面用视频帧。Windows 和 Linux 上位机还没做。MIT，0★。",
+    "url": "https://github.com/tofergregg/IBM-Wheelwriter-Series-II-Hack",
+    "tags": [
+      "RP2350",
+      "PCB",
+      "键盘"
+    ],
+    "slug": "wheelwriter-hack",
+    "summary": "仓创建 2026-12-28T18:40:59Z。0★ 0 fork，语言 C，main，MIT，topics 空。固件在 firmware/rp2350，板定义是 waveshare_rp2350b_plus_w。KiCad 在 hardware/rev-c，仓内预览是机械核对图不是实拍。封面用演示视频 https://youtu.be/RtRyDacl7ms 的 maxres 帧：纸上印着字体切换说明和一只细线狗。作者写明在 Wheelwriter 30 Series II 和 1500 上测过。software/windows 和 software/linux 标了 to do，macOS 编辑器在仓里。",
+    "images": [
+      "/media/wheelwriter-hack/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
   }
 ]
