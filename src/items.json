@@ -6188,5 +6188,33 @@
         "voice-assistant"
       ]
     }
+  },
+  {
+    "title": "腕上的课设盒子：抽搐样动作连报三次，才发一条 Telegram",
+    "channel": "GITHUB",
+    "author": "SaadiyaFarheen",
+    "time": "2026-12-28T13:03:50Z",
+    "desc": "印度课设。透明餐盒里一块 ESP32-S3（N16R8），I2C 上挂 MPU6050 和 MAX30102，AD8232 的模拟输出进 GPIO 4，SSD1306 显示状态，3.7 V 锂电池供电。每 10 秒算 16 个特征，板上跑 16-8-2 的 int8 小网络。连续 3 个窗口像抽搐，Wi-Fi 版才让电脑上的 Python 发 Telegram。作者写明不是医疗器械，也没临床验证。93.8% 来自 3 个人的模拟抽动；公开数据集 SeizeIT2 只抓到 25/48，12 小时约 5.6 次误报。固件和采集脚本都在。",
+    "url": "https://github.com/SaadiyaFarheen/wearable-seizure-detection",
+    "tags": [
+      "ESP32-S3",
+      "传感器",
+      "TinyML",
+      "可穿戴",
+      "课设"
+    ],
+    "slug": "seizure-wrist",
+    "summary": "仓创建 2026-12-28T13:03:50Z。0★ 0 fork，GitHub 语言 Python（板上固件是 Arduino 草图），main，无许可证。封面用 images/prototype/top_view.jpg 实拍（359032 字节）。不是医疗器械，未临床验证，准确率是模拟抽动的初步数字。",
+    "images": [
+      "/media/seizure-wrist/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
   }
 ]
