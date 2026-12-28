@@ -5834,5 +5834,121 @@
       "branch": "main",
       "topics": []
     }
+  },
+  {
+    "title": "空置房停电盒：ESP32-S3 加 4G，断电和降温自己打电话",
+    "channel": "GITHUB",
+    "author": "113hash",
+    "time": "2026-12-28T08:09:09Z",
+    "desc": "Waveshare ESP32-S3-A7670E-4G 装在接线盒里，外接棒状天线、DHT22 和两根 DS18B20。断电大约半秒能发现，10 分钟后发短信和邮件，60 分钟后打电话放语音。温度每 5 分钟测一次，降到 8°C 也会打。自带电池，作者说查询间隙大约 11 mA，能撑 8 到 11 天。固件 V1.0.0，Arduino-ESP32 4.0.0，MIT。不是认证报警器。",
+    "url": "https://github.com/113hash/lte-power-temp-monitor",
+    "tags": [
+      "ESP32-S3",
+      "传感器",
+      "智能家居"
+    ],
+    "slug": "lte-power-monitor",
+    "summary": "GitHub 建仓 2026-12-28 08:09:09Z。0★ 0 fork，C++，默认分支 main，MIT。封面用 docs/photos/komplett.jpg。硬件是 Waveshare ESP32-S3-A7670E-4G V2.0。语音文件另有许可（Amy CC BY-SA 4.0，Thorsten CC0）。",
+    "images": [
+      "/media/lte-power-monitor/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "homepage": null,
+      "branch": "main",
+      "topics": [
+        "arduino",
+        "esp32",
+        "esp32-s3",
+        "lte",
+        "power-outage-alert",
+        "power-outage-monitoring",
+        "power-outages",
+        "sms",
+        "temperature-alarm",
+        "temperature-and-humidity-monitoring",
+        "temperature-monitoring"
+      ]
+    }
+  },
+  {
+    "title": "花盆空气计：面包板 ESP32，小屏写着 Air is Fair",
+    "channel": "GITHUB",
+    "author": "smith-willson",
+    "time": "2026-12-28T08:32:01Z",
+    "desc": "DHT22 接 GPIO4，MQ-135 模拟脚接 GPIO34，SH1106 128×64 走 I2C。屏上能看到 IP、温度湿度和一张笑脸。ESP32 自己开网页，两秒拉一次 JSON。MQ-135 是反向输出，作者写了要先热几分钟再改阈值。MIT，一块 ino，引脚表在 README。",
+    "url": "https://github.com/smith-willson/esp32-smart-plant-monitor",
+    "tags": [
+      "ESP32",
+      "传感器"
+    ],
+    "slug": "plant-air-monitor",
+    "summary": "GitHub 建仓 2026-12-28 08:32:01Z。0★ 0 fork，C++，main，MIT，无主题。封面用仓库根目录 whole setup.jpeg。实拍是花园花盆边的面包板，不是渲染。",
+    "images": [
+      "/media/plant-air-monitor/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "homepage": null,
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "阳台太阳能墨水屏：微雪 3.97 寸显示德业逆变器",
+    "channel": "GITHUB",
+    "author": "vantechcorner",
+    "time": "2026-12-28T08:40:53Z",
+    "desc": "Waveshare ESP32-S3-ePaper-3.97 的 800×480 墨水屏固件，数据从 MQTT、Home Assistant 或 Solar Monitor API 来。三页：总览、能量流向加 24 小时曲线、电压电流明细，横竖都能转。实拍搁在木架上，旁边一块锂电池，屏上日期是 12 月 28 日星期一 12:28，光伏 2708 W、家里 1595 W。ESP-IDF 5.5.4，也写了 platformio.ini。MIT。",
+    "url": "https://github.com/vantechcorner/ESP32-S3-ePaper-3.97",
+    "tags": [
+      "ESP32-S3",
+      "墨水屏",
+      "Home Assistant",
+      "MQTT"
+    ],
+    "slug": "solar-epaper",
+    "summary": "GitHub 建仓 2026-12-28 08:40:53Z。0★ 0 fork，C，main，MIT。封面用 docs/device-photo.jpg。预览图是界面稿，封面是真机。",
+    "images": [
+      "/media/solar-epaper/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C",
+      "homepage": null,
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "双电芯监测板：ESP32 量电压电流，三个继电器带负载",
+    "channel": "GITHUB",
+    "author": "shub2789",
+    "time": "2026-12-28T09:13:55Z",
+    "desc": "两节锂电加 BMS，ACS712 量电流，分压量电压，DHT11 量环境温湿度。16×2 LCD 和蜂鸣器断网也能响。三个继电器带风扇、灯和电阻负载，云端走 Firebase，本地模式默认不开 Wi-Fi。这是一份 B.Tech 课设，洞洞板实拍和标注图都在。仓库里的 Arduino 整理版作者写明还没在这块板上复测。没写许可证。",
+    "url": "https://github.com/shub2789/iot-battery-monitoring",
+    "tags": [
+      "ESP32",
+      "传感器",
+      "电源"
+    ],
+    "slug": "iot-battery",
+    "summary": "GitHub 建仓 2026-12-28 09:13:55Z。0★ 0 fork，C++，main，无主题、无许可证。封面用 docs/images/main-unit.jpg。台面照上的 LCD 还停在 Hello World，是 bring-up，不是最终界面。固件改动未经实板复测。",
+    "images": [
+      "/media/iot-battery/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "homepage": null,
+      "branch": "main",
+      "topics": []
+    }
   }
 ]
