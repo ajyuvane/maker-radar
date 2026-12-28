@@ -5116,5 +5116,158 @@
       "branch": "main",
       "topics": []
     }
+  },
+  {
+    "title": "MuseDive：一块 ESP32 当蓝牙鼠标键盘，让 AI Agent 替你操作 iPhone",
+    "channel": "GITHUB",
+    "author": "notef-neighbor",
+    "time": "2026-12-28T00:28:00Z",
+    "desc": "ESP32 板子冒充蓝牙鼠标键盘配对 iPhone，Muse 看屏幕、发指令，点按滑动输入全自动，免越狱；固件 musedive-hid 是 ESP-IDF 工程（ESP32/S3/C3/C6 四种 sdkconfig，带 XIAO ESP32S3 板级配置），文档站 esp-web-tools 网页直刷；iOS 端 Swift 全开源，App Store 可装也有未签名 IPA，docs/ 连 BOARD-PROTOCOL 和 API 参考都齐。",
+    "url": "https://github.com/notef-neighbor/musedive-iphone",
+    "tags": [
+      "ESP32",
+      "蓝牙HID",
+      "AI Agent",
+      "iOS"
+    ],
+    "slug": "musedive",
+    "summary": "2026-12-28 收（@777iiikk 中文推荐推 00:28Z 首见）。Meta Muse agent 生态的第三方硬件桥，182★ 42 fork，12-16 建仓，README+日文文档+性能基准齐全。",
+    "images": [
+      "/media/musedive/cover.jpg"
+    ],
+    "gh": {
+      "stars": 182,
+      "forks": 42,
+      "language": "Swift",
+      "homepage": "",
+      "branch": "main",
+      "topics": [
+        "ai-agent",
+        "app-store",
+        "automation",
+        "esp32",
+        "hands-free",
+        "ios",
+        "iphone",
+        "muse",
+        "skydive",
+        "voice-control"
+      ]
+    }
+  },
+  {
+    "title": "ESP32 裸接 CAN 总线：一只二极管几个电阻，不要收发器芯片",
+    "channel": "GITHUB",
+    "author": "techienortherner",
+    "time": "2026-12-28T00:39:39Z",
+    "desc": "把 ESP32 的地接到 CANL，普通 GPIO 就能读出总线差分电平：发送经一只二极管打进 CANH，接收走分压加 DAC 自校准（上电找翻转码，退到 0.7V 标准窗口），GPIO 矩阵反相后原版 TWAI 驱动照用。实板自发自收 125k/250k/500k/1M 四档各 1000 帧全过；诚实标注还没接第二节点，ngspice 仿真脚本入库，docs/schematic.svg 完整电路。",
+    "url": "https://github.com/techienortherner/esp32-can-no-transceiver",
+    "tags": [
+      "ESP32",
+      "CAN",
+      "极简硬件",
+      "TWAI"
+    ],
+    "slug": "can-no-transceiver",
+    "summary": "2026-12-28 建（GitHub 新仓扫描 00:39Z 窗内首见）。一板实测 4000 帧 loopback + ngspice 仿真双验证。0★ 新仓，封面用仓库原理图渲染。",
+    "images": [
+      "/media/can-no-transceiver/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "homepage": "",
+      "branch": "main",
+      "topics": [
+        "can-bus",
+        "electronics",
+        "esp-idf",
+        "esp32",
+        "ngspice",
+        "twai"
+      ]
+    }
+  },
+  {
+    "title": "RC Cybertruck：ESP32 模仿 27MHz 遥控器，玩具车连上 Wi-Fi 就能开",
+    "channel": "GITHUB",
+    "author": "lg",
+    "time": "2026-12-28T00:53:42Z",
+    "desc": "圣诞玩具 RC Cybertruck 原车原遥控一颗螺丝没动：RTL-SDR 录下原装遥控 8 个动作的 27MHz 信号并解码，ESP32-S3 直接复现射频让车听话，板载摄像头 Wi-Fi 直播车顶视角，网页方向键开车，松键 300ms 内自动停。README 有 42 分钟从抓信号到跑起来的完整时间线，images/ 全是实拍，Bun 一条命令起控制页。",
+    "url": "https://github.com/lg/rc-car",
+    "tags": [
+      "ESP32",
+      "射频",
+      "RTL-SDR",
+      "遥控车"
+    ],
+    "slug": "rc-car",
+    "summary": "2026-12-28 建（作者 @lg 推文 00:53Z 首见，附四张实拍图）。27MHz OOK 仿遥控 + 摄像头直播，全流程实拍记录，免拆车免改造。",
+    "images": [
+      "/media/rc-car/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "圣诞老人信箱：ESP32-S3 会亮灯唱歌，还能给家长手机发通知",
+    "channel": "GITHUB",
+    "author": "mrandyclark",
+    "time": "2026-12-28T01:01:08Z",
+    "desc": "信封滑进投信口，Received 窗亮 5 秒、播一段录音；3 秒内第二个孩子再投，灯多亮一会儿让歌放完。HW678 ESP32-S3 N16R8，双传感器头分压进 GPIO4，ESPHome 分 5 个 Stage 从桌面单件调试到 Stage5 完整离线版（不要 Wi-Fi 不要账号），接线图 PDF、零件 CSV、博客全文全配齐，可选 Wi-Fi 通知走自家网站。",
+    "url": "https://github.com/mrandyclark/santa-mailbox",
+    "tags": [
+      "ESP32",
+      "ESPHome",
+      "木工",
+      "节日DIY"
+    ],
+    "slug": "santa-mailbox",
+    "summary": "2026-12-28 建（GitHub 新仓扫描 01:01Z 窗内首见）。真实搭建并写进博客 build story，文档到零件级。0★ 新仓。",
+    "images": [
+      "/media/santa-mailbox/cover.png"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "homepage": "https://www.hiimandy.com/woodworking/christmas-mailbox",
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "Winter Worlds：ESP32-S3 圆形 AMOLED 上的四个雪花水晶球，摇一摇有新年祝福",
+    "channel": "GITHUB",
+    "author": "alirahmaniq",
+    "time": "2026-12-28T01:13:59Z",
+    "desc": "1.75 寸 466×466 圆形 AMOLED（Arduino 框架）跑四个冬景：每景一个动画角色、落雪、一段古典乐和一句新年祝福，全离线无账号。角色贴图因版权不入库，固件自带脚本画简单雪人代替，照样能编译运行；docs/ 有真机照片和带音乐的实机视频，预览动图用固件自己的绘制代码渲染。",
+    "url": "https://github.com/alirahmaniq/winter-worlds",
+    "tags": [
+      "ESP32",
+      "AMOLED",
+      "动画",
+      "节日DIY"
+    ],
+    "slug": "winter-worlds",
+    "summary": "2026-12-28 建（GitHub 新仓扫描 01:13Z 窗内首见）。真机照片+实机视频齐全。0★ 新仓。",
+    "images": [
+      "/media/winter-worlds/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
   }
 ]
