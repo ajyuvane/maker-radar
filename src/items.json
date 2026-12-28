@@ -6967,5 +6967,70 @@
     "summary": "仓创建 2026-12-28T20:09:55Z。0★ 0 fork，语言 HTML（仓里主要是补丁和文档），main，Apache-2.0。封面用 docs/images/diy-muse-front.jpg：面包板上 ESP32-S3-N16R8 模组、SPI 小屏显示 Ready 和两道青色条、MAX98357 和喇叭、I2S 麦，USB 线插着。不是已收的 MuseDive（那个是蓝牙 HID 操作手机）。作者写明非官方、与 Meta/Muse 无关，按 Gadget SDK 只供个人非商用。",
     "images": ["/media/muse-diy/cover.jpg"],
     "gh": {"stars": 0, "forks": 0, "language": "HTML", "homepage": "", "branch": "main", "topics": ["ai-assistant", "diy", "esp-idf", "esp32-s3", "meta-muse", "muse"]}
+  },
+  {
+    "title": "面包板上的四组红绿灯",
+    "channel": "GITHUB",
+    "author": "tassaditlounis5-cyber",
+    "time": "2026-12-28T20:19:07Z",
+    "desc": "两块 ESP32 的路口模型，超声波当车，ESP-NOW 传优先请求，灯在面包板上真亮过。整理进仓的这版还没再上板复测。无许可证，1★。",
+    "url": "https://github.com/tassaditlounis5-cyber/Smart-Traffic-IoT",
+    "tags": ["ESP32", "DIY", "传感器"],
+    "slug": "traffic-breadboard",
+    "summary": "仓创建 2026-12-28T20:19:07Z。1★ 0 fork，语言 HTML（固件是 C++/PlatformIO），main，无许可证。封面用 media/maquette.jpg：面包板上四组红黄绿 LED 和 HC-SR04，线很乱，是实拍。路口板读四个超声，另一块板用 ESP-NOW 发优先请求，黄灯 3 秒、全红 1 秒。作者写明视频是原来的原型，这版整理过的代码还没在两块板上复测。MQTT 走 1883 无 TLS，演示码明文，不能拿去控真路口。",
+    "images": ["/media/traffic-breadboard/cover.jpg"],
+    "gh": {"stars": 1, "forks": 0, "language": "HTML", "homepage": "", "branch": "main", "topics": []}
+  },
+  {
+    "title": "木纹桌上的两只红喇叭",
+    "channel": "GITHUB",
+    "author": "rudy-07",
+    "time": "2026-12-28T20:32:39Z",
+    "desc": "ESP32 经典蓝牙当音响，面包板上还有 DFPlayer 和拍手麦。蓝牙和 Wi-Fi 不能同时开。Whisper 在旁边的电脑上。Apache-2.0，0★。",
+    "url": "https://github.com/rudy-07/ESP32-Smart-Speaker",
+    "tags": ["ESP32", "DIY", "语音"],
+    "slug": "esp32-speaker",
+    "summary": "仓创建 2026-12-28T20:32:39Z。0★ 0 fork，语言 Python（固件是 PlatformIO C++），main，Apache-2.0。封面用 docs/media/setup.jpg：木纹桌上两只红喇叭、面包板 ESP32、DFPlayer、MAX4466，手机界面写着 ESP32-SPEAKER，是实拍。作者用 Galaxy Z Fold 对过。蓝牙和 Wi-Fi 抢同一颗射频，固件分成两档：蓝牙音箱时关 Wi-Fi，Whisper 模式关蓝牙。语音识别在局域网电脑上跑 faster-whisper，不在板上。BOOT 长按 1.5 秒切换。",
+    "images": ["/media/esp32-speaker/cover.jpg"],
+    "gh": {"stars": 0, "forks": 0, "language": "Python", "homepage": "", "branch": "main", "topics": ["android", "bluetooth-a2dp", "dfplayer-mini", "embedded", "esp32", "faster-whisper", "homelab", "iot", "jetpack-compose", "platformio", "smart-speaker", "whisper"]}
+  },
+  {
+    "title": "木地板上的两轮小车",
+    "channel": "GITHUB",
+    "author": "yeluvgod",
+    "time": "2026-12-28T20:43:48Z",
+    "desc": "Arduino Uno 两轮小车，超声已经装上，避障还只在仿真里跑通。红外对着前面，还没接线。无许可证，0★。",
+    "url": "https://github.com/yeluvgod/arduino-robot-car",
+    "tags": ["Arduino", "DIY", "机器人"],
+    "slug": "uno-robot-car",
+    "summary": "仓创建 2026-12-28T20:43:48Z。0★ 0 fork，语言 Python，main，无许可证。封面用 robot-car.jpg：木地板上俯拍，黑色底盘、两个轮子、Uno、电机驱动和超声，两只红外对着前方，是实拍。作者写明避障和巡线只在仿真里通过，第二版固件还没上车跑。红外已装未接线，地上巡线还缺三只朝下的传感器。固件能给 Uno 编译。",
+    "images": ["/media/uno-robot-car/cover.jpg"],
+    "gh": {"stars": 0, "forks": 0, "language": "Python", "homepage": "", "branch": "main", "topics": []}
+  },
+  {
+    "title": "桌上那块还没试过的启动灯",
+    "channel": "GITHUB",
+    "author": "tassaditlounis5-cyber",
+    "time": "2026-12-28T21:16:09Z",
+    "desc": "ESP32 加 A9G 面包板，红绿灯代表能不能启动。照片是真的，仓里的程序作者写明还没在这块板上试。无许可证，1★。",
+    "url": "https://github.com/tassaditlounis5-cyber/Sillage-ESP32",
+    "tags": ["ESP32", "DIY"],
+    "slug": "sillage-start",
+    "summary": "仓创建 2026-12-28T21:16:09Z。1★ 0 fork，语言 HTML，main，无许可证。封面用 docs/prototype.jpg：木桌上带 Galaxy M14 水印的面包板，ESP32 DevKit、标着 Pudding 的 A9G、红绿 LED，是实拍。设计是 PIN 对了再发一次性短信，对了亮绿 15 秒。作者写明照片是实物，这个仓的程序还没在这块板上试过。灯只是桌上的指示，不接真车启动电路。",
+    "images": ["/media/sillage-start/cover.jpg"],
+    "gh": {"stars": 1, "forks": 0, "language": "HTML", "homepage": "", "branch": "main", "topics": []}
+  },
+  {
+    "title": "客厅里那圈黑黄赛道",
+    "channel": "GITHUB",
+    "author": "ingo-eichhorst",
+    "time": "2026-12-28T21:18:17Z",
+    "desc": "树莓派 3B 加 nRF24 假装 Carrera 手柄，在真赛道上开过四辆。帽板只画了没做。MIT，0★。",
+    "url": "https://github.com/ingo-eichhorst/carrera-ai",
+    "tags": ["树莓派", "DIY", "无线电"],
+    "slug": "carrera-pirf",
+    "summary": "仓创建 2026-12-28T21:18:17Z。0★ 0 fork，语言 Python，main，MIT。封面用赛道实拍（窗边、圣诞树、黑黄 Carrera 轨道和手柄），不是帽板图。Pi 3B 面包板加 nRF24L01+ 作者写明从 12-25 起在用，协议是测出来的，四路虚拟手柄进过真比赛，六路只干跑。Rev A 帽板只设计、没打样。绑定没复刻。视觉网只认识这一间房和四辆车。和 Carrera 官方无关。",
+    "images": ["/media/carrera-pirf/cover.jpg"],
+    "gh": {"stars": 0, "forks": 0, "language": "Python", "homepage": "", "branch": "main", "topics": ["blender", "carrera", "computer-vision", "nrf24l01", "raspberry-pi", "sim-to-real", "simulation", "slot-car"]}
   }
 ]
