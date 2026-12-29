@@ -7725,4 +7725,68 @@
       "topics": []
     }
   }
+,
+{
+  "title": "STM32F103 洞洞板手焊双模式小车：PD 循迹加蓝牙手控",
+  "channel": "GITHUB",
+  "author": "vhmedofficial",
+  "time": "2026-12-29T10:10:06Z",
+  "desc": "Blue Pill 手焊洞洞板小车，两种模式硬件按键切换：循迹模式 100 Hz 加权 PD 控制环读 LM324 四路比较器，丢线有急转记忆；蓝牙模式走 HC-06 9600 中断串口，方向、斜弯、0–100% 调速、舵机定位外加实时回传。L293D 驱动双电机，TIM4 50 Hz 同时喂电机 PWM 和舵机，SWJ 重映射解锁 PA15 当传感器脚，7805 加反接二极管、电机轨独立开关，急停按钮硬件消抖。docs 四张实拍：手持洞洞板上 Blue Pill、L293D、LM324、电位器开关全清晰，紫光房间雪糕棒车身 LED 前灯亮着。",
+  "url": "https://github.com/vhmedofficial/stm32-autocar",
+  "tags": [
+    "STM32",
+    "循迹小车",
+    "蓝牙",
+    "洞洞板"
+  ],
+  "slug": "stm32f103-autocar",
+  "summary": "仓创建 2026-12-29T10:10:06Z，MIT（LICENSE 实核，Copyright 2026 Ahmed Montaser），0★，C，main，homepage vhmedofficial.github.io。docs/pcb-top.jpeg 手持实拍非渲染：绿油洞洞板边缘坐标丝印 ABCDEFG/1234567890，STM32 Blue Pill 插接、L293D、LM324、四颗蓝白电位器、轻触开关和 LED 全清晰，背景真工作台杂物；autocar-demo.jpeg 紫光房间实拍雪糕棒车身 LED 前灯。README 工程细节完整（PD 加权、TIM4 共享、JTAG 重映射、隔离电源架构），HAL 源码可复刻。",
+  "images": [
+    "/media/stm32f103-autocar/cover.jpg"
+  ],
+  "gh": {
+    "stars": 0,
+    "forks": 0,
+    "language": "C",
+    "homepage": "https://vhmedofficial.github.io",
+    "branch": "main",
+    "topics": [
+      "embedded-c",
+      "line-follower",
+      "robotics",
+      "stm32",
+      "stm32-hal",
+      "stm32f103c8t6"
+    ]
+  }
+}
+,
+{
+  "title": "μ子铃铛：圣诞树上挂一台双闪烁体符合探测宇宙线",
+  "channel": "GITHUB",
+  "author": "idlehandsdev",
+  "time": "2026-12-29T12:00:56Z",
+  "desc": "Sean Hodgins 的圣诞树装饰要挂尽可能真的星星：两片切割塑料闪烁体上下叠 15 mm 做符合探测，本地本底（氡、镭夜光表）几乎无法同时点亮两层，真 μ 子穿过才行；onsemi MicroFC-60035 SiPM 偏置 29 V，闪烁体铝箔加黑胶带裹死防漏光，光学凝胶贴合泡沫压实，100 ns 快门窗口。ESP32-S3 自制载板，每次探测到就敲响下面的小铜铃。KiCad v1/v2 双版本工程、外壳 STL/STEP、Arduino 固件 GPL-3.0 全开源，成品侧印 FLUX μ 挂在圣诞树上。",
+  "url": "https://github.com/idlehandsdev/the-bell",
+  "tags": [
+    "粒子探测",
+    "SiPM",
+    "ESP32-S3",
+    "KiCad",
+    "3D打印"
+  ],
+  "slug": "the-bell",
+  "summary": "首见 Hackaday 2026-12-29T12:00:56Z（https://hackaday.com/2026/12/29/a-muon-was-detected-to-ring-this-bell/），仓创建 2026-12-27T17:11:00Z，3★ 0 fork，C++，main，GPL-3.0（LICENSE 在仓）。仓内 docs/images board-v1.0/v2.0.jpg 是 KiCad 3D 渲染（黑底摆位图），不用；封面用 Hackaday 文章圣诞树成品实拍（灰壳侧印 FLUX μ、底下小铜铃、树灯虚化）。符合探测 15 mm 间距、SiPM 29 V 偏置、铝箔黑胶带遮光、光学凝胶贴合等工艺细节 Hackaday 文与 README 一致；CAD 含 scintillator_cover_25mm STL 与整机 STEP，KiCad 带 SiPM/ESP32-S3 封装库，固件 muon_bell_one.ino。照 voice-cube 报道首见先例，time 用报道时间。",
+  "images": [
+    "/media/the-bell/cover.jpg"
+  ],
+  "gh": {
+    "stars": 3,
+    "forks": 0,
+    "language": "C++",
+    "homepage": null,
+    "branch": "main",
+    "topics": []
+  }
+}
 ]
