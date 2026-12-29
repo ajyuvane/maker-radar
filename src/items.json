@@ -7705,4 +7705,24 @@
       "topics": []
     }
   }
+  ,{
+    "title": "双耳 FxLMS 主动降噪耳机，裸机 STM32H743 手搓真机",
+    "channel": "GITHUB",
+    "author": "ansarieesa",
+    "time": "2026-12-29T10:01:50Z",
+    "desc": "KUET 课设双耳前馈 FxLMS 主动降噪：WeAct STM32H743VIT6 裸机 430 MHz，四颗 INMP441 参考加误差麦、两片 MAX98357A，SAI 圆形 DMA 双缓冲 48 kHz，192 抽头自适应滤波，500 Hz 带限，启动静音爬坡加输出限幅。耳机梁上手焊核心板手持实拍，泰克示波器拍下残差压成直线，mic 比值 17.9 dB（README 自注含耳罩被动隔声，ANC 开关对比未做）。CubeMX 6.17 工程、Makefile、接线表、BOM 约 7000 BDT、CI 全齐。",
+    "url": "https://github.com/ansarieesa/stm32h7-active-noise-cancellation",
+    "tags": ["STM32", "音频", "DSP", "降噪"],
+    "slug": "stm32h7-active-noise-cancellation",
+    "summary": "仓创建 2026-12-29T10:01:50Z，无许可证，0★，C，main。docs/images/prototype.jpg 手持实拍：头梁绑 WeAct H743 核心板，杜邦线连两耳罩喇叭；scope-residual.jpg 与 scope-anti-noise.jpg 均为泰克示波器实拍。README 自标 research prototype 且未在硬件上复验：麦克风实际采样率存疑、24 位对齐待修、副通路只建模纯延迟、ANC off/on 对比未测；KNOWN_ISSUES.md 有细节，首次上电别戴头上。KUET 电子系课设，源码完整可复刻，照 BaroBumper 实拍+未复测范围写明先例收录。",
+    "images": ["/media/stm32h7-active-noise-cancellation/cover.jpg"],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
+  }
 ]
