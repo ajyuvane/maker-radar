@@ -7523,5 +7523,65 @@
       "branch": "main",
       "topics": []
     }
+  },
+  {
+    "title": "光束传声：自制 LiFi 音频链路（AM 100 kHz 载波）",
+    "channel": "GITHUB",
+    "author": "OmarIhabShehab",
+    "time": "2026-12-29T05:57:53Z",
+    "desc": "两块自制电路板用一束光传声音：发射板用运放把音频调制到 100 kHz 载波驱动 LED 功放管（带散热片），接收板光电管解调还原。台面实拍配 Keithley 三路电源和泰克示波器（方波 99.82 kHz、6.60 Vpp），附 SNR 与混叠分析曲线和 Arduino 代码。0★ 无许可证。",
+    "url": "https://github.com/OmarIhabShehab/lifi-audio-link",
+    "tags": ["Arduino", "PCB", "光通信", "音频"],
+    "slug": "lifi-audio-link",
+    "summary": "仓创建 2026-12-29T05:57:53Z，无许可证，0★。声音走光的 AM 链路：发射端运放把音频叠到约 100 kHz 载波驱动 LED 功放管（带散热片），接收端光电管解调还原，先面包板搭通再做成两块绿色自制板。docs/bench.jpg 是台面全景：Keithley 2231A-30-3 电源 + 泰克 TDS 2024C 示波器（屏上方波 Period 10.03 µs）+ Arduino UNO + 两块自制板；docs/tx.jpg 发射板俯拍（op-amp 居中、LED 功放管上散热片）；scope.jpg 示波器方波 99.82 kHz / 6.60 Vpp，拍摄日期 2026-12-28。README 另有链路示意、SNR 曲线、混叠（aliasing）说明，代码为 Arduino。",
+    "images": ["/media/lifi-audio-link/cover.jpg"],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "homepage": "https://omarihabshehab.github.io/lifi-audio-link/",
+      "branch": "main",
+      "topics": ["amplitude-modulation", "analog-electronics", "arduino", "communication-systems", "envelope-detector", "kicad", "li-fi", "matlab", "pcm", "visible-light-communication"]
+    }
+  },
+  {
+    "title": "涨水浮起、退水自己绞回去的抗洪模型屋",
+    "channel": "GITHUB",
+    "author": "Tomghysen",
+    "time": "2026-12-29T06:17:31Z",
+    "desc": "昆士兰大学 ENGG1100 团队课设（得分 7）：模型社区中心底板由两台绞盘电机收放缆线，洪水来时随水位浮起，退水后绞回原位。Elegoo Mega 2560 + TB6612FNG + buck 降压 + 红外遥控，只在按住按钮时转动，信号丢失 0.25 秒内急停。控制模块实拍、绞盘配重测试视频和面包板原型视频齐全，CAD/电路图/代码自绘自写。0★ 无许可证。",
+    "url": "https://github.com/Tomghysen/flood-resistant-house",
+    "tags": ["Arduino", "电机", "课设"],
+    "slug": "flood-resistant-house",
+    "summary": "仓创建 2026-12-29T06:17:31Z，无许可证，0★。UQ ENGG1100 课程项目，作者自述 CAD、电路、接线、代码全部自己完成，团队得分 7。原理：两台电机绞缆连底板，放缆屋子随水浮起，收缆拉回原点；红外遥控可双电机同动或单动，只在按住时转，信号断 0.25 秒内停止。硬件 Elegoo Mega 2560 + TB6612FNG + 12 V 供电 buck 降压 + IR 接收。photos/ 有控制模块两面手持实拍（亚克力支架上的 Mega 2560 + 蓝 buck + 红 TB6612，木桌背景），winch_test.gif 与 videos/winch_test.mp4 是绞盘配重测试，videos/breadboard_prototype.mp4 是面包板原型；另附电路图、CAD 图纸 PDF 和 flood_house_remote.ino。",
+    "images": ["/media/flood-resistant-house/cover.jpg"],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "ESP32-S3 串口桥实测刷回移动 CMCC XR30 路由器",
+    "channel": "GITHUB",
+    "author": "LF2023",
+    "time": "2026-12-29T07:13:41Z",
+    "desc": "移动 CMCC XR30（RFLink 2410A，MT7981）NAND 实测刷机：ESP32-S3-CAM 板当串口桥接进路由器，256 字节双向回环逐字节一致后，用 mtk_uartboot 从 RAM 启动救援引导，SHA256 校验备份原厂分区再刷 ImmortalWrt Full-UBI。实拍接线、路由器 PCB 和 S3-CAM 板；踩坑点写全：RAM 专用 BL2 与 NAND 写入用 BL2 必须区分。0★ 无许可证。",
+    "url": "https://github.com/LF2023/cmcc-xr30-nand-esp32-s3-flash",
+    "tags": ["ESP32", "路由器", "刷机", "OpenWrt"],
+    "slug": "cmcc-xr30-nand-esp32-s3-flash",
+    "summary": "仓创建 2026-12-29T07:13:41Z，无许可证，0★。运营商路由器变砖后的 UART 救援实战：XR30 是 MT7981+NAND，ESP32-S3-CAM 板当 USB-TTL 串口桥（ESP-IDF 编译，先做 256 字节双向回环测试保证收发逐字节一致），mtk_uartboot v0.1.1 走 RAM 专用 MT7981 DDR4 BL2 把引导拉进内存不写 NAND，先访问原厂分区逐个备份（PowerShell Get-FileHash SHA256，容量或哈希不对不许动 ESP32 侧），再用 2026-12-20 新 FIP 刷 ImmortalWrt Full-UBI。photos/ 三张实拍：serial-bridge-connected.jpg（S3-CAM 面包板飞线进路由器主板焊点）、xr30-pcb.jpg、esp32-s3-cam.jpg。README 强调 RAM BL2 与 NAND BL2 不能混、第三方救砖包别从不明来源下载。属 ESP32 当救援工具的实测案例，照 mvave-rescue 救砖先例收录。",
+    "images": ["/media/cmcc-xr30-nand-esp32-s3-flash/cover.jpg"],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
   }
 ]
