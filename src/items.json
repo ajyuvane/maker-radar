@@ -7789,4 +7789,153 @@
     "topics": []
   }
 }
+,
+  {
+    "title": "距离加间隔双条件的智能宠物喂食器：ESP32 面包板真机",
+    "channel": "GITHUB",
+    "author": "kubranurrturdu",
+    "time": "2026-12-29T12:19:19Z",
+    "desc": "土耳其作者的 IoT 喂食器：舱门只在两个条件同时满足时才开——动物进了超声波 15 cm 内并停留至少 2 秒、且距上次投喂超过设定间隔，防「人不在也出粮」和「一靠近就猛出粮」两种毛病。SG90 舵机开合舱门，每次投喂记录进 FastAPI 服务器并出实时 Web 面板。docs/prototip.jpg 真机实拍：黄色迷你面包板上 HC-SR04 加电容电阻，杜邦线拉到右侧 ESP32-S3 开发板，旁边卧着 SG90。Arduino 固件、FastAPI 后端、Wokwi 仿真工程全在仓。",
+    "url": "https://github.com/kubranurrturdu/smart-pet-feeder",
+    "tags": [
+      "ESP32",
+      "宠物喂食器",
+      "舵机",
+      "FastAPI",
+      "超声波"
+    ],
+    "slug": "esp32-smart-pet-feeder",
+    "summary": "仓创建 2026-12-29T12:19:19Z，无许可证，0★，GitHub 语言标 HTML（server/static 面板拉高），firmware/mama_kabi/mama_kabi.ino Arduino 源码 + server FastAPI + simulation Wokwi diagram.json 可复刻，README 土耳其语带英文对照。docs/prototip.jpg 面包板实拍非渲染；data/ 附真实投喂日志 CSV。无 LICENSE，商用复刻注意。",
+    "images": [
+      "/media/esp32-smart-pet-feeder/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "homepage": null,
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "Pico W GPS 雷达桌面件：给跑长途的妻子一眼看到卡车在哪",
+    "channel": "GITHUB",
+    "author": "kdzwigal",
+    "time": "2026-12-29T12:26:33Z",
+    "desc": "波兰卡车司机给妻子做的桌面雷达：Pico W 从 Traccar 后端拉 GPS 目标位置，SH1106 OLED 实时显示距离、速度、方位角（特写屏上 GPS 0.0 km / Speed 0.0 km/h / Azimuth 48 st，st 是波兰语「度」），8×8 WS2812B 随接近程度发光，半透明 PLA 打印壳通体泛绿光。同一套配置也能追踪任意车辆、手机或设备。MicroPython 固件、Node 后端、机壳 STEP、setup_server.py 全在仓。",
+    "url": "https://github.com/kdzwigal/GPS-Radar-Pico",
+    "tags": [
+      "Raspberry Pi Pico",
+      "GPS",
+      "MicroPython",
+      "WS2812B",
+      "3D打印"
+    ],
+    "slug": "pico-gps-radar",
+    "summary": "仓创建 2026-12-29T12:26:33Z，无许可证，0★，Python，main。根目录 20260422_*.jpg 相机命名实拍核过：发光打印方块整机+OLED 特写，屏上三行字与 main.py 显示逻辑一致；拍摄时 GPS 未锁定读数 0.0，整机在通电运行。server/ 走 Traccar+PostgreSQL+Express，config.json 带示例。无 LICENSE。",
+    "images": [
+      "/media/pico-gps-radar/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "homepage": null,
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "ADXL335 多级模拟前端振动监测：LTspice 到双层板到 CRT 示波器",
+    "channel": "GITHUB",
+    "author": "ArhamShah09",
+    "time": "2026-12-29T12:33:55Z",
+    "desc": "VIT 大三模拟电路课设（BECE206L）：ADXL335 微机械加速度计出的 20 Hz 以下微弱振动，经仪表放大器预放、Sallen-Key 有源低通、末级放大后喂 ESP32 ADC。LTspice 工程源文件（.asc/.raw/.fft）、原理图 PDF、双层 PCB 布局、课程报告和四段实验室实机演示视频全在仓，抽帧核过：真实 Scientific SM-203G 30 MHz CRT 示波器上跑出的波形，BNC 线都插着。",
+    "url": "https://github.com/ArhamShah09/Multi-Stage-Vibration-Monitor",
+    "tags": [
+      "模拟电路",
+      "传感器",
+      "ESP32",
+      "LTspice",
+      "PCB"
+    ],
+    "slug": "multistage-vibration-monitor",
+    "summary": "仓创建 2026-12-29T12:33:55Z，无许可证，0★，GitHub 语言标 Python。README 写明流程覆盖仿真、面包板打样、标定与实时 ADC 观察；Demo-Videos 四段 mp4 抽帧为真实验室示波器实拍，PCB_Layout 是 KiCad 布局图。可复刻核心在模拟链路（LTspice 源文件+原理图 PDF 在仓）；固件只有 esp32_adc_reading_snippet.py 一个 ADC 片段，PCB 只有布局 JPG 无 Gerber，复刻需自补，已照实写明。",
+    "images": [
+      "/media/multistage-vibration-monitor/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "homepage": null,
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "Espune：ESP32-S3 便携 MP3 机，屏上跑实时空间 3D 音效频谱",
+    "channel": "GITHUB",
+    "author": "Nyakooo",
+    "time": "2026-12-29T13:02:07Z",
+    "desc": "ESP32-S3 + PCM5102A + ST7789 的自制便携播放器：16 MB Flash 切 LittleFS 分区存歌，Helix 解码器实时流式解 44.1 kHz 立体声；从 Termune 完整移植的「空间 3D」DSP 链路（1.468x 输入增益、4 段 RBJ 均衡、24 ms 右声道延时、立体声峰值压缩加 0.98 限幅），可与原声 5 ms 无爆音实时切换对比。240x320 屏只重绘变动区域：播放状态、音量、曲目、长歌名换行、8 频段 Goertzel 实时电平柱。封面是工作台实拍：面包板上 S3、屏和 PCM5102 正在放歌。",
+    "url": "https://github.com/Nyakooo/espune",
+    "tags": [
+      "ESP32-S3",
+      "音频",
+      "MP3",
+      "ST7789",
+      "DSP"
+    ],
+    "slug": "espune-mp3-player",
+    "summary": "仓创建 2026-12-29T13:02:07Z，无许可证，0★，C++，main。docs/assets/cover.jpg 实拍核过：ThinkPad 工作台上面包板原型，ST7789 亮着频谱界面，PCM5102、烙铁、焊锡都在桌上。src/ 全套 PlatformIO 固件（audio_engine/audio_mp3/space3d_dsp/player_ui）+ partitions_16mb.csv 可复刻；README 中文，写明 3D 音效链路自 Termune 移植。无 LICENSE。",
+    "images": [
+      "/media/espune-mp3-player/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "homepage": null,
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "WonderDuck：RK3566 加 AT32 的 15 自由度双足机器鸭，软硬件全开源",
+    "channel": "CNX",
+    "author": "Hiwonder",
+    "time": "2026-12-29T13:15:44Z",
+    "desc": "Hiwonder 的强化学习教育机器鸭：RK3566 四核 A55（1GB LPDDR4、0.8 TOPS NPU）跑感知决策，AT32 Cortex-M4F 协处理器做实时 15 路舵机控制和 IMU 融合；带 8MP IMX219 相机、双六轴 IMU、ToF、麦克风喇叭，关节喙能叼小物件，自平衡、摔倒爬起、目标跟踪、避障、踢球都能来。三个开源仓：hardware 出全套 3D CAD/STL 与 PCB 原理图（CC BY-NC-SA 4.0），rl 是 MuJoCo Warp 训练栈（Apache-2.0，mjlab+rsl_rl 训练后 ONNX 导出 sim2real），studio 是零安装 Web 控制台（AGPL-3.0，:8090 运动控制+3D IMU 校准）。整机套件商业发售，开源链路足够自己复刻。",
+    "url": "https://www.cnx-software.com/2026/12/29/hiwonder-wonderduck-a-rockchip-rk3566-powered-duck-like-bipedal-robot/",
+    "tags": [
+      "机器人",
+      "RK3566",
+      "强化学习",
+      "双足",
+      "开源硬件"
+    ],
+    "slug": "hiwonder-wonderduck",
+    "summary": "首见 CNX 2026-12-29T13:15:44Z 报道，三仓 2026-11 建仓：wonderduck_hardware 11★ 3 fork（CAD/STL+PCB 原理图，LICENSE 实核 CC BY-NC-SA 4.0，homepage 指产品页）、wonderduck_rl 6★ Apache-2.0（MuJoCo Warp/PPO/ONNX sim2real）、wonderduck_studio 6★ AGPL-3.0（Three.js Web 控制台）。封面用 CNX 文章产品实拍（白黄黑蓝四色鸭形双足机）。商业套件+开源软硬件，照 PocketMage/voice-cube 报道首见先例，time 用报道时间。",
+    "images": [
+      "/media/hiwonder-wonderduck/cover.jpg"
+    ],
+    "gh": {
+      "stars": 11,
+      "forks": 3,
+      "language": null,
+      "homepage": "https://www.hiwonder.com/products/wonderduck",
+      "branch": "main",
+      "topics": [
+        "3d-printing",
+        "cad",
+        "hiwonder",
+        "open-hardware",
+        "pcb",
+        "robotics",
+        "wonderduck"
+      ]
+    }
+  }
 ]
