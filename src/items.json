@@ -7187,5 +7187,161 @@
         "robotics"
       ]
     }
+  },
+  {
+    "title": "十六位并口屏图形引擎",
+    "channel": "GITHUB",
+    "author": "wegi1",
+    "time": "2026-12-29T00:37:12Z",
+    "desc": "ESP32-S3 N16R8 十六位 i8080 并口带 ILI9341，GDMA 约 4.8ms 刷整帧、读 0x45 扫描线做 62.5Hz 硬件 V-Sync 消撕裂，XPT2046 触摸，自制转接板实拍。无许可证，0★。",
+    "url": "https://github.com/wegi1/ESP32S3-i8080-16BIT-ILI9341",
+    "tags": [
+      "ESP32",
+      "显示",
+      "触摸"
+    ],
+    "slug": "esp32-s3-i8080-ili9341",
+    "summary": "仓创建 2026-12-29T00:37:12Z。0★ 0 fork，C++，main，无许可证。裸机风格图形引擎，16MHz 十六位并口带宽 32MB/s，帧缓冲放在 Octal PSRAM，GDMA 刷整帧约 4.8ms。直接切到 GPIO 读 Get Scanline（0x45），在 62.5Hz 垂直空窗同步刷新。自带 Bresenham 画线、画圆和填充等 2D 图元、13 个复古 2D demo 和 512 点实时 3D 矢量球，XPT2046 电阻触摸已校准。PICTURES 有十张实拍。封面是绿色转接板特写，双排排针旁印着引脚号，板上有 AMS1117、RGB 灯、双 USB-C 和两端的绿色接线端子，已焊上 ESP32-S3-WROOM-1-N16R8。",
+    "images": [
+      "/media/esp32-s3-i8080-ili9341/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "MIG 焊钢架两轴云台",
+    "channel": "GITHUB",
+    "author": "AntonioBoin",
+    "time": "2026-12-29T01:07:24Z",
+    "desc": "从零做的两轴相机云台：钢架自己设计、切割、MIG 焊，两只 20kg 舵机，ESP32 读电脑串口一行角度数据驱动，键盘手动控制。无许可证，0★。",
+    "url": "https://github.com/AntonioBoin/camera-gimbal",
+    "tags": [
+      "ESP32",
+      "舵机",
+      "云台"
+    ],
+    "slug": "welded-camera-gimbal",
+    "summary": "仓创建 2026-12-29T01:07:24Z。0★ 0 fork，Python，main，无许可证。README 实拍里，木方底座上是焊好的双层钢板架、Picatinny 导轨、两只 20kg 舵机和 ESP32 接线。电脑端 gimbal_control.py 把按键换算成水平和俯仰角，限制在安全范围内，通过 USB 串口逐行发送 \"90.0,87.0,0\"（pan,tilt,flag）。servo_link.py 也用这个格式，ESP32 收到一行就驱动舵机。更多照片和视频见 antonioboin.dev/projects。",
+    "images": [
+      "/media/welded-camera-gimbal/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "Pico 灯带驱动面包板",
+    "channel": "GITHUB",
+    "author": "manavpatel-ee",
+    "time": "2026-12-29T01:14:09Z",
+    "desc": "Raspberry Pi Pico 带 5V 共阳 RGB 灯带：红通道 2N3904 射随+TIP31C，绿蓝通道 2N3904 共射反相+IRFZ24，PWM 取反补偿，MicroPython，面包板实拍带 BOM。无许可证，0★。",
+    "url": "https://github.com/manavpatel-ee/pico-rgb-strip-controller",
+    "tags": [
+      "Pico",
+      "LED",
+      "面包板"
+    ],
+    "slug": "pico-rgb-strip",
+    "summary": "仓创建 2026-12-29T01:14:09Z。0★ 0 fork，Python，main，无许可证。Pico 的 3.3V GPIO 供不了灯带所需的电流，三个通道都用两级驱动。红色 GP13 用 2N3904 射极跟随器推 TIP31C，不反相。绿色 GP14 和蓝色 GP15 用 2N3904 共射级配 10kΩ 上拉驱动 IRFZ24，软件用 65535-duty 补偿反相。封面是手持 830 点面包板实拍，README 附完整 BOM 和接线说明。",
+    "images": [
+      "/media/pico-rgb-strip/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "热转印自制的三串 BMS",
+    "channel": "GITHUB",
+    "author": "Enes-Alver",
+    "time": "2026-12-29T01:31:38Z",
+    "desc": "三串 18650 电池管理：KiCad 自画原理图 PCB，热转印加酸蚀自己制板，ESP32 测电压温度电流、保护加 22Ω 被动均衡，Python 上位机走 WiFi/USB，另有 Proteus 仿真。无许可证，0★。",
+    "url": "https://github.com/Enes-Alver/bms-3s-esp32",
+    "tags": [
+      "ESP32",
+      "PCB",
+      "电源"
+    ],
+    "slug": "esp32-bms-3s",
+    "summary": "仓创建 2026-12-29T01:31:38Z。0★ 0 fork，Python，main，无许可证。土耳其语 README。gorseller 有印着 BMS 2026 Enes Alver 的蚀刻铜皮板和成品照。乳白板上焊着 ESP32、ADS1115 十六位 ADC 模块、三只 5W 22Ω 均衡电阻、MOS 管、绿色端子和指示 LED。采集每节电压、温度及整包充放电电流，库仑计估算 SOC，静置时按电压修正。ESP32 本地判断过压、欠压、过流和过温，电脑断开仍能保护。上位机可通过 WiFi 查看实时曲线和事件列表，保存 CSV 记录。",
+    "images": [
+      "/media/esp32-bms-3s/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "便利店语音查价机",
+    "channel": "GITHUB",
+    "author": "purcotton",
+    "time": "2026-12-29T01:59:17Z",
+    "desc": "小智 ESP32-S3 二次开发的便利店自助查价机：喊商品名或输条码后六位即报价，同音纠错，管理员语音加新品，价目表编译进固件断网可用。MIT，0★。",
+    "url": "https://github.com/purcotton/xiaoyi-price-checker",
+    "tags": [
+      "ESP32",
+      "语音",
+      "小智"
+    ],
+    "slug": "xiaoyi-price-checker",
+    "summary": "仓创建 2026-12-29T01:59:17Z。0★ 0 fork，C++，main，MIT。基于 78/xiaozhi-esp32 二次开发，使用通用 ESP32-S3 板。语音对话依赖小智云端服务，查价在本地完成，断网仍可查固件内的价目表。docs/demo.mp4（约 13MB）实测语音查价、同音纠错、条码后六位查价和管理员语音加新品，封面取自第 3 秒。",
+    "images": [
+      "/media/xiaoyi-price-checker/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "三块点阵屏天数计数器",
+    "channel": "GITHUB",
+    "author": "ferdinandthilo-creator",
+    "time": "2026-12-29T02:22:19Z",
+    "desc": "ESP32 + 三块 MAX7219 点阵当天数计数器和大字时钟，按键滚屏显示室外温度和留言，MicroPython 自己写帧缓冲和字体不用显示库。MIT，0★。",
+    "url": "https://github.com/ferdinandthilo-creator/esp32-led-day-counter",
+    "tags": [
+      "ESP32",
+      "LED",
+      "显示"
+    ],
+    "slug": "esp32-day-counter",
+    "summary": "仓创建 2026-12-29T02:22:19Z。0★ 0 fork，Python，main，MIT。手持实拍中，三块红色点阵屏显示 DAY 361，连着 ESP32 和两个黄色按钮。大字时钟用 NTP 对时，设备按中欧时间（CET）规则自行计算夏令时。按键可滚动显示 Open-Meteo 提供的室外温度或随机留言，天气接口免 API key。主逻辑集中在 main.py，帧缓冲、两套字体和滚屏都自己实现。",
+    "images": [
+      "/media/esp32-day-counter/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
   }
 ]
