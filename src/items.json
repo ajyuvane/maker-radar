@@ -7097,5 +7097,95 @@
     "summary": "仓创建 2026-12-28T22:43:58Z。0★ 0 fork，C++，main，无许可证。封面是笔记本前的面包板实拍，屏上能读到 DESK HUB、11:57:51 和番茄钟 05:00，和网页仪表对得上（网页截图是 26.12.2026 11:48:27，笔记写着 HEYYY）。ESP32 + SSD1306（SDA 21 / SCL 22，地址 0x3C）+ DHT11（D4，10k 上拉）+ 蜂鸣器 D27 + 按键 D32。短按切屏，长按开始或暂停番茄钟。Wi-Fi 名和密码是占位符 YOUR_WIFI_SSID / YOUR_WIFI_PASSWORD，时区写死 GMT+3。固件约 377 行 Arduino。",
     "images": ["/media/esp32-desk-hub/cover.jpg"],
     "gh": {"stars": 0, "forks": 0, "language": "C++", "homepage": "", "branch": "main", "topics": ["arduino", "dht11", "display", "esp32", "iot", "oled", "pomodoro", "web-dashboard"]}
+  },
+  {
+    "title": "桌面惠斯通电桥面包板",
+    "channel": "GITHUB",
+    "author": "farriisss",
+    "time": "2026-12-28T23:52:25Z",
+    "desc": "ESP32 面包板惠斯通电桥，屏上能读到开路和参考错误。MIT，0★。",
+    "url": "https://github.com/farriisss/auto-ranging-wheatstone-bridge",
+    "tags": [
+      "ESP32",
+      "OLED",
+      "传感器"
+    ],
+    "slug": "esp32-wheatstone",
+    "summary": "仓创建 2026-12-28T23:52:25Z。0★ 0 fork，C++，main，MIT。封面是键盘前的面包板实拍，屏上 OPEN / Insert Rx，和固件 drawOled(\"OPEN\", \"Insert Rx / >1M\") 对得上；近景还能读到 REF ERR、Range: 10k [G27]、VA:1678 VB:142 mV、Check R1/R3 -> G34，也在 wheatstone_bridge.ino 里。ESP32 DevKit V1 + SSD1306，四档 GPIO 切换参考臂（317.2 Ω、992.0 Ω、9.97 kΩ、97.9 kΩ），偏转法算未知电阻，不用手调平衡。作者说四组台架负载对万用表都在 1% 以内，GPIO 内阻大约 30 Ω 写进了校准。不是精密仪器，面包板不是成品板。",
+    "images": [
+      "/media/esp32-wheatstone/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "homepage": "",
+      "branch": "main",
+      "topics": [
+        "arduino",
+        "electronics",
+        "embedded-systems",
+        "esp32",
+        "instrumentation",
+        "measurement",
+        "wheatstone-bridge"
+      ]
+    }
+  },
+  {
+    "title": "课设地震仪面包板",
+    "channel": "GITHUB",
+    "author": "juanmws",
+    "time": "2026-12-28T23:55:39Z",
+    "desc": "ESP32 课设地震仪，红绿灯和 OLED 在面包板上。无许可证，0★。",
+    "url": "https://github.com/juanmws/sismografo-ds8",
+    "tags": [
+      "ESP32",
+      "传感器",
+      "OLED"
+    ],
+    "slug": "esp32-sismografo",
+    "summary": "仓创建 2026-12-28T23:55:39Z。0★ 0 fork，Python，main，无许可证。巴拿马理工大学软件开发 VIII 课设。封面是台面面包板实拍，MPU 模块红灯、红绿灯和 OLED，屏字发糊，但状态行是 NORMAL ARM 这一类，和 main.py 拼的「NORMAL/NOCHE + ARM/DES」对得上。ESP32 MicroPython，MPU-6050（SDA 21 / SCL 22，0x68）和 SSD1306（0x3C）共总线，LED 26/27/25，确认键 14。100 Hz 采样，0.5 秒 RMS，持续 2 秒才记事件，阈值 0.02 / 0.05 / 0.10 g。MQTT 进 Supabase，网页是 Flask。仓里有 2026-11-26 实机日志，记的是校准和静止，不是真地震。作者写明不计算震中，不能当官方警报。Wi-Fi 密码不在仓里。",
+    "images": [
+      "/media/esp32-sismografo/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "会模仿开车的小车",
+    "channel": "GITHUB",
+    "author": "AxelDeswarte",
+    "time": "2026-12-29T00:23:29Z",
+    "desc": "树莓派 5 加 Arduino 的模仿驾驶小车，摄像头看路。MIT，0★。",
+    "url": "https://github.com/AxelDeswarte/lewis",
+    "tags": [
+      "树莓派",
+      "Arduino"
+    ],
+    "slug": "lewis-drive",
+    "summary": "仓创建 2026-12-29T00:23:29Z。0★ 0 fork，Python，main，MIT。封面是木桌上的小车实拍：罗技摄像头、红色树莓派壳、Arduino 绿灯、亚克力底盘和黄轮，和 README 的 Pi 5 + Uno + L298N + 四电机对得上。模仿学习，64×64 画面，约每秒 10 次决策。留出会话的五折平均 74%（前进 77、左 74、右 71、后退 74），作者写明这是跟自己的指令比，不是能开多久。同一段录像拆进训练会虚高约 10 个点。录像没公开，模型在 models/lewis.pth。实习是 2026 年 7–9 月在明志科技大学。没有安全超时：Pi 崩了之后 Arduino 会继续按上一条指令走。只在一个场地录过。AA 电池掉压会复位，电机噪声会让 Arduino 从 USB 消失。",
+    "images": [
+      "/media/lewis-drive/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "homepage": "",
+      "branch": "main",
+      "topics": [
+        "imitation-learning",
+        "pytorch",
+        "raspberry-pi",
+        "robotics"
+      ]
+    }
   }
 ]
