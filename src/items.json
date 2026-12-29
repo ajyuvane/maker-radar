@@ -8100,4 +8100,259 @@
       "topics": []
     }
   }
+  ,
+  {
+    "title": "双 ESP32 水下 ROV：以太网缆线浏览器驾驶，水池实测",
+    "channel": "GITHUB",
+    "author": "MatthewSak",
+    "time": "2026-12-29T16:50:13Z",
+    "desc": "独立项目：700mm PVC 耐压舱加可拆电子雪橇，双推进器差速转向，可逆泵加 500mL 气囊调浮力。ESP32-CAM 抓 JPEG 走 SPI 喂主 ESP32，W5500 以太网单缆带回视频/指令/遥测，浏览器驾驶舱合并画面和控制。池测视频、工程报告 PDF、断缆恢复指南都齐，固件 43 个文件含相机桥和台架配置。",
+    "url": "https://github.com/MatthewSak/underwater-rov",
+    "tags": [
+      "ESP32",
+      "机器人",
+      "传感器"
+    ],
+    "slug": "underwater-rov",
+    "summary": "仓 created 2026-12-29T16:50:13Z，push 19:46:41Z，0★，无许可证，C++，topics esp32/ethernet/rov/w5500。media/assembled-underwater-rov.webp 核过：PVC 舱+打印整流罩+亚克力球鼻+双推进器真机照。作者自述 designed, built, pool-tested，池测视频在作者站 matthewsakhno.com，工程报告 docs/engineering-report.pdf 在仓。深度/航向/电池/漏水传感输入在固件子系统表里。封面源为 webp，需转 jpg。",
+    "images": [
+      "/media/underwater-rov/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "homepage": "https://matthewsakhno.com/engineering-a-modular-autonomous-underwater-vehicle/",
+      "branch": "main",
+      "topics": [
+        "embedded-systems",
+        "esp32",
+        "ethernet",
+        "robotics",
+        "rov",
+        "underwater-robotics",
+        "w5500"
+      ]
+    }
+  },
+  {
+    "title": "SideDeck：ESP32-S3 桌面赛博朋克小城，23 个游戏加射频频谱",
+    "channel": "GITHUB",
+    "author": "haydn9000",
+    "time": "2026-12-29T18:37:44Z",
+    "desc": "桌面上的像素赛博朋克小城：时钟天气 Todo 语音便签收音机什么都有，天空跟着真实天气和昼夜走，23 个游戏（含霓虹赛车），还有一页看周围射频频谱，支持 Home Assistant 灯控。530 个文件全开源，LVGL 界面 + AAC 解码库，打印壳在 Printables（ES3C35P 3.5 寸 ESP32-S3），可加电池和喇叭。作者说固件是树莓派上的 Perplexity CLI 接管硬件、Astra/Opus 智能体集群写的。状态 beta：续航、收音校准还没对过仪器。",
+    "url": "https://github.com/haydn9000/sidedeck",
+    "tags": [
+      "ESP32-S3",
+      "游戏",
+      "显示",
+      "固件"
+    ],
+    "slug": "sidedeck",
+    "summary": "仓 created 2026-12-29T18:37:44Z，push 19:35:45Z，0★，MIT，C++。X @jeffgrimes9 19:00:47Z 发实机视频（AI 智能体开发叙事），GitHub search 同窗首见。docs/device.jpg 核过：打印壳+屏上 UI 文字连贯（12:11 / 43° Cloudy / BOARD ALL CLEAR / FPS 25）为真机，docs/showcase.jpg 三屏实拍。README 自述 beta：电池寿命、调谐器对仪器未做，构建指南待写，1.0 前不做蓝牙/OTA——未测范围照实。",
+    "images": [
+      "/media/sidedeck/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "STM32 裸机智能家居控制器：自制双层板零 ERC/DRC，蓝牙遥测加本地面板",
+    "channel": "GITHUB",
+    "author": "lytuannghi",
+    "time": "2026-12-29T18:45:54Z",
+    "desc": "越南作者 Lý Tuấn Nghi 的智能家居控制器：STM32F103C8T6 裸机寄存器级固件（无 HAL），SysTick 1kHz 调度、TIM2 单线解 DHT11、TIM4 50Hz 平滑舵机门锁、USART1 中断环形缓冲走 JDY-31 蓝牙 SPP，配 Python 本地面板。自制两层 KiCad 9.0.6 载板 REV V4：0 ERC / 0 DRC / 0 未连线，光耦 PC817+S8050 驱动继电器。实拍从裸板、元件焊接、焊面到 ST-Link 烧录一套齐全。",
+    "url": "https://github.com/lytuannghi/stm32-smart-home-controller",
+    "tags": [
+      "STM32",
+      "PCB",
+      "智能家居",
+      "传感器"
+    ],
+    "slug": "stm32-smart-home-asteroid",
+    "summary": "仓 created 2026-12-29T18:45:54Z，push 19:13:19Z，0★，C，无许可证。作者自述设计/布线/编程/验证均为本人。固件 main.c：ADC1 8 次均值读 MQ-2/LDR，DHT11 走 TIM2 微秒时序，SG90 门舵机 48 步平滑（1450→500us）。MQ-2 是教学演示、不可当家用燃气报警，README 有安全声明（继电器勿直接接市电）。hardware/photos 17 张实拍核过：裸板丝印 ASTEROID SMART HOME — STM32F103C8T6 — REV V4 连贯为真。KiCad 工程与 verification/erc.json、drc.json 在仓。",
+    "images": [
+      "/media/stm32-smart-home-asteroid/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "TC1 元件测试仪蓝牙改装：ESP32-C3 藏进原壳，测完直接进 Windows 应用",
+    "channel": "GITHUB",
+    "author": "janptn",
+    "time": "2026-12-29T18:58:19Z",
+    "desc": "给遍地都是的 LCR-TC1 元件测试仪加蓝牙：ESP32-C3 Super Mini 装进原壳，原屏和电池照常工作，按 Start 测完，读数和引脚定义直接出现在 Windows 应用里，可存 CSV/JSON 对比元件。作者对一块蓝板 LGT8F328P + 16MHz 晶振 + 五针 P1 组合实测通过，docs/platine.md 有显微镜板照帮你对板。警告很实在：刷机抹原厂校准，且没有恢复办法。v1.1.0 应用和固件在 releases。",
+    "url": "https://github.com/janptn/LabBoard-TC1",
+    "tags": [
+      "ESP32",
+      "蓝牙",
+      "DIY"
+    ],
+    "slug": "labboard-tc1-ble",
+    "summary": "仓 created 2026-12-29T18:58:19Z，push 19:19:44Z，0★，MIT，Python，topics 含 lcr-tc1/esp32-c3/ble/transistortester。不是自研板，是对商用 TC1 的改装（照 shelly-24v 先例收并写明）。开壳改装照 tc1-einbau.jpg 核过：飞线+JST+kapton 真机。docs/images 10 张含板照与双语应用截图。仅一块蓝板组合实测，其他板型要对照显微照自判。",
+    "images": [
+      "/media/labboard-tc1-ble/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "homepage": "",
+      "branch": "main",
+      "topics": [
+        "arduino-uno",
+        "bauteiltester",
+        "ble",
+        "bluetooth-low-energy",
+        "component-tester",
+        "electronics",
+        "esp32",
+        "esp32-c3",
+        "firmware",
+        "labboard",
+        "lcr-tc1",
+        "lgt8f328p",
+        "multi-function-tester",
+        "multifunction-tester",
+        "tc1",
+        "tc1-firmware",
+        "transistor-tester",
+        "transistortester",
+        "windows"
+      ]
+    }
+  },
+  {
+    "title": "电表闪光计数器：ESP32 加光敏管，看灯闪算电费，不碰表不碰市电",
+    "channel": "GITHUB",
+    "author": "mowaxuk",
+    "time": "2026-12-29T19:05:24Z",
+    "desc": "盯着电表上的脉冲灯：ESP32-WROOM 接 LM393 光敏模块数闪（1000 imp/kWh 一闪一度），Wi-Fi 喂给 Python 面板，按小时/日/月换算成英镑并估下期账单，不接表不接市电。固件是 ESPHome 配置（elec-meter.yaml），app.py 本地网页 + systemd 服务 + 图文 PDF 指南全在仓。真表实测：装上不久读 533W，供应商显屏 524W；整天对表还没做。",
+    "url": "https://github.com/mowaxuk/electric-meter-light",
+    "tags": [
+      "ESP32",
+      "ESPHome",
+      "传感器"
+    ],
+    "slug": "electric-meter-light",
+    "summary": "仓 created 2026-12-29T19:05:24Z，push 19:15:52Z，0★，MIT，Python，topics esphome/energy-monitor/smart-meter。pics/bench-test.jpg 核过：ESP32+光敏模块+鳄鱼夹真台架照。注意 pics/cover.jpg 是 AI 渲染图（机器人吉祥物风格），封面不用它，用 bench-test.jpg。533 vs 524W 是短时对读，全天对比未做，写进条目。",
+    "images": [
+      "/media/electric-meter-light/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "homepage": "",
+      "branch": "main",
+      "topics": [
+        "electricity-meter",
+        "energy-monitor",
+        "esp32",
+        "esphome",
+        "smart-meter"
+      ]
+    }
+  },
+  {
+    "title": "2.45 GHz 贴片阵两块实测：第一块差 111 MHz，换介电常数第二块 −19 dB",
+    "channel": "GITHUB",
+    "author": "abdelrahmansherifmedhat1134",
+    "time": "2026-12-29T19:28:52Z",
+    "desc": "Ain Shams 大学天线课的大作业，做得像回事：手算 → Ansys HFSS → 两块 FR-4 蚀刻 1×2 inset 馈电贴片阵 → 罗德施瓦茨 ZVB20 实测。第一块按教科书 εr=4.4 设计，谐振低了 111 MHz；查出板材实标 4.9 重新设计，第二块 2.447 GHz、−19.19 dB @ 2.45 GHz，与 HFSS 预测只差 8 MHz。单元尺寸、间距（0.55λ₀ 代替副瓣更差的 0.70λ₀）、1.38mm 最窄线宽的容差分析全在 README，尺寸齐全可照抄打样。",
+    "url": "https://github.com/abdelrahmansherifmedhat1134/patch-antenna-array-2g45",
+    "tags": [
+      "PCB",
+      "射频",
+      "课设"
+    ],
+    "slug": "patch-antenna-2g45",
+    "summary": "仓 created 2026-12-29T19:28:52Z，push 19:29:33Z，0★，无许可证，语言标 Python（仅 plot_s11.py），topics antenna/hfss/pcb/rf。images/vna-v2-er4.9.jpg 核过：ZVB20 屏上 marker 2.45147 GHz −22.224 dB 与 README 数据自洽，真实 FR-4 蚀刻板照（两块 v1/v2）。HFSS 工程未入仓，可复刻依据是 README 全套尺寸与容差——照课设实拍+数据先例收。",
+    "images": [
+      "/media/patch-antenna-2g45/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "homepage": "",
+      "branch": "main",
+      "topics": [
+        "antenna",
+        "antenna-array",
+        "hfss",
+        "microstrip-patch-antenna",
+        "pcb",
+        "rf",
+        "wireless"
+      ]
+    }
+  },
+  {
+    "title": "Victoria 753 缝纫机改装：CAN 电机加 ESP32-C3，踩踏变调速针位自动停",
+    "channel": "GITHUB",
+    "author": "TheUnlimited64",
+    "time": "2026-12-29T19:43:35Z",
+    "desc": "把老 Victoria 753 缝纫机的驱动换成 MKS SERVO42D CAN 电机 + ESP32-C3 控制器：踏板行程转速度、轴位置找针上/针下停针位，红色拨杆选下次停针方向，工作灯直接吃 20V DC。固件+Android 伴侣应用+PCB 设计+打印机械件全在仓（686 个文件，含 206XL 皮带轮 STEP/STL）。面板实拍：AUX、USB-C、双按键、红拨杆开在原壳上。",
+    "url": "https://github.com/TheUnlimited64/victoria-753",
+    "tags": [
+      "ESP32-C3",
+      "3D打印",
+      "PCB",
+      "电机"
+    ],
+    "slug": "victoria-753-retrofit",
+    "summary": "仓 created 2026-12-29T19:43:35Z，push 19:44:25Z，0★，license NOASSERTION，语言标 Python（实为固件 C++/应用 Python 混合）。docs/photos 六张实拍核过：面板开孔（AUX/USB-C/拨杆）与皮带舱内部为真机。16 齿皮带轮+PET-CF 电机座在机器上跑过，针位标定做过；README 极诚实：1.0.2 只在仿真测过、双按键未接线、PWM 调光未测，legacy/MOTOR-056.md 记录一次失控运动事故、建议独立断电——未测范围照实写。原机型号 753 铭牌在照片里可核。",
+    "images": [
+      "/media/victoria-753-retrofit/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "自制遥控加 3D 打印五寸四轴：ESP-NOW 转 CRSF 喂 Betaflight",
+    "channel": "GITHUB",
+    "author": "MarshyB01",
+    "time": "2026-12-29T19:51:23Z",
+    "desc": "五寸四轴配自制遥控：ESP32-S3 遥控器（双摇杆+旋转编码器+OLED 菜单）把摇杆位置走 ESP-NOW 发给机上的 XIAO ESP32-S3，桥成 CRSF 喂 Betaflight 飞控（CORVON F405，RS2205 2300KV 电机）。链路断 0.5 秒油门归零的保底逻辑在固件里，Betaflight 侧还要再设自己的 failsafe。遥控菜单除主页外是占位，作者写得挺诚实。",
+    "url": "https://github.com/MarshyB01/esp32-quadcopter",
+    "tags": [
+      "ESP32",
+      "ESP32-S3",
+      "3D打印",
+      "无人机"
+    ],
+    "slug": "esp32-quadcopter",
+    "summary": "仓 created 2026-12-29T19:51:23Z，push 20:06:24Z，0★，无许可证，C++。images 六张实拍核过（drone/control 各三张，真机台面照）。3 个 ino：Esp32Controller（发射）、Esp32Reciever（ESP-NOW→CRSF 桥）、early 版显示原始摇杆值。注意：3D 打印机架 STL 未入仓，可复刻的是遥控+桥接固件（照缺件写明）。作者作品集 marshyb01.github.io。",
+    "images": [
+      "/media/esp32-quadcopter/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
+  }
 ]
