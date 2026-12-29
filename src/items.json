@@ -7383,5 +7383,105 @@
       "branch": "main",
       "topics": []
     }
+  },
+  {
+    "title": "Hoverboard 电机直驱模拟赛车方向盘与踏板",
+    "channel": "GITHUB",
+    "author": "TahaF-1",
+    "time": "2026-12-29T05:10:50Z",
+    "desc": "平衡车电机直驱力反馈方向盘加三踏板，ODESC V4.2 跑 FFBeast，两块 Pico H 分管按钮和踏板，制动是称重传感器，整套约 400 加元，F1 24/AC/AMS2 里在用。0★ MIT。",
+    "url": "https://github.com/TahaF-1/Sim-Racing-Wheel-and-Pedals",
+    "tags": ["Pico", "模拟赛车", "力反馈", "3D打印"],
+    "slug": "sim-racing-wheel",
+    "summary": "仓创建 2026-12-29T05:10:50Z，MIT。平衡车电机直驱（中间没有皮带和齿轮），ODESC V4.2 刷 FFBeast 出力反馈，打印齿轮带动增量编码器回位置；一块 Pico H 管 12 个正面按钮和换挡拨片（作者对比过 Omron D2F-01F 和 V-153-1C25 两款微动开关，为更深的段落感选了后者），另一块 Pico H 把三踏板当 USB 手柄：制动压感接 HX711 开机自动归零，油门离合霍尔每次上电自学习行程。方向盘、支架、踏板全 3D 打印，docs/parts.md 给了带价格和链接的清单，media/ 里 wheel-front、wheel-back、wheel-in-progress、pedals 四张实拍加两张 CAD 图。作者说在 F1 24、Assetto Corsa、AMS2 里用。",
+    "images": ["/media/sim-racing-wheel/cover.jpg"],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "ESPHome 接管 Pluggit 新风机的 RS-485 控制",
+    "channel": "GITHUB",
+    "author": "tropbu",
+    "time": "2026-12-29T04:46:35Z",
+    "desc": "ESPHome 顶掉 Pluggit iconVent 170 新风的触摸控制，RS-485 2400 波特协议是逻辑分析仪听出来的，三楼六风扇真机在跑，十级风量加 eco 换向，Home Assistant 全接入。0★ MIT。",
+    "url": "https://github.com/tropbu/pluggit-iconvent-esphome",
+    "tags": ["ESP32", "ESPHome", "Home Assistant", "RS-485"],
+    "slug": "pluggit-iconvent-esphome",
+    "summary": "仓创建 2026-12-29T04:46:35Z，MIT。作者用 XIAO ESP32-S3 Plus（B 变体，接改造后的 LED 控制板）替换 Pluggit iconVent 170 新风机的原触摸控制，42 V 总线，README 反复强调断电接线、绝不与原控制同时发送、固件听到别家风扇命令会自断但只是兜底、230 V 活要找电工。RS-485 2400 baud 协议没文档，靠 messungen/ 里十几份 sigrok 抓包加 dekoder.py 逆出来，笔记在 docs/protokoll.md。三楼六风扇可单控群控、10 级风量（原机 4 级）、eco 模式 50 秒换向、Durchlüften 固定方向可反，Home Assistant 三楼层卡片全接入，外送 STEP/STL 载板壳。实测表写明 iconVent 170 真机在跑、B 变体在跑，ESP32+成品 RS-485 模块的 A 变体没测、中间档位是算的没逐个复测。docs/bilder 五张接线实拍。",
+    "images": ["/media/pluggit-iconvent-esphome/cover.jpg"],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "homepage": "",
+      "branch": "main",
+      "topics": ["esp32", "esphome", "home-assistant", "pluggit", "rs485", "ventilation"]
+    }
+  },
+  {
+    "title": "装在赛艇把手上的 BLE 遥控器",
+    "channel": "GITHUB",
+    "author": "ramajor",
+    "time": "2026-12-29T05:08:02Z",
+    "desc": "ESP32-S3 SuperMini 做的蓝牙 HID 遥控器绑在 Concept2 RowErg 把手上，六键加双拨片控制视频音乐划船游戏，深睡按键唤醒，STL 和网页配置工具全开源，代码 MIT、模型图片 CC BY-SA。0★。",
+    "url": "https://github.com/ramajor/ergRemote",
+    "tags": ["ESP32-S3", "蓝牙", "键盘外设", "3D打印"],
+    "slug": "ergremote",
+    "summary": "仓创建 2026-12-29T05:08:02Z，代码 MIT，STL 与照片 CC BY-SA 4.0。ESP32-S3 SuperMini（HW-747，4MB flash）加 NimBLE 自写 HID 模块，配对成蓝牙键盘加媒体键：左拨片长按快退/连按、内键播放暂停音量，右拨片快进切歌，游戏/媒体/音乐三模式，每个主机槽位 8 组模式，网页配置页可改。六键内部上拉接地，双拨片支持深睡唤醒，220k/220k 分压测电池，板载 WS2812 当状态灯。docs/images 有装上真 RowErg 把手的实拍（mounted-front、mounted-underside）、assembled、wiring、开关布置照，STL 在 stl/v1，搭建教程和配置工具在 ramajor.github.io/ergRemote。",
+    "images": ["/media/ergremote/cover.jpg"],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "homepage": "https://ramajor.github.io/ergRemote/",
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "ESP32-S3 圆屏自持会话的 Deepgram 语音智能体",
+    "channel": "GITHUB",
+    "author": "dg-edcharbeneau",
+    "time": "2026-12-29T04:48:31Z",
+    "desc": "40 美元的微雪 ESP32-S3 1.75 圆屏板自己持有会话跑 Deepgram 语音智能体：麦克风→STT/LLM/TTS 走一个 WebSocket，圆屏粒子球随对话动，能中途换声换语言、定闹钟问电量。仓 8 月就建了，今天作者推首见。Apache-2.0，3★。",
+    "url": "https://github.com/dg-edcharbeneau/esp32-deepgram-voice-agent",
+    "tags": ["ESP32-S3", "语音", "圆屏", "LLM"],
+    "slug": "esp32-deepgram-voice-agent",
+    "summary": "X 首见 2026-12-29T04:48:31Z（@EdCharbeneau 自推自家项目），仓建 2026-08-21，Apache-2.0，3★。Waveshare ESP32-S3-Touch-AMOLED-1.75C（466×466 圆 AMOLED QSPI + ES7210/ES8311 单路双工 I2S）免改动直跑，ESP-IDF 5.5.5，mic→Deepgram（STT+LLM+TTS）→喇叭全程一个 WebSocket，会话由板子自己持有，不过电脑；圆屏画粒子球随说话动，语音可改声音（11 语言 151 声，对话中途换声落地）、改名换色换脸、玩 Echo 游戏、问电量时间、定七点闹钟——这些是接到设备硬件上的 agent 工具。也支持 ESP32-P4-WIFI6-Touch-LCD-3.4C（800×800 圆 IPS，Wi-Fi 走板上 C6，无电池），差异写在 docs/boards.md。Release 可直接刷，docs/images/device-orb.gif 是真机对话录像。",
+    "images": ["/media/esp32-deepgram-voice-agent/cover.jpg"],
+    "gh": {
+      "stars": 3,
+      "forks": 3,
+      "language": "C",
+      "homepage": "https://dg-edcharbeneau.github.io/esp32-deepgram-voice-agent/",
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "可降解入土、可回收头部的土壤湿度节点",
+    "channel": "GITHUB",
+    "author": "tillai-natarajan-s",
+    "time": "2026-12-29T04:56:14Z",
+    "desc": "Techfest EcoCircuit 决赛队作品：入土部分是槟榔鞘加蜂蜡加锌条，耕一季就降解，电子脑装在可拔回的头部复用，ESP32+SX1278 双极性比例测量防锌极化，真原型照和测试固件都有。0★ MIT。",
+    "url": "https://github.com/tillai-natarajan-s/bioseed-sentinel",
+    "tags": ["ESP32", "LoRa", "传感器", "农业"],
+    "slug": "bioseed-sentinel",
+    "summary": "仓创建 2026-12-29T04:56:14Z，MIT。金奈理工团队 Techfest EcoCircuit（IIT Bombay 可降解电子挑战）决赛项目：入土部分用槟榔叶鞘脊柱加蜂蜡绝缘，两根锌条既是传感器又是导线，设计寿命就是一季，耕作即终点，锌降解成作物微量元素 ZnO/Zn²⁺；头部 ESP32+SX1278+OLED 收获时拔回下季复用，田边另有自校准网关。测两条锌条间土壤电阻，双极性比例测量：正反两相各测再平均，无净直流防锌极化，v1+v2≈1 自诊断 ELECTRODE FAULT；浇水后电导跳 30% 触发田间持水量自校准，湿度按 DRY<40%/WET>85% 报。firmware 有 node/gateway 两个主固件加硬件测试 sketch，media 里 prototype_setup、waxed_stake、wax_insulation_test 是真原型和蜡绝缘测试照，另有决赛报告 PDF 与讲解 mp4。",
+    "images": ["/media/bioseed-sentinel/cover.jpg"],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
   }
 ]
