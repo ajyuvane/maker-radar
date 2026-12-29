@@ -7584,4 +7584,125 @@
       "topics": []
     }
   }
+  ,
+  {
+    "title": "磁耦合传动的 3D 打印 RC 潜艇",
+    "channel": "GITHUB",
+    "author": "daglar510",
+    "time": "2026-12-29T07:35:58Z",
+    "desc": "50 毫米亚克力管做艇身，螺旋桨和舵全靠磁体隔着壳体传动，轴不开孔不漏水；电机、电子和电池装在一个能从艇尾整体抽出的弹匣架上。伊斯坦布尔 Bilgi 大学机电毕业设计（2026-12），CAD、固件、打印件、建造指南、报告和答辩 slides 齐全，build 实拍里磁耦合齿轮和 O 圈端盖都在。MIT 0★。",
+    "url": "https://github.com/daglar510/rc-submarine",
+    "tags": ["ESP32", "3D打印", "潜艇", "磁耦合"],
+    "slug": "rc-submarine",
+    "summary": "仓创建 2026-12-29T07:35:58Z，MIT，0★ 0 fork，Python，main。docs/images/build.jpg 桌面实拍：亚克力管、绿色 3D 打印磁耦合桨座、舵齿轮、带 O 圈端盖、电机与磁环、抽屉式弹匣架；hero.jpg 是 CAD 不当封面。final-report.pdf、答辩 slides、CAD、固件、CFD 仿真全在仓内。磁耦合无轴传动是核心设计点，照毕业设计实拍+全套装先例收录。",
+    "images": ["/media/rc-submarine/cover.jpg"],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "16 通道 USB3 开源逻辑分析仪，还能让 AI 自己抓总线",
+    "channel": "GITHUB",
+    "author": "mgwalkerjr95",
+    "time": "2026-12-29T08:00:54Z",
+    "desc": "Near Field Supply 的 Logic Boole 16：Spartan-6 XC6SLX9 + EZ-USB FX3，16 通道 200 MS/s（4 通道 750 MS/s），插树莓派 4/5 可当 HAT+。KiCad 工程和 Gerber、FPGA 设计、固件、三平台上位机全开源（硬件 CERN-OHL-S v2、软件 GPL-3.0、固件 MIT），自带标准 MCP server，Claude Code 这类 agent 能自己设阈值、触发采样、解码 I²C/SPI/UART。53★，CNX 12-29 报道首见，V1.0.1 实板丝印和芯片批号齐全。",
+    "url": "https://github.com/mgwalkerjr95/logic-boole-16",
+    "tags": ["逻辑分析仪", "FPGA", "USB3", "树莓派", "MCP", "开源硬件"],
+    "slug": "logic-boole-16",
+    "summary": "首见 CNX 2026-12-29 08:00:54Z 报道（$99 十六通道 USB3 开源逻辑分析仪 + AI agent MCP server），仓创建 2024-11-17T19:32:06Z，pushed 12-28。53★ 9 fork，Python，main，homepage nearfieldsupply.com。封面 docs/images/board_photo.jpg 实拍：LOGIC BOOLE 16 V1.0.1 丝印、SPARTAN-6 XC6SLX9 批号 D48MY056A、POD A/B 端子、USB 3 口全清晰；另有装在 Pi5 上的手持实拍。成品 $114 发售，设计开源可复刻。照 voice-cube 报道首见先例，time 用报道时间。",
+    "images": ["/media/logic-boole-16/cover.jpg"],
+    "gh": {
+      "stars": 53,
+      "forks": 9,
+      "language": "Python",
+      "homepage": "https://nearfieldsupply.com/go/gh-about",
+      "branch": "main",
+      "topics": ["ai-agents", "claude-code", "ez-usb-fx3", "fpga", "i2c", "kicad", "logic-analyzer", "mcp", "mcp-server", "model-context-protocol", "open-hardware", "python", "raspberry-pi", "raspberry-pi-hat", "sigrok", "spartan-6", "spi", "test-equipment", "uart", "usb3"]
+    }
+  },
+  {
+    "title": "自制紫色 PCB 的腕戴跌倒检测仪",
+    "channel": "GITHUB",
+    "author": "thakshilanirmani",
+    "time": "2026-12-29T08:17:00Z",
+    "desc": "SLIoT 2026 挑战赛获奖团队的老人腕戴设备：ESP32 + MAX30102 + MPU6050，自制紫色 PCB（TP4056 充电、蜂鸣器、拨动开关、OLED）焊好真件实拍，3D 打印外壳，跌倒检测和跌倒前预测，MIT。面包板原型、PCB 装配、上电测试、腕戴演示的实拍链完整。",
+    "url": "https://github.com/thakshilanirmani/neosense-fall-detection-wearable",
+    "tags": ["ESP32", "可穿戴", "跌倒检测", "PCB", "3D打印"],
+    "slug": "neosense-fall-detection-wearable",
+    "summary": "仓创建 2026-12-29T08:17:00Z，MIT，0★，main。docs/images 全套实拍：pcb-top-assembled.jpg（紫色自制板焊 ESP32 模组、HW-373 TP4056 模块、MPU-6050 模块、蜂鸣器，木桌实拍）、面包板原型、power-on-test、enclosure 装配、腕戴 demo。形态是自制主板插接成品模块，不是贴片量产板。同作者 HemoSense-PPH-Monitor（SLIoT 亚军）README 无实拍，不收。",
+    "images": ["/media/neosense-fall-detection-wearable/cover.jpg"],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "",
+      "homepage": "",
+      "branch": "main",
+      "topics": ["biomedical-engineering", "esp32", "fall-detection", "iot", "pcb-design", "solidworks", "wearable"]
+    }
+  },
+  {
+    "title": "OpenCV 加弹道预测的自主拦截炮台",
+    "channel": "GITHUB",
+    "author": "TomerDavidian",
+    "time": "2026-12-29T08:31:55Z",
+    "desc": "特拉维夫大学 Hardware Exposure Lab 课设（100/100）：2 自由度云台加双飞轮发射器，OpenCV 实时识别目标、弹道预测算提前量，自制 KiCad PCB 和功率电路，两人团队端到端自研。公寓窗边台面实拍：3D 打印发射塔、橙色主控电池盒、印着 SEEK & STRIKE 的底座。",
+    "url": "https://github.com/TomerDavidian/Seek-and-Strike",
+    "tags": ["ESP32", "OpenCV", "云台", "课设", "3D打印"],
+    "slug": "seek-and-strike",
+    "summary": "仓创建 2026-12-29T08:31:55Z，无许可证，0★，Python，main。docs/images/seek_and_strike_benchtop.jpg 竖幅台面实拍：黑色 3D 打印双飞轮发射器带双电机、橙色主控/电池盒（LIPO 丝印）、SEEK & STRIKE 橙字 3D 打印底座、驱动板和 XT60 线材。KiCad PCB、power-electronics。README 自述 TAU Hardware Exposure Lab 100/100。",
+    "images": ["/media/seek-and-strike/cover.jpg"],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "homepage": "",
+      "branch": "main",
+      "topics": ["esp32", "hardware-design", "kicad", "opencv", "pcb-design", "power-electronics", "robotics"]
+    }
+  },
+  {
+    "title": "2051★ 开源墨水屏 PDA：透明翻盖加黑莓键",
+    "channel": "GITHUB",
+    "author": "TalismanDesign",
+    "time": "2026-12-29T08:46:33Z",
+    "desc": "ESP32-S3（16MB Flash / 8MB RAM）掌上电脑：3.1 寸墨水屏主屏配 256×32 窄条 OLED 副屏分担刷新，黑莓风圆键全键盘加电容滑条，1200 mAh 电池、最高 2TB TF 卡、底部引出 I2C/SPI/GPIO。PocketMageOS（文本编辑、终端、SSH）+ KiCad 电路 + 3D 翻盖外壳全按 Apache-2.0 开源，照仓库三步自组：PCB 图纸打板贴片、CAD 打印壳、USB-C 用官网 Web Flasher 刷机；已上 Crowd Supply，云同步和 LoRa 还在计划。X 中文圈 12-29 首见。",
+    "url": "https://github.com/TalismanDesign/PocketMage_PDA",
+    "tags": ["ESP32", "掌机", "墨水屏", "键盘", "PDA"],
+    "slug": "pocketmage-pda",
+    "summary": "首见 X @xiaomovps 2026-12-29 08:46:33Z 中文推荐推（刚过 2000 star），仓创建 2024-12-03T20:43:43Z，pushed 12-28。2051★ 114 fork，C++，main，文档站 talismandesign.github.io/PocketMage_PDA。主仓 750 文件无实拍（README 图是 GitHub 截图），封面用推荐推里的实机照：透明翻盖 V3 实机，OLED 亮 PocketMage V3!、墨水屏跑 Daily Journal，切割垫背景。照 oomwoo/jcorp-nomad 成熟大仓 X 首见先例，time 用推文时间。",
+    "images": ["/media/pocketmage-pda/cover.jpg"],
+    "gh": {
+      "stars": 2051,
+      "forks": 114,
+      "language": "C++",
+      "homepage": "https://talismandesign.github.io/PocketMage_PDA/",
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "从零写的 ESP32-S3 四轴飞控，真机飞起来了",
+    "channel": "GITHUB",
+    "author": "huavangiabao",
+    "time": "2026-12-29T08:59:25Z",
+    "desc": "QuadX_FC：ESP32-S3 裸机双核 FreeRTOS 自研四轴飞控，零第三方飞控库，一个核跑姿态解算、一个核跑控制管线；配自绘接线图、BOM、引脚表和英越双语网页地面站（GPS 地图加 blackbox）。F450 机架草地实拍悬停，桨叶运动模糊证明真飞。",
+    "url": "https://github.com/huavangiabao/Project-Drone",
+    "tags": ["ESP32", "无人机", "飞控", "FreeRTOS"],
+    "slug": "project-drone",
+    "summary": "仓创建 2026-12-29T08:59:25Z，无许可证，0★，C++，main。docs/photos/drone_flight_hover.jpg 草地实拍：F450 机架、自制绿色飞控板、GPS 支架、四桨运动模糊；另有 hardware closeup 与 TX setup 实拍。README 内 wiring_diagram.png 是接线图，wiring_diagram_realistic.png 未核不启用。Hardware Showcase 章节有飞行测试图集。裸机双核自研飞控+真飞，照 echo-navigator 真机课设先例收录。",
+    "images": ["/media/project-drone/cover.jpg"],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
+  }
 ]
