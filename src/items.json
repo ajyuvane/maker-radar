@@ -7343,5 +7343,45 @@
       "branch": "main",
       "topics": []
     }
+  },
+  {
+    "title": "涵道测力计数字化改造",
+    "channel": "GITHUB",
+    "author": "shuai730201-cell",
+    "time": "2026-12-29T03:55:49Z",
+    "desc": "ESP32-S3 采集 MAYATECH 涵道测力计 14 路 LCD 屏信号，板上解码示数、正负号和单位，USB 直连上位机实时显示并按小时存 CSV。改装实物照和示波器逐路复核记录齐全。0★ MIT。",
+    "url": "https://github.com/shuai730201-cell/esp32-s3-lcd-scale",
+    "tags": ["ESP32", "显示", "传感器"],
+    "slug": "esp32-thrust-scale",
+    "summary": "仓创建 2026-12-29T03:55:49Z，嵌入式固件加 Windows 上位机，MIT。保留 MAYATECH 涵道测力计原 LCD 驱动不动，从排线引出 14 路信号用 ESP32-S3 采集，前四路 COM、整轮约 16.58 ms，docs/scope 里有示波器逐路复核照片和测量记录。上位机 USB 直连实时显示读数并按小时存 CSV。README 给出改装步骤：先拍照记录排线方向、逐路编号再接 ESP32-S3。实物.jpg 是改装真机照（测力计、引出信号线板和 USB 接电脑的 ESP32-S3）。",
+    "images": ["/media/esp32-thrust-scale/cover.jpg"],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "MG90S 四舵机桌面机械臂",
+    "channel": "GITHUB",
+    "author": "hangulo",
+    "time": "2026-12-29T03:43:30Z",
+    "desc": "3D 打印四舵机桌面机械臂，88g PLA 免支撑，ESP32-S3 网页控制，手机上拖 3D 模型真臂跟动，已打印装配实测。精度和承重还没测。0★ CC BY-SA 4.0。",
+    "url": "https://github.com/hangulo/mg90s-robot-arm",
+    "tags": ["ESP32", "3D打印"],
+    "slug": "mg90s-robot-arm",
+    "summary": "仓创建 2026-12-29T03:43:30Z，CC BY-SA 4.0。README 自标 Work in progress：已打印、已装配、网页页面上拖动 3D 机械臂时真臂跟动，2026-12-28 的 X 视频（@hectorangulo_）实拍可看。四只 MG90S 舵机加 ESP32-S3，手机浏览器控制，无 app、不依赖第三方 Arduino 库。88g PLA 免支撑打印。作者注明举重、精度、耐久还没测。photos/ 有 arm-awake.jpg 实拍、arm-moving.webp 动图、arm-exploded.png 爆炸图。",
+    "images": ["/media/mg90s-robot-arm/cover.jpg"],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
   }
 ]
