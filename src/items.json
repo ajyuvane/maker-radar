@@ -7992,5 +7992,112 @@
       "branch": "main",
       "topics": []
     }
+  },
+  {
+    "title": "Seeburg Wallbox：1960 年代点歌面板改 Sonos 遥控，ESP8266 装回墙盒",
+    "channel": "GITHUB",
+    "author": "phil-lavin",
+    "time": "2026-12-29T14:25:42Z",
+    "desc": "1960 年代 Seeburg Wall-O-Matic 100 墙式点歌面板接 Sonos：按 B7，就像当年点 B7 唱片那样，Spotify 从 Sonos 音箱开播。这版把自制接口板塞进墙盒——光耦读选歌脉冲、ESP8266 出 Sonos 请求——是作者 2013 年树莓 Pi 版（Pi 和光耦在墙另一侧）的 2.0。KiCad PCB 工程加 FreeCAD 外壳，脉冲协议和键位组合表在 README。Unlicense，复刻要自备一块真面板。",
+    "url": "https://github.com/phil-lavin/esp8266-seeburg-wallbox",
+    "tags": [
+      "ESP8266",
+      "音频",
+      "复古改造",
+      "PCB"
+    ],
+    "slug": "seeburg-wallbox",
+    "summary": "仓创建 2026-12-29T14:25:42Z（本班窗内），Unlicense，0★，C++，145 文件。README 写明项目史：2013 年原版 raspberry-pi-seeburg-wallbox（作者博客 phil.lavin.me.uk 有全程记录），这版把解码和网络全搬进墙盒。images/seeburg-wallbox.jpg（1400x1313 4:3 相机比例墙上面板照）与 pcb/images/pcb-in-wallbox.jpg（装进墙盒的接口板照）按 README 图注对照判实拍，pcb-3d.png 等其余为渲染图。server/ 对接 Sonos API，enclosure/ FreeCAD 外壳。",
+    "images": [
+      "/media/seeburg-wallbox/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "homepage": null,
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "ekranoplan-WIG：0.6 米地效翼飞行器，ESP32 飞控贴地自稳",
+    "channel": "GITHUB",
+    "author": "Arpitpassi",
+    "time": "2026-12-29T14:44:09Z",
+    "desc": "NIT Goa 控制系统三年级课设：0.60 m 长、0.55 m 翼展的小型地效翼（WIG）飞行器，ESP32 飞控跑俯仰/横滚自稳加航向保持，飞手用手机网页 App 经 Wi-Fi 遥控。地效区升力随高度变化快，姿态控制是核心难点，README 用参数表拆气动布局；43KB 的 ekr.ino 单文件飞控，另带 2.3MB 课程报告 PDF 与 LaTeX 源。YouTube 有低空试飞 demo。无许可证 0★。",
+    "url": "https://github.com/Arpitpassi/ekranoplan-WIG",
+    "tags": [
+      "ESP32",
+      "飞控",
+      "航模",
+      "课设"
+    ],
+    "slug": "ekranoplan-wig",
+    "summary": "仓创建 2026-12-29T14:44:09Z（窗内），push 15:05:40Z，无许可证，0★，C++，20 文件：README、firmware/ekr.ino（43KB 自稳+航向保持）、docs/ 报告 PDF 与 report.tex、images/ 与 docs/latex/ 各一套图。images/flight.jpg 为 1920x1080 试飞视频帧（Lavc 注释），YouTube oembed 核实 demo 视频标题 Project Demo Ekranoplan1、频道 OM PRAKASH JENA NITGoa 与 README 一致。proto_top/proto_rear 为 PNG 工程图。建仓仅半小时，飞行表现只有视频佐证、无传感器日志，如实标注。",
+    "images": [
+      "/media/ekranoplan-wig/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "homepage": null,
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "pi-zero-airplay2：Pi Zero 2 W 加 USB DAC，一个脚本把旧音箱变 AirPlay 2",
+    "channel": "X",
+    "author": "sangallimarco",
+    "time": "2026-12-29T14:52:06Z",
+    "desc": "吉他音箱变 AirPlay 2 音箱：Pi Zero 2 W 经 OTG 线顶一块 Plugable USB DAC，跑一个安装脚本自动编译配置 Shairport Sync + NQPTP，iPhone 直接投歌到任何功放或老音箱，等于自制 AirPort Express。README 列齐硬件清单（5V 电源、OTG 转接、2.4G Wi-Fi 注意事项），CI 带测试工作流。MIT。",
+    "url": "https://github.com/sangallimarco/pi-zero-airplay2",
+    "tags": [
+      "树莓派",
+      "音频",
+      "AirPlay"
+    ],
+    "slug": "pi-zero-airplay2",
+    "summary": "仓创建 2026-12-26T22:55:56Z，push 2026-12-29T08:31:34Z，MIT，0★，Shell，15 文件。X @ahm3dhub 14:52:06Z 首见（带货号推别人真仓，照 ESP-r34-Clock 先例，time 用首见推文）。docs/speaker.jpg 与推文图同场景：Pi Zero 2 W 压 USB DAC 搁在吉他音箱上，判实拍。安装脚本从源码构建 shairport-sync/nqptp 并写 systemd 单元，复刻门槛低，音质取决于 DAC。",
+    "images": [
+      "/media/pi-zero-airplay2/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Shell",
+      "homepage": null,
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "Nougat 六足机器人：18 路数字舵机加 ESP32，打印组装免焊接",
+    "channel": "X",
+    "author": "rookidroid",
+    "time": "2026-12-29T14:56:05Z",
+    "desc": "RookiDroid 的六足机器人 Nougat：18 颗数字舵机、ESP32 主控、3D 打印腿节全套在仓，构建指南按 print → flash → assemble → calibrate 走，用作者的控制板全程免焊。固件 software/hexapod_esp32 走 UDP 指令，配网页标定工具和 path_tool 路径工具，releases 有打包固件。hexapod 仓 2024-09 建、185★、GPL-3.0，是多机器人家族仓，Nougat 构建指南今天上线。",
+    "url": "https://github.com/rookidroid/hexapod",
+    "tags": [
+      "机器人",
+      "六足",
+      "ESP32",
+      "3D打印"
+    ],
+    "slug": "nougat-hexapod",
+    "summary": "hexapod 仓 2024-09-11 建，185★，GPL-3.0，C，push 2026-12-11。X @rookidroid 14:56:05Z 首见 Nougat（老仓 X 首见，照 ESPgotchi/PocketMage 先例，time 用推文）。构建页 rookidroid.com/build-your-own-nougat/ 全套引用仓内 robots/nougat/images/ 分件照（body/leg/foot 各面、组装 GIF、标定照）。封面用推文实机照（2048x2048）。库内无 hexapod/nougat/seeburg/ekranoplan/airplay 重复。",
+    "images": [
+      "/media/nougat-hexapod/cover.jpg"
+    ],
+    "gh": {
+      "stars": 185,
+      "forks": 0,
+      "language": "C",
+      "homepage": "https://rookidroid.com",
+      "branch": "main",
+      "topics": []
+    }
   }
 ]
