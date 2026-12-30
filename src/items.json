@@ -8792,4 +8792,160 @@
       ]
     }
   }
+  ,
+  {
+    "title": "a2nespad：NES/SNES 手柄直插 Apple II 游戏口，免硬件改造",
+    "channel": "GITHUB",
+    "author": "misterblack1",
+    "time": "2026-12-30T09:00:48Z",
+    "desc": "两只 NES/SNES 手柄直接插进 Apple II 的 16 针 game port，6502 直接给手柄供时钟，支持 II/II+/IIe/IIgs，还能与外接 9 针模拟摇杆同时使用，附 DOS 3.3 可启动测试盘。",
+    "url": "https://github.com/misterblack1/a2nespad",
+    "tags": [
+      "复古计算",
+      "键盘外设",
+      "游戏",
+      "DIY"
+    ],
+    "slug": "a2nespad",
+    "summary": "仓 created 2026-08-16T21:14:56Z（窗外），9★，Unlicense，Assembly。Hackaday 2026-12-30T09:00:48Z 报道首见，照 the-bell/PicoPBX 先例 time 用报道时间。11 文件：6502 asm 源码与 bin、DOS 3.3 可启动盘镜像（PADTEST 双口检测加 NESPAINT 画板）、WIRING.md 接线文档（pinout/timing/SNES 极性坑）。仓内 snes-reading.png 是示波器真机信号捕获非照片，封面用 Hackaday 报道视频帧实拍：Apple II 开盖接双手柄手持 game port 插头，报道链接 https://hackaday.com/2026/12/30/nes-snes-controllers-can-work-on-apple-ii-no-hardware-mods-needed/ 已核 200。",
+    "images": [
+      "/media/a2nespad/cover.jpg"
+    ],
+    "gh": {
+      "stars": 9,
+      "forks": 1,
+      "language": "Assembly",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "adsb-radar：无 PSRAM 的 ESP32 跑实时飞机雷达，圆屏加旋钮",
+    "channel": "GITHUB",
+    "author": "s0210310",
+    "time": "2026-12-30T10:41:43Z",
+    "desc": "普通 ESP32 WROOM-32（无 PSRAM）装下 TLS、世界地图和 25FPS 实时 ADS-B 飞机追踪，1.28 寸 GC9A01 圆屏雷达扫描显示，旋钮选机，配 3D 打印外壳。",
+    "url": "https://github.com/s0210310/adsb-radar",
+    "tags": [
+      "ESP32",
+      "显示屏",
+      "3D打印",
+      "ADS-B"
+    ],
+    "slug": "adsb-radar",
+    "summary": "仓 created 2026-12-28T16:27:13Z（窗外），MIT，1★，C++。X @ahm3dhub 2026-12-30T10:41:43Z 带货推解出真仓首见，照 ESP-r34-Clock 先例 time 用首见推文。src 全套 C++（feed/aircraft/display/encoder），assets/map.bin 地图数据，case/ OpenSCAD+STL，MakerWorld 打印壳在推文里。docs/radar.jpg 实拍核过：黑色闪粉 3D 打印壳 GC9A01 圆屏显示荷兰/比利时地图雷达扫描与飞机标号（TEST208 等呼号），金属旋钮，圣诞树背景真拍。",
+    "images": [
+      "/media/adsb-radar/cover.jpg"
+    ],
+    "gh": {
+      "stars": 1,
+      "forks": 0,
+      "language": "C++",
+      "homepage": "",
+      "branch": "main",
+      "topics": [
+        "3d-printing",
+        "ads-b",
+        "adsb",
+        "aviation",
+        "esp32",
+        "flight-tracker",
+        "gc9a01",
+        "openscad",
+        "platformio",
+        "radar",
+        "rotary-encoder"
+      ]
+    }
+  },
+  {
+    "title": "eink-typer：折叠墨水屏机械键盘写作机，离线写文档",
+    "channel": "GITHUB",
+    "author": "huyvector",
+    "time": "2026-12-30T11:52:43Z",
+    "desc": "Seeed EE05（ESP32-S3）加 4.26 寸墨水屏 800×480 加 40 键机械键盘（Pro Micro ATmega32U4）装进折叠外壳，独立写英文与越南语文档，存 SD 卡，Wi-Fi 或蓝牙传输。",
+    "url": "https://github.com/huyvector/eink-typer",
+    "tags": [
+      "ESP32",
+      "键盘",
+      "墨水屏",
+      "DIY"
+    ],
+    "slug": "eink-typer",
+    "summary": "仓 created 2026-12-19T08:53:19Z（窗外），0★，语言标 HTML。EFY 报道经 X @8bit_moaner 2026-12-30T11:52:43Z 首见，照 the-bell 先例 time 用首见时间，报道链接 https://www.electronicsforu.com/news/esp32-s3-powers-a-portable-e-paper-writer 已核 200。仓 device.jpg 实拍核过：白色 3D 打印折叠壳笔记本形态，墨水屏显示 E-Ink Typer 菜单（Write/Files/Save/Wi-Fi/Bluetooth/Mount SD 等），40 键奶白键帽，切割垫桌面真拍。",
+    "images": [
+      "/media/eink-typer/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "coyopedal：ESP32-S3 跑 48kHz 神经放大器建模的吉他踏板",
+    "channel": "GITHUB",
+    "author": "dashersw",
+    "time": "2026-12-30T12:42:58Z",
+    "desc": "柏林 Coyotiv 开源 GPL-3.0 固件：ESP32-S3 上跑 Neural Amp Modeler A2-Full（约为 A2-Lite 七倍计算量），48kHz 无断音，双核各占 91%/94%，193 种放大器模型实机验证，样本级差值低至 -90dB。",
+    "url": "https://github.com/dashersw/coyopedal",
+    "tags": [
+      "ESP32",
+      "ESP32-S3",
+      "音频",
+      "神经网络"
+    ],
+    "slug": "coyopedal",
+    "summary": "仓 created 2026-09-12T19:22:55Z（窗外），336★，GPL-3.0。FabScene 2026-12-30 报道，X @noboo 12:42:58Z 首见，照 the-bell/PicoPBX 先例 time 用首见推文，报道链接 https://fabscene.com/new/news/coyopedal-esp32-s3-nam-a2-full-guitar-amp-pedal-gpl/ 已核 200。参考板 Waveshare ESP32-S3-Touch-AMOLED-2.06，另支持两款带屏板与无屏开发板（均需 8MB PSRAM），吉他 I/O 走市售 USB 声卡（S3 做 USB host）。仓内仅 web/og.png 无实拍，封面用 FabScene 报道配图：AMOLED 屏显示 Diezel Herbert 放大器模型与信号链真拍。",
+    "images": [
+      "/media/coyopedal/cover.jpg"
+    ],
+    "gh": {
+      "stars": 336,
+      "forks": 24,
+      "language": "C++",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "pi5-laptop-lcd-fpga：FPGA 当 LVDS 发送器，Pi 5 点亮回收笔记本屏",
+    "channel": "GITHUB",
+    "author": "pahasara2003",
+    "time": "2026-12-30T14:12:39Z",
+    "desc": "Raspberry Pi 5 桌面输出到回收笔记本 LVDS 面板 1366×768 60Hz：FPGA 写 Verilog 做 LVDS 发送（源码加 testbench 加预编译 sof），images/ 有接线图与真机实拍。",
+    "url": "https://github.com/pahasara2003/pi5-laptop-lcd-fpga",
+    "tags": [
+      "Raspberry Pi",
+      "FPGA",
+      "显示屏",
+      "DIY"
+    ],
+    "slug": "pi5-laptop-lcd-fpga",
+    "summary": "仓 created 2026-12-30T14:12:39Z，MIT，Verilog。images/setup.jpg 实拍核过：拆机笔记本 LVDS 面板点亮显示 Firefox（Wikipedia FPGA 条目）与终端（可见 Raspberry Pi 5 字样），旁 FPGA 板加 USB Blaster 加洞洞板电源屏显 11.85V 真拍；panel-wiring.png 接线示意。含 prebuilt/lvds_panel.sof 预编译比特流、Verilog 源码与 testbench、raspberry-pi/config.txt。",
+    "images": [
+      "/media/pi5-laptop-lcd-fpga/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Verilog",
+      "homepage": "",
+      "branch": "main",
+      "topics": [
+        "cyclone-iv",
+        "dpi",
+        "fpga",
+        "lcd",
+        "lvds",
+        "raspberry-pi-5",
+        "verilog"
+      ]
+    }
+  }
 ]
