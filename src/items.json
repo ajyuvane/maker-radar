@@ -8354,5 +8354,187 @@
       "branch": "main",
       "topics": []
     }
+  },
+  {
+    "title": "四路 200W 电子负载：Blue Pill 加四个 IRFZ44N，BOM 十美元",
+    "channel": "GITHUB",
+    "author": "AhmedH2O",
+    "time": "2026-12-30T01:31:27Z",
+    "desc": "STM32F103C8T6 蓝药丸驱动四路并联 IRFZ44N 恒流电子负载，四通道可编程，恒流sink 加 Spirito 高压降额和定时 200W 老化模式，给电源类台架测试用。BOM 约 $9.40（506 埃镑），洞洞板手焊实拍，屏上 10.4V 10.1A 104W 读数与固件对得上，MIT。",
+    "url": "https://github.com/AhmedH2O/STM32-DC-Load-200W",
+    "tags": [
+      "STM32",
+      "电源",
+      "DIY"
+    ],
+    "slug": "stm32-dc-load-200w",
+    "summary": "仓 created 2026-12-30T01:31:27Z，0★，MIT，C。images/prototype_front、prototype_internal、test_bench 三张实拍目检核过：洞洞板手焊蓝药丸+四 MOS 散热风扇阵，bench 图屏显 2.5A×4 / 10.4V 10.1A 104W。作者自述测试台不是精密仪器，功率管没加绝缘件。",
+    "images": [
+      "/media/stm32-dc-load-200w/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "热融合手持相机：夜视叠热成像，ESP32-S3 加 MLX90640",
+    "channel": "GITHUB",
+    "author": "Amir-ahm",
+    "time": "2026-12-29T21:08:21Z",
+    "desc": "手持相机把 MLX90640 热成像叠进低光夜视画面，一个画面同时看热和看暗。网购模组加五件 3D 打印件即可复刻，docs 里有装机全程实拍（front_plate/inside/capacitor_row 等），组装视频在 README，MIT。",
+    "url": "https://github.com/Amir-ahm/thermal-fusion-camera",
+    "tags": [
+      "ESP32",
+      "ESP32-S3",
+      "传感器",
+      "3D打印"
+    ],
+    "slug": "thermal-fusion-camera",
+    "summary": "仓 created 2026-12-29T21:08:21Z，0★，MIT，C++，topics 含 esp32-s3/mlx90640/thermal-camera。docs/images/camera.jpg 三视角手持实拍核过（THERMAL FUSION 印字双镜头壳），另有 14 张装机步骤实拍。可复刻度高：BOM 网购件+打印件清单齐全。",
+    "images": [
+      "/media/thermal-fusion-camera/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "homepage": "",
+      "branch": "main",
+      "topics": [
+        "3d-printing",
+        "arduino",
+        "diy",
+        "esp32-s3",
+        "mlx90640",
+        "night-vision",
+        "thermal-camera"
+      ]
+    }
+  },
+  {
+    "title": "水泵光学读数器：Pico 2W 加 OPT101 隔空读 Grundfos 流量",
+    "channel": "GITHUB",
+    "author": "JsBergbau",
+    "time": "2026-12-29T22:23:15Z",
+    "desc": "不接电线：OPT101 光电二极管贴在 Grundfos ALPHA 循环泵端盖上，隔空解码泵的光遥测（流量/扬程/运行模式/泵 ID），本地 Web 界面 + REST API + MQTT 进 Home Assistant，BLE 仿真水位平衡。作者 JsBergbau 是 TSL2561/ML8511 老牌传感器库作者，GPL-3.0。",
+    "url": "https://github.com/JsBergbau/OpenAlphaReader",
+    "tags": [
+      "Raspberry Pi Pico",
+      "传感器",
+      "Home Assistant"
+    ],
+    "slug": "openalphareader",
+    "summary": "仓 created 2026-12-29T22:23:15Z，0★，GPL-3.0，C++，RP2350/Pico 2W。docs/openalphareader-montage-pumpe.webp 实拍核过：OPT101 铝箔遮光贴在 ALPHA1 180 泵盖上，德莱康绑带固定。89 文件含固件+文档+SVG 滤波曲线。",
+    "images": [
+      "/media/openalphareader/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "homepage": "",
+      "branch": "main",
+      "topics": [
+        "alpha-reader",
+        "bluetooth-low-energy",
+        "go-balance",
+        "grundfos",
+        "grundfos-alpha",
+        "heat-pump",
+        "home-assistant",
+        "home-automation",
+        "hydraulic-balancing",
+        "mqtt",
+        "opt101",
+        "optical-communication",
+        "raspberry-pi-pico",
+        "raspberry-pi-pico-2-w",
+        "rp2350"
+      ]
+    }
+  },
+  {
+    "title": "CarPlay 导航上抬头显示：dongle 旁路读数据加 ESP32-C5",
+    "channel": "GITHUB",
+    "author": "Markuwan",
+    "time": "2026-12-29T22:45:05Z",
+    "desc": "车机 CarPlay 的 Google Maps 导航和 ABRP 电量数据走 USB dongle 旁路读出，ESP32-C5 固件处理后投到抬头显示。C5-N16R8 开发板在换挡区实拍、dongle 插车 USB 口实拍，MIT。",
+    "url": "https://github.com/Markuwan/carplay-hud",
+    "tags": [
+      "ESP32",
+      "ESP32-C5",
+      "显示"
+    ],
+    "slug": "carplay-hud",
+    "summary": "仓 created 2026-12-29T22:45:05Z，0★，MIT，C。docs/images/esp32-c5.jpg（C5 模块贴仪表台，P 档亮灯）与 dongle-in-car.jpg（dongle 插车机 USB）实拍核过。HUD 主体显示效果未在仓内见到真机照片，summary 写明。",
+    "images": [
+      "/media/carplay-hud/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "Pico 2 四路模拟内线交换机：四台转盘电话互通",
+    "channel": "GITHUB",
+    "author": "takao-t",
+    "time": "2026-12-30T01:45:00Z",
+    "desc": "Raspberry Pi Pico 2/2W 做四线模拟 PBX：铃流、拨号脉冲、通话回路全在板子上，四台黑色转盘电话互相拨打。Switchboard 打样的绿色实板照，FabScene 报道首见。",
+    "url": "https://github.com/takao-t/PicoPBX",
+    "tags": [
+      "Raspberry Pi Pico",
+      "音频",
+      "DIY"
+    ],
+    "slug": "picopbx",
+    "summary": "仓 created 2026-12-23T06:29:23Z（窗外），push 12-29T23:18Z，0★，无许可证，Python。FabScene 2026-12-30 报道首见，照 the-bell 先例 time 用报道时间。pico_pbx.jpg 实板照核过：Switchboard 焊的四路板，Pico 2 + 四路 RJ11 口+铃流电路。",
+    "images": [
+      "/media/picopbx/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "八通道定时开关钟：LilyGO T7-S3 周计划加实体开关",
+    "channel": "GITHUB",
+    "author": "jaccobezemer",
+    "time": "2026-12-29T21:26:09Z",
+    "desc": "LilyGO T7-S3（ESP32-S3）八通道开关钟：每路独立周计划，TFT 显示 + 实体拨动开关和按钮，Web 界面配置，自制载板用 MCP23017 扩 IO 驱继电器，MPL-2.0。",
+    "url": "https://github.com/jaccobezemer/TimeSwitch",
+    "tags": [
+      "ESP32",
+      "ESP32-S3",
+      "PCB",
+      "DIY"
+    ],
+    "slug": "timeswitch",
+    "summary": "仓 created 2026-12-29T21:26:09Z，0★，MPL-2.0，C。images/IMG_9004 等五张 iPhone 实拍核过：自制绿色载板背面 MCP23017-E/SO + ULN2003A 八路达林顿 + 继电器区，焊点带助焊剂残留是真焊。",
+    "images": [
+      "/media/timeswitch/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
   }
 ]
