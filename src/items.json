@@ -8947,5 +8947,148 @@
         "verilog"
       ]
     }
+  },
+  {
+    "title": "meraki-perabots-2026：PeraBots 2026 大学组冠军机器人全开源",
+    "channel": "GITHUB",
+    "author": "its-thakshila",
+    "time": "2026-12-30T14:21:15Z",
+    "desc": "斯里兰卡 Peradeniya 大学 Meraki 队冠军方案 MIT 全开源：一块 ESP32 带 4×HC-SR04+双 VL53L0X+光槽编码器+IR 循迹+TCS34725+MPU6050，盲走障碍场、迷宫数线索、魔方阵算步取放，配 Webots 数字孪生与 SIL/HIL 测试。",
+    "url": "https://github.com/its-thakshila/meraki-perabots-2026",
+    "tags": [
+      "ESP32",
+      "机器人",
+      "Webots",
+      "比赛"
+    ],
+    "slug": "meraki-perabots-2026",
+    "summary": "仓 created 2026-12-30T14:21:15Z（窗口内），MIT，0★，C++/PlatformIO，项目站 its-thakshila.github.io/meraki-perabots-2026。PeraBots 2026（Peradeniya 大学 2026-12-12 决赛）大学组冠军机器人：Trial1 盲走障碍场、Trial2 探 9×4 迷宫数蓝/绿线索砖与转弯数、Trial3 按 magic square 15−a−b 算取胜步并单舵机夹取放置，20×20×20cm 限高无 LiDAR。docs/images/ 13 张 IMG_*.JPG 实拍核过（IMG_1124 特写：黄轮、白色夹爪、超声波阵列、红外灯条），但照片角落带活动摄影方水印「ALL IMAGES © GAUGE — ALL RIGHTS RESERVED」，robot-closeup.jpg 与 testing-start.JPG 是同组照片的无水印裁剪，照 mood-signal 先例封面不转存，images 留空。",
+    "images": [],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "homepage": "https://its-thakshila.github.io/meraki-perabots-2026/",
+      "branch": "main",
+      "topics": [
+        "esp32",
+        "autonomous-robot",
+        "webots",
+        "competition"
+      ]
+    }
+  },
+  {
+    "title": "photopainter：Waveshare PhotoPainter 变文学时钟，七色墨水屏翻页",
+    "channel": "GITHUB",
+    "author": "markusvankempen",
+    "time": "2026-12-30T16:31:33Z",
+    "desc": "给 Waveshare PhotoPainter（RP2040+7.3 寸七色墨水屏）写替代固件：文学时钟按当前时间从古腾堡公版书里找提到此刻的段落并高亮，15 分钟翻页轮播个人照片，PCF85063 RTC+SD 卡+USB-C 串口，Apache-2.0。",
+    "url": "https://github.com/markusvankempen/photopainter",
+    "tags": [
+      "RP2040",
+      "墨水屏",
+      "时钟",
+      "DIY"
+    ],
+    "slug": "photopainter",
+    "summary": "仓 created 2026-12-30T16:31:33Z（窗口内），Apache-2.0，C/Pico SDK，0★。images/photo-mode.jpg 实拍核过：木框 PhotoPainter 摆桌上显示街市照片+右上角 9:21 Wednesday 30 Dec（拍摄当天日期），屏上还贴着出厂撕膜标签；quote-mode.jpg 为 Lady Audley's Secret（1862，古腾堡公版）引文整页。默认 15 分钟对齐翻页，全刷约 35 秒，间隙控制器保持供电；PCF85063 内部走 UTC 屏显本地时间；FAT32 SD 卡存照片与文本。README 写明只验证原版 PhotoPainter，(B) 型未验证。",
+    "images": [
+      "/media/photopainter/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C",
+      "homepage": "",
+      "branch": "main",
+      "topics": [
+        "rp2040",
+        "e-paper",
+        "literary-clock",
+        "waveshare"
+      ]
+    }
+  },
+  {
+    "title": "X2D-Smart-Thermostat：ESP32+CC1101 逆向老温控器，触屏接入 Home Assistant",
+    "channel": "GITHUB",
+    "author": "ask4ska",
+    "time": "2026-12-30T17:33:57Z",
+    "desc": "改造 X2D 水暖温控：CC1101 听老 TYBOX 温控器射频指令（老协议无加密，ChatGPT 协助解码），ESP32 触屏面板接管锅炉还能控灯，Home Assistant 面板+自动化+3D 打印外壳全进仓。",
+    "url": "https://github.com/ask4ska/X2D-Smart-Thermostat",
+    "tags": [
+      "ESP32",
+      "CC1101",
+      "Home Assistant",
+      "温控"
+    ],
+    "slug": "x2d-smart-thermostat",
+    "summary": "仓 created 2026-12-30T17:33:57Z（窗口内），无许可证，Python/C++，0★。作者 X @ask4ska 18:05:25-31Z 加泰语三连推：ESP32+CC1101 监听 X2D/TYBOX 温控器射频指令（协议是老批次无加密，用 ChatGPT 解码含义），餐厅触屏面板既控灯/空调又当温控器，面板、自动化与 STL 已传 GitHub。推文与仓内实拍核过：手持亚克力壳触屏显示 Casa 23.2°C/Dia/Nit/20.0°C/Termostat HA apagat（docs/panel.jpg 当封面）、木架挂装屏显 18:30/10.5°C、CC1101 接线台面照。docs/enclosure.png 是外壳示意图非实拍。无许可证，复刻注意。",
+    "images": [
+      "/media/x2d-smart-thermostat/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "saturnet：一块 ESP32 给 SEGA Saturn 手柄口装上 Wi-Fi",
+    "channel": "GITHUB",
+    "author": "shurBAYO",
+    "time": "2026-12-30T19:11:41Z",
+    "desc": "自制适配器插 Saturn 2 号手柄口：经典 ESP32+电平转换+手柄延长线，主机自己供电。电视上用手柄选 Wi-Fi、Discord 正在玩状态、NTP 对时已实机验证，维基游戏简介模拟器已通，在线对战开发中，GPL-3.0。",
+    "url": "https://github.com/shurBAYO/saturnet",
+    "tags": [
+      "ESP32",
+      "复古",
+      "游戏机",
+      "网络"
+    ],
+    "slug": "saturnet",
+    "summary": "仓 created 2026-12-30T19:11:41Z（窗口内），GPL-3.0，C，0★。首见 X @EnriqueBayoB 19:32:40Z 实机视频（Saturn+CRT+手柄口适配器红灯），封面抽 6 秒帧特写：ESP32 小板带红色 LED 插在手柄口、手柄延长线引出。已实机验证：电视端手柄选 Wi-Fi、Discord 游戏状态、NTP 对时；Wikipedia 摘要只在模拟器测过；在线对战未就绪。配套 SAROO Link Upgrade 菜单（同作者，纯 UI 软件未收）。README 自述 home project 仍在测试、只在自己主机验证过，需焊接，警告勿刷市售 BlueRetro（引脚不同会损坏）。组装指南 guia/ADAPTER.md 分步图示。",
+    "images": [
+      "/media/saturnet/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "dso-tc2-firmware：FNIRSI DSO-TC2 口袋示波器拆机逆向+RAM 自制固件",
+    "channel": "GITHUB",
+    "author": "Damirusnik",
+    "time": "2026-12-30T19:53:13Z",
+    "desc": "拆 FNIRSI DSO-TC2 口袋示波器：交互式板图+KiCad 原理图+前后板实拍标注 SWCLK/SWDIO，自制 MM32F103RET6 固件只跑 RAM 不碰 flash（关机即恢复原厂），已在一台实机点亮、读按键、测电阻，代码 MIT。",
+    "url": "https://github.com/Damirusnik/dso-tc2-firmware",
+    "tags": [
+      "拆解",
+      "固件",
+      "示波器",
+      "测试仪器"
+    ],
+    "slug": "dso-tc2-firmware",
+    "summary": "仓 created 2026-12-30T19:53:13Z（窗口内），代码 MIT / hardware 照片与 KiCad 文件 CC BY-SA 4.0，0★。hardware/front.jpg+back.jpg 2898×3850 真拆机照核过（蓝板双 MCU、8.000 晶振、丝印齐全，标注 GND/SWCLK/SWDIO/CN1 排线与 28V 齐纳测试点），交互式板图发布在 damirusnik.github.io/dso-tc2-firmware/hardware/。tester/ 自研固件目标主控 MM32F103RET6，仅 RAM 运行：启动、画屏、读按键、测试座测电阻已在一台实机通过（界面俄文）；pyOCD+ST-Link 走 SWD 烧 RAM。README 明确警告勿擦 flash/勿动读保护——原厂固件无公开备份，刷坏即砖。",
+    "images": [
+      "/media/dso-tc2-firmware/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
   }
 ]
