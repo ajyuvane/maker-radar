@@ -8537,4 +8537,259 @@
       "topics": []
     }
   }
+  ,
+  {
+    "title": "libya-radio：点亮利比亚地图的树莓派网络收音机",
+    "channel": "GITHUB",
+    "author": "Jaburas",
+    "time": "2026-12-30T02:36:13Z",
+    "desc": "树莓派网络收音机播利比亚电台，3D 打印的利比亚地图剪影立在桌上，正在播哪个城市就点亮哪块，红色 LED + JBL 小音箱出声，demo 视频在仓。",
+    "url": "https://github.com/Jaburas/libya-radio",
+    "tags": [
+      "树莓派",
+      "音频",
+      "3D打印",
+      "DIY"
+    ],
+    "slug": "libya-radio",
+    "summary": "仓 created 2026-12-30T02:36:13Z，0★，无许可证，14 文件。hardware/photo.jpg 实拍核过：地图剪影+亮灯+桌面环境真拍；hardware/demo.mp4 演示视频在仓；wiring.png 接线图。无许可证写明。",
+    "images": [
+      "/media/libya-radio/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "ai-bin：树莓派 + Hailo AI HAT 视觉分拣垃圾桶",
+    "channel": "GITHUB",
+    "author": "ayr9595",
+    "time": "2026-12-30T03:02:23Z",
+    "desc": "树莓派带 Hailo AI HAT，相机拍照分类垃圾，舵机转盖开槽把垃圾落进对应桶；青色 3D 打印圆底座双瓣开合，走线开槽。",
+    "url": "https://github.com/ayr9595/ai-bin",
+    "tags": [
+      "树莓派",
+      "传感器",
+      "3D打印",
+      "AI"
+    ],
+    "slug": "ai-bin",
+    "summary": "仓 created 2026-12-30T03:02:23Z，0★，无许可证，16 文件（12 个代码文件，Python）。docs/bin.jpg 实拍核过：3D 打印底座内 Pi+相机排线+驱动板真装，工作台环境真拍。",
+    "images": [
+      "/media/ai-bin/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "pico-virtua-display：用 Pico 伪装 SSD1306 做出的虚拟显示器",
+    "channel": "GITHUB",
+    "author": "hidori",
+    "time": "2026-12-30T03:29:24Z",
+    "desc": "一块 Pico 当 I2C 从机伪装成 SSD1306 收图，另一块把画面走 UVC 流给电脑，系统就多出一块虚拟显示器；固件全开源，Arduino 框架。",
+    "url": "https://github.com/hidori/pico-virtua-display",
+    "tags": [
+      "Raspberry Pi Pico",
+      "显示",
+      "DIY"
+    ],
+    "slug": "pico-virtua-display",
+    "summary": "仓 created 2026-12-30T01:59:12Z，Apache-2.0，32 文件全源码（.ino + src/i2c、src/ssd1306、src/usb UVC + examples + tests + CI），仓内 0 图。作者 X @gga00463（=hidori）03:29Z 首见连发制作过程，两块 RP2040-Zero 面包板实拍核过；照 oil-monitor 先例封面用推文实拍，time 用 X 首见推文时间。",
+    "images": [
+      "/media/pico-virtua-display/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "office-temperature：Pi Zero 办公室温湿度监视器",
+    "channel": "GITHUB",
+    "author": "vipermuffin",
+    "time": "2026-12-30T03:44:23Z",
+    "desc": "Pi Zero + 温湿度传感器装在 3D 打印支架的小屏上，大数字显示当前温度、8 小时曲线回看，带露点计算和 CSV 导出，办公室真机在跑。",
+    "url": "https://github.com/vipermuffin/office-temperature",
+    "tags": [
+      "树莓派",
+      "传感器",
+      "3D打印",
+      "DIY"
+    ],
+    "slug": "office-temperature",
+    "summary": "仓 created 2026-12-30T03:44:23Z，MIT，90 文件。docs/old-monitor.webp 真机屏照核过：带边框螺丝的实屏跑 Pi 桌面，Temperature Reader 78.25°F + 曲线（屏上内容与代码对应）；docs 其余为 mockup/UI 截图，真机照仅此一张。",
+    "images": [
+      "/media/office-temperature/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "TickBand：STM32F411 + FreeRTOS + LVGL 自制智能手环",
+    "channel": "GITHUB",
+    "author": "q2499491064-gif",
+    "time": "2026-12-30T05:53:53Z",
+    "desc": "STM32F411 手环终端：FreeRTOS + LVGL 表盘，双板原理图、PCB 工程和 Gerber 全套开放，传感器驱动齐全，支持蓝牙固件升级。",
+    "url": "https://github.com/q2499491064-gif/TickBand",
+    "tags": [
+      "STM32",
+      "PCB",
+      "蓝牙",
+      "显示"
+    ],
+    "slug": "tickband",
+    "summary": "仓 created 2026-12-30T05:53:53Z，GPL-3.0，889 文件（含 LVGL）。docs/images/device.png 实拍核过：白壳灰表带成品腕表，屏显青色表盘 09:01 与电量图标，木桌真拍。原理图+PCB+Gerber+BLE OTA 全套可复刻。作者同日另建 VisionLamp。",
+    "images": [
+      "/media/tickband/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C",
+      "homepage": "",
+      "branch": "main",
+      "topics": [
+        "embedded-c",
+        "freertos",
+        "lvgl",
+        "stm32f411",
+        "ymodem"
+      ]
+    }
+  },
+  {
+    "title": "VisionLamp：双 ESP32-S3 护眼台灯，ToF+视觉自适应调光",
+    "channel": "GITHUB",
+    "author": "q2499491064-gif",
+    "time": "2026-12-30T07:02:35Z",
+    "desc": "2026 第九届全国大学生嵌入式芯片与系统设计竞赛东部赛区二等奖作品：双 ESP32-S3，VL53L1X ToF 测距 + OV2640 端侧视觉，融合做自适应护眼调光。",
+    "url": "https://github.com/q2499491064-gif/VisionLamp-ESP32S3",
+    "tags": [
+      "ESP32",
+      "ESP32-S3",
+      "传感器",
+      "课设"
+    ],
+    "slug": "visionlamp",
+    "summary": "仓 created 2026-12-30T07:02:35Z，MIT，71 文件。docs/images/prototype.jpg 实拍核过：白色 3D 打印支架装 ToF/相机/LED 模组 + 蓝色电池盒，实验台真拍。原理图两张 + 软件流程图 + 领奖照（打码）在 docs。",
+    "images": [
+      "/media/visionlamp/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "homepage": "",
+      "branch": "main",
+      "topics": [
+        "computer-vision",
+        "edge-ai",
+        "embedded-systems",
+        "esp-idf",
+        "esp32-s3",
+        "freertos",
+        "fuzzy-control",
+        "ov2640",
+        "pwm-dimming",
+        "vl53l1x"
+      ]
+    }
+  },
+  {
+    "title": "esp32-smart-plant-pot：自制双路稳压 PCB 的自主浇水花盆",
+    "channel": "GITHUB",
+    "author": "eyalbarel",
+    "time": "2026-12-30T07:14:56Z",
+    "desc": "12 年级电子课毕业作品：自制双路稳压 PCB 载 ESP32，OLED 显示，土壤传感器测湿度，水泵自动浇水，双向 Telegram Bot 远程控制。",
+    "url": "https://github.com/eyalbarel/esp32-smart-plant-pot",
+    "tags": [
+      "ESP32",
+      "PCB",
+      "传感器",
+      "DIY"
+    ],
+    "slug": "esp32-smart-plant-pot",
+    "summary": "仓 created 2026-12-30T07:14:56Z，0★，无许可证（自述 12th-grade Electronics final project），39 文件。docs/images/pcb-assembled.jpg 与 prototype.jpg 实拍核过：绿色自制板焊 ESP32 模组+接线端子，白 3D 打印泵壳+硅胶管接真花盆盆栽真拍。无许可证写明。",
+    "images": [
+      "/media/esp32-smart-plant-pot/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "homepage": "",
+      "branch": "main",
+      "topics": [
+        "arduino",
+        "electronics",
+        "esp32",
+        "iot",
+        "pcb",
+        "smart-plant-pot",
+        "telegram-bot"
+      ]
+    }
+  },
+  {
+    "title": "cyw43-fun：把 Pico W 的 Wi-Fi 芯片变成自己能编程的 SDR",
+    "channel": "GITHUB",
+    "author": "MakerClassCZ",
+    "time": "2026-12-30T07:44:44Z",
+    "desc": "逆向 Pico W/Pico 2 W 的 CYW43439 Wi-Fi 芯片：厂商没公开的寄存器逐个试出来，让芯片内部跑自己的程序直接控射频，开源库 cyw43-fun，不外加硬件就能收 Zigbee/Thread 频段。",
+    "url": "https://github.com/MakerClassCZ/cyw43-fun",
+    "tags": [
+      "Raspberry Pi Pico",
+      "射频",
+      "固件",
+      "DIY"
+    ],
+    "slug": "cyw43-fun",
+    "summary": "仓 created 2026-12-23T19:06:45Z（窗外），MIT，277 文件，1★。chiptron.cz 2026-12-30T07:44:44Z 报道首见，照 the-bell/PicoPBX 先例 time 用报道时间。作者 Vláďa Smitka 逆向 CYW43439 寄存器并实测频谱，库含 examples/host 工具/python 工具。仓内 0 实拍（docs 仅 picopad.png），封面用 chiptron 报道配图 picopad.webp，报道链接 https://chiptron.cz/sdr-na-pico-w-zigbee-i-thread-bez-dalsiho-hw/ 已核 200。",
+    "images": [
+      "/media/cyw43-fun/cover.jpg"
+    ],
+    "gh": {
+      "stars": 1,
+      "forks": 0,
+      "language": "C",
+      "homepage": "",
+      "branch": "main",
+      "topics": [
+        "bluetooth",
+        "cyw43439",
+        "esp-now",
+        "ieee802154",
+        "pico-sdk",
+        "raspberry-pi-pico-w",
+        "reverse-engineering",
+        "rp2040",
+        "rp2350",
+        "sdr",
+        "thread",
+        "wifi",
+        "zigbee"
+      ]
+    }
+  }
 ]
