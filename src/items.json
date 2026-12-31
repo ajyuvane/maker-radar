@@ -9227,5 +9227,214 @@
       "branch": "main",
       "topics": []
     }
+  },
+  {
+    "title": "spark-orb-v1：玻璃球罩圆屏 AMOLED 的本地家居/时钟显示终端",
+    "channel": "GITHUB",
+    "author": "sparkoslab",
+    "time": "2026-12-31T02:47:48Z",
+    "desc": "60mm 玻璃罩压在 1.75 寸圆 AMOLED 触屏上的桌面球：显示太空/星空/时钟与家居状态，本地运行无账号无云，配打印支架、清单、构建指南、固件和示例服务端；v1.0 已建每日在用（真机照+4K 视频），MIT。",
+    "url": "https://github.com/sparkoslab/spark-orb-v1",
+    "tags": [
+      "ESP32",
+      "显示",
+      "智能家居",
+      "3D打印"
+    ],
+    "slug": "spark-orb-v1",
+    "summary": "仓 created 2026-12-31T02:47:48Z，MIT，C，0★，48MB（含 4K 视频）。images/real_orb_living_sun.jpg 实拍核过：暗室中玻璃球内圆屏显示动态太阳纹理+11:34 时钟，电线隐约可见；另 real_orb_moon/real_orb_night_sky 两张真机照+4 条 mp4。README 有 proven/not-proven 表：v1.0 硬件已建且每日在用（照片即实物）；v1.1（仓内文件）修正三个装配问题、仅经脚本对板厂 3D 模型核验、未打印——照 BaroBumper 先例照收并把未打印范围写明。定位本地替代 Siri/Alexa 的球面终端：打印件+零件清单+构建指南+固件+示例服务端齐全。",
+    "images": [
+      "/media/spark-orb-v1/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "STM32-Music-Visualizer：F411+自制前端 PCB 驱动 8×8 RGB 矩阵实时频谱",
+    "channel": "GITHUB",
+    "author": "gurjotsingh4",
+    "time": "2026-12-31T04:33:06Z",
+    "desc": "STM32F411 实时八段音频频谱：板载驻极体麦克风/3.5mm aux 双输入物理切换，开机自动测噪声底校准，响度按 dB 感知缩放，62.5FPS 多速率滤波驱动 8×8 可寻址 RGB 矩阵，自制模拟前端 PCB，面包板实拍。",
+    "url": "https://github.com/gurjotsingh4/STM32-Music-Visualizer",
+    "tags": [
+      "STM32",
+      "音频",
+      "LED矩阵",
+      "频谱"
+    ],
+    "slug": "stm32-music-visualizer",
+    "summary": "仓 created 2026-12-31T04:33:06Z，无许可证，C，0★。docs/images/breadboard_prototype.jpg 实拍核过：F411 黑板+自制前端小板+杜邦线+纸巾包裹的扬声器，木桌背景；schematic.png/pcb_render.png 为原理图与渲染（未当封面），demo.gif 演示。特性：麦克风/aux 双输入切换、启动或按键时自动测底噪并判断输入模式、dB 感知响度缩放、62.5FPS 连续多速率滤波。模拟前端含放大与滤波链。",
+    "images": [
+      "/media/stm32-music-visualizer/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "hantek2xx2-wifi：ESP32-S3 把 Hantek 手持示波器变成无线 SCPI 仪器",
+    "channel": "GITHUB",
+    "author": "anarsoul",
+    "time": "2026-12-31T04:37:41Z",
+    "desc": "ESP32-S3 SuperMini 顶替电脑插进 Hantek 2C42/2C72/2D42/2D72 的 USB 口，把 SCPI 挂到 TCP 5025，配套作者自研开源固件 hantek2xx2-fw；Rust + esp-hal + embassy 编写，3D 打印壳可装 18650/LiPo，壳内实拍核过，GPL-3.0。",
+    "url": "https://github.com/anarsoul/hantek2xx2-wifi",
+    "tags": [
+      "ESP32",
+      "示波器",
+      "Rust",
+      "无线"
+    ],
+    "slug": "hantek2xx2-wifi",
+    "summary": "仓 created 2026-12-31T04:37:41Z，GPL-3.0，Rust，0★，topics 含 esp-hal/esp32-s3/usb-host/nostd。case/large-open.jpg 实拍核过：白色打印壳内 18650（3.7V 1200mAh BLL 25104 丝印）+ESP32-S3 SuperMini 板蓝灯亮，切割垫+标尺背景；large-closed.jpg/antenna.jpg 另两张。README 详实：AliExpress 板天线出厂焊反要自己翻面重焊（附照片对照）、SCPI 走 TCP 5025。作者 anarsoul 是 Panfrost 显卡驱动开发者。注意自述 WIP：只在 2C72 一块板上短时间跑通，PLAN.md 列进度——照社区固件先例收并写明。",
+    "images": [
+      "/media/hantek2xx2-wifi/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Rust",
+      "homepage": "",
+      "branch": "main",
+      "topics": [
+        "embassy",
+        "esp-hal",
+        "esp32-s3",
+        "hantek",
+        "nostd",
+        "rust",
+        "usb-host",
+        "websocket",
+        "wifi"
+      ]
+    }
+  },
+  {
+    "title": "swarm-warehouse-robots：ESP32+ArUco 多机器人仓库搬运群",
+    "channel": "GITHUB",
+    "author": "siddmp",
+    "time": "2026-12-31T05:03:40Z",
+    "desc": "大学课程多机器人仓库自动化：ESP32 小车群+车顶 ArUco 码架+顶视 OpenCV 定位，Python+WebSocket 调度，WhatsApp 实拍真车核过，电路图/代码/ArUco 标记全在仓。",
+    "url": "https://github.com/siddmp/swarm-warehouse-robots",
+    "tags": [
+      "ESP32",
+      "机器人",
+      "ArUco",
+      "OpenCV"
+    ],
+    "slug": "swarm-warehouse-robots",
+    "summary": "仓 created 2026-12-31T05:03:40Z，无许可证，Python，0★。「swarm robots/robot photos/」两张 WhatsApp 2026-12-31 实拍核过：3D 打印底盘双层货架小车（黄色轮+红色指示灯亮+车顶 ArUco 标记架），真车真线；CIRCUIT DIAGRAM.jpg 接线图（未当封面）。自述课程项目：ESP32 机器人+ArUco 标记+Python/OpenCV+WebSocket 控制，作者自述负责采购/焊接接线/部分代码。仓结构较乱（目录带空格）但实物+代码+标记齐全。",
+    "images": [
+      "/media/swarm-warehouse-robots/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "esp32-water-shutoff-valve：ESPHome 给 Rheem 电动水阀加 HA 位置反馈",
+    "channel": "GITHUB",
+    "author": "ferretfritter",
+    "time": "2026-12-31T06:08:31Z",
+    "desc": "ESPHome 固件驱动 KLD20 24V 电动总水阀（Rheem 7388598）：市售 ESP32 四路继电器板控制开/关/停，两枚 16mm IP67 按钮物理旁路，Home Assistant 实时显示阀门位置；继电器板实拍核过，作者明示非安全器件、接水路前先自测。",
+    "url": "https://github.com/ferretfritter/esp32-water-shutoff-valve-controller",
+    "tags": [
+      "ESP32",
+      "ESPHome",
+      "水阀",
+      "HomeAssistant"
+    ],
+    "slug": "esp32-water-shutoff-valve",
+    "summary": "仓 created 2026-12-31T06:08:31Z，无许可证，0★（ESPHome YAML 为主）。images/relay-board-full.jpg 实拍核过：蓝色 PCB（ESP12-WROOM-32E 模组+四路 SRD-05VDC-SL-C 继电器+电源区），中性背景实拍；valve-kld20-full.png 是阀门产品图（未当封面）。板子为市售 ACEIRMC ESP32 四路继电器模块（照非自研板先例收并写明），零件清单带 Home Depot/Amazon 链接，ESPHome 2026.12.3/ESP-IDF 构建。README 首段自述非认证安全器件、测试通过再接水路并保留手动阀。",
+    "images": [
+      "/media/esp32-water-shutoff-valve/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": null,
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "smart-glass-controller：Uno 多传感器规则控制电控雾化玻璃",
+    "channel": "GITHUB",
+    "author": "HeGenPro",
+    "time": "2026-12-31T07:19:14Z",
+    "desc": "四人课设实物：Arduino Uno 采 DHT11/热敏/光敏/雨滴/紫外五路信号，按规则在雾化与透明间切换 PDLC 膜，红外遥控手动接管+蜂鸣提示；复盘原程序串行等待与多条件冲突后重写固件，补手机 Wi-Fi 与 ESP32 独立热点路径，台架实拍。",
+    "url": "https://github.com/HeGenPro/smart-glass-controller",
+    "tags": [
+      "Arduino",
+      "传感器",
+      "智能家居",
+      "雾化玻璃"
+    ],
+    "slug": "smart-glass-controller",
+    "summary": "仓 created 2026-12-31T07:19:14Z，无许可证，C++，0★，topics 含 arduino-uno/esp32/smart-glass。docs/images/prototype.jpg 实拍核过：面包板+传感器模块绿灯亮+PDLC 雾化膜+白色触屏边框，桌面实拍；comparison.jpg 同一块玻璃透明/雾化对比（自述课程演示视频 00:12/00:28 截帧）。README 含「课程实物/后续固件改进/手机控制」三阶段证据表：原程序复盘发现串行等待拖慢按键响应、多条件同时满足行为不符预期，新版拆模式/目标/输出状态并引入回差+最短保持时间。四人课程设计，实物+原始代码真实。",
+    "images": [
+      "/media/smart-glass-controller/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "homepage": "",
+      "branch": "main",
+      "topics": [
+        "arduino-uno",
+        "embedded-systems",
+        "esp32",
+        "home-automation",
+        "platformio",
+        "python",
+        "sensors",
+        "smart-glass",
+        "wifi"
+      ]
+    }
+  },
+  {
+    "title": "thermal-polaroid：ESP32-CAM 热敏纸拍立得，拍照即印",
+    "channel": "GITHUB",
+    "author": "Kewal-Ghosalkar",
+    "time": "2026-12-31T08:19:55Z",
+    "desc": "ESP32-CAM 拍照转单色位图直接打到热敏小票纸：18650×2 串联供电、3D 打印机身，按快门等出片撕下即可，成品机/电池台架/抖动打印样张三重实拍，MIT 全开源，作者自述是送人的礼物机。",
+    "url": "https://github.com/Kewal-Ghosalkar/thermal-polaroid",
+    "tags": [
+      "ESP32",
+      "拍立得",
+      "热敏打印",
+      "3D打印"
+    ],
+    "slug": "thermal-polaroid",
+    "summary": "仓 created 2026-12-31T08:19:55Z，MIT，C++，0★。media/photos 14 图逐张核过：01 成品机实拍（白机身+热敏打印口出纸+红快门钮，木桌乱背景）、07 电源台架实拍（18650×2+升压模块+船形开关+烙铁螺丝刀台面）、12 热敏纸 Floyd-Steinberg 抖动人像样张手持实拍；另有 prototype-printing-demo.mp4 与 04/05 纪念盒原型照。架构：ESP32-CAM+热敏小票机，18650×2 串联，3D 打印壳+配套 3D 打印相片纪念盒。作者自述灵感来自 Instagram 的树莓派版本，做更便宜便携的 ESP32 版。",
+    "images": [
+      "/media/thermal-polaroid/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
   }
 ]
