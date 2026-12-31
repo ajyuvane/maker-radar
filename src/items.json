@@ -9437,4 +9437,184 @@
       "topics": []
     }
   }
+,
+  {
+    "title": "drc-sst-encoder：和爸爸逆工程 DRC SST 直线光栅尺，ESP32 变 USB 测长仪",
+    "channel": "GITHUB",
+    "author": "Cinderella-Man",
+    "time": "2026-12-31T09:38:40Z",
+    "desc": "X @kamilskowron 首见：从二手 SST-10-N4 光栅尺开始逆工程信号协议，ESP32 加两块 Waveshare SP3485 在洞洞板上搭 3.3V 接收器，转成 USB 位移测量仪，Linux 上位机显示位置/最小/最大/行程，购物清单、接线、协议文档、桌面 GUI 和可回放实测数据全套，作者自述精度还没做机械基准校验。",
+    "url": "https://github.com/Cinderella-Man/drc-sst-encoder",
+    "tags": [
+      "ESP32",
+      "光栅尺",
+      "逆工程",
+      "RS-485",
+      "测量仪器"
+    ],
+    "slug": "drc-sst-encoder",
+    "summary": "仓 created 2026-12-31T09:03:27Z，无许可证，Python+Arduino，0★/1 fork。X @kamilskowron 09:38Z 发推首见（和爸爸一起做的项目）。assets/photos 实拍核过：components.jpg（ESP32 DevKit+两块 Waveshare SP3485 板洞洞板摆放，蓝色工作台）、harness.jpg（拆解光栅尺 8 针 DIN 接线到绿色 PCB）。docs 全套：parts.md 购物清单、assembly.md 引脚接线、protocol.md 逆出的协议、troubleshooting、可打印台架卡；instrument.py 桌面监视器显示位置/最小/最大/行程/近期运动，README 内嵌 live.png 真实 USB 会话（1000 counts/mm 标称刻度）；附可复放实测数据无需硬件。作者自述：逆出映射只在一支探头身上验证，S558 工厂图纸与启动电流未确认，精度待机械基准校验。",
+    "images": [
+      "/media/drc-sst-encoder/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 1,
+      "language": "Python",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "esp32-magic-tower-50：ESP32-S3 自制 PCB 掌机，51 层魔塔随身玩",
+    "channel": "GITHUB",
+    "author": "jiouu123",
+    "time": "2026-12-31T10:51:00Z",
+    "desc": "魔塔 50 层搬上自制 ESP32-S3 掌机：JLC 打样自制主板（丝印 MAGIC TOWER）+ TFT 屏 + 实体按键，51 层完整固件，A/B/MENU/方向键布局，游戏截图 176 张加问题过程实拍和接线文档，MIT。",
+    "url": "https://github.com/jiouu123/esp32-magic-tower-50",
+    "tags": [
+      "ESP32-S3",
+      "游戏掌机",
+      "自制PCB",
+      "魔塔"
+    ],
+    "slug": "esp32-magic-tower-50",
+    "summary": "仓 created 2026-12-31T10:51:00Z，MIT，C++，0★。问题过程图片 num1/num3 手机截图核过：自制绿油 PCB（丝印 MAGIC TOWER 50 层掌机、JLC 装配序列号 113161450_112_261225）、ESP32-S3 模块已焊、2.0 寸 TFT 屏点亮跑游戏（第 1 层/HP1000/攻击100/防御100 状态栏清晰）、实体按键 A/B/MENU/LEFT/RIGHT，面包板杜邦线调试中。docs/screenshots 176 张游戏截图（标题/战斗/商店/胜利全流程）。硬件 PCB preview 为渲染，自制板真实性以过程照片为准。",
+    "images": [
+      "/media/esp32-magic-tower-50/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "ESPresso-Deck：ESP32-S3 墨水屏日文写作甲，配分体键盘",
+    "channel": "GITHUB",
+    "author": "ken2754",
+    "time": "2026-12-31T11:40:22Z",
+    "desc": "X 作者 11:40Z 晒成品首见：Waveshare ESP32-S3-ePaper-3.97（800×480 SSD1677）+ 分体人体工学键盘（两半各带 OLED 状态屏），日文写作甲+Markdown 阅读器，罗马字转假名实时输入、BLE HID 键盘主机（ZMK NKRO）、6MB 字体分区 esp_partition_mmap 直读加两级缓存，SKK 风 IME 因墨水屏响应弃用改成全文写完丢 Gemini 汉字转换，顺带 Google Tasks/Calendar。",
+    "url": "https://github.com/ken2754/ESPresso-Deck",
+    "tags": [
+      "ESP32-S3",
+      "墨水屏",
+      "键盘",
+      "写作",
+      "BLE"
+    ],
+    "slug": "espresso-deck",
+    "summary": "仓 created 2026-12-29T15:05Z（窗外），MIT，C，0★，X @ken2754 2026-12-31T11:40:22Z 晒七图首见（照 ESP-r34-Clock 先例按 X 首见收）。推文实拍核过：分体人体工学键盘两半（丝面白键帽+粉色轴体+黑色打印壳，各带 OLED 小屏显示电量/天气/US 布局），3.97 寸墨水屏支架立屏显示日文 markdown 文档（状态栏 BLE:Nice_Carrel_Oled 6% BAT:100%）。固件特性：英语 UI 全日文写作支持、罗马字→平假名/片假名实时转换、断行禁则、字体分区 mmap 直读+32KB SRAM L1+512KB PSRAM L2 缓存、NimBLE 异步 BLE HID 主机、横竖四向切换。仓内 0 图，封面用推文实拍。",
+    "images": [
+      "/media/espresso-deck/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "smalltv-mod：GeekMagic SmallTV 桌面方块的全家桶开源固件",
+    "channel": "GITHUB",
+    "author": "giovi321",
+    "time": "2026-12-31T12:23:44Z",
+    "desc": "X @goji2100 12:23Z 首见（发订单载板照时链接硬件文档）：给 GeekMagic SmallTV 桌面魔方及其 ESP32 山寨版做的开源固件，一套代码通吃 ESP8266/ESP32-C2/ESP32，股票加密币行情、Claude 用量、AxeOS 矿机、航班雷达、降雨雷达、日历、HA 屏幕和主题钟，网页 UI 配置加 WiFi 升级。",
+    "url": "https://github.com/giovi321/smalltv-mod",
+    "tags": [
+      "ESP32",
+      "ESP8266",
+      "桌面显示",
+      "固件",
+      "Home Assistant"
+    ],
+    "slug": "smalltv-mod",
+    "summary": "仓 created 2026-06-10（窗外老仓，244★/83 fork，C++，NOASSERTION 许可），成熟社区固件，X @goji2100 2026-12-31T12:23:44Z 推荐首见（照 PocketMage/jcorp-nomad 先例按 X 首见收）。docs/assets 核过：product-sdc2.jpg 真机实拍（黑色 SmallTV 方块屏上终端风时钟 23:59:48+天气-2.3C+ntp synchronized+open-meteo 200 OK，与固件功能对得上），board-c2-esp8684.jpg 板照。GitHub Pages 文档站齐全，硬件变体覆盖 8266/C2/ESP32/SDC2/Ultra/Pro，主题 pixel-room 示例带逐帧动画。",
+    "images": [
+      "/media/smalltv-mod/cover.jpg"
+    ],
+    "gh": {
+      "stars": 244,
+      "forks": 83,
+      "language": "C++",
+      "homepage": "https://giovi321.github.io/smalltv-mod/",
+      "branch": "main",
+      "topics": [
+        "ads-b",
+        "arduino",
+        "bitaxe",
+        "claude",
+        "crypto-ticker"
+      ]
+    }
+  },
+  {
+    "title": "hvac-protection-demo：ATmega328P 全直插四层板演示制冷机组 15 项保护",
+    "channel": "GITHUB",
+    "author": "RefriElec",
+    "time": "2026-12-31T12:35:00Z",
+    "desc": "制冷压缩机保护逻辑做成按键可演的实物教学器：92×90mm 全直插四层板，ATmega328P-PU DIP-28，74HC595×2 驱动 6 位数码管+ULN2003A 位选，K1-K8 八键注入越限条件，看继电器释放、蜂鸣器响、故障码上屏，含上电延时/启动倒计时/过流/地址重复/曲轴箱过热等 15 项保护与一拖三能力分配，附 3D 打印壳、B 站实机演示和立创开源页。",
+    "url": "https://github.com/RefriElec/hvac-protection-demo",
+    "tags": [
+      "ATmega328P",
+      "教学",
+      "PCB",
+      "数码管",
+      "3D打印"
+    ],
+    "slug": "hvac-protection-demo",
+    "summary": "仓 created 2026-12-31T12:35:00Z，CC BY-NC-SA 4.0，C++，1★。docs/实物.jpg 与 封面_带壳成品_23x16.jpg 核过：绿油四层板实拍（数码管点亮、红黄绿 LED、DIP 芯片、HUICANG 继电器、Type-C、板上序列号 14559652A，木桌真机），白壳成品照（数码管 8.8.8.8+LED+按键全穿过面板）。硬件：75 元件全 THT 立式焊接可自修，v1.1 固件 Flash 8188B/RAM 638B，7 个停机码+8 个参数码，DS18B20 预留空焊；firmware/temp_guard.ino+gerber_92x90_4L zip+enclosure STL 全套。作者自述：不是真压缩机控制器，保护码由按键注入非真过流，只做逻辑验证。B 站实机演示 BV1hVS5zeEZK+oshwhub 同名项目页。",
+    "images": [
+      "/media/hvac-protection-demo/cover.jpg"
+    ],
+    "gh": {
+      "stars": 1,
+      "forks": 0,
+      "language": "C++",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "Sandroid：ESP32 磁吸钢球沙画桌，手机网页直接画",
+    "channel": "GITHUB",
+    "author": "carp3",
+    "time": "2026-12-31T13:16:30Z",
+    "desc": "XDA 报道首见：195mm 圆沙桌，托盘底下两颗 28BYJ-48 静音电机经 ULN2003 驱动双臂+3 根 GT2 皮带，磁铁拖着钢球在沙面画图，ESP32 跑固件，手机网页编辑器直接画图案下发，无 app 无云无账号，在线编辑器可先试后做。",
+    "url": "https://github.com/carp3/Sandroid",
+    "tags": [
+      "ESP32",
+      "沙画桌",
+      "3D打印",
+      "步进电机",
+      "网页控制"
+    ],
+    "slug": "sandroid",
+    "summary": "仓 created 2026-12-24T17:48Z（窗外，9★，NOASSERTION 许可），XDA 2026-12-31 报道+X @365tipu 13:16:30Z 推荐首见（照 the-bell 先例按报道时间收，channel GITHUB）。docs/images/sandroid.jpg 核过：成品实拍（米色圆托盘白沙+钢球画出纹样+木桌+电源线），组装手册 25 步图文（步骤图多为标注渲染图，成品/接线另有实拍），8 件打印件 PLA/PETG 只一件需支撑，双臂 6 轴承 3 皮带结构，YouTube 演示视频 zg--4g_q53Q，在线编辑器 pedram.online/sand。",
+    "images": [
+      "/media/sandroid/cover.jpg"
+    ],
+    "gh": {
+      "stars": 9,
+      "forks": 0,
+      "language": "JavaScript",
+      "homepage": "https://pedram.online/sand/",
+      "branch": "main",
+      "topics": [
+        "3d-printing",
+        "diy",
+        "diy-electronics",
+        "diy-project",
+        "esp32"
+      ]
+    }
+  }
 ]
