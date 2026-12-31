@@ -9090,5 +9090,142 @@
       "branch": "main",
       "topics": []
     }
+  },
+  {
+    "title": "panasonic-rd-bus-isolated：松那管道空调总线隔离接口，ESPHome 接进 Home Assistant",
+    "channel": "GITHUB",
+    "author": "r5e",
+    "time": "2026-12-30T21:38:55Z",
+    "desc": "隔离听/控老松那管道空调 R1/R2 墙控总线：桥式整流+7.5V 齐纳+H11L1 光隔收帧，ESP32-C3-Zero 跑 ESPHome，面包板+洞洞板焊板两版 12-30 实测收帧 0 坏帧、HA 控温控风，加温度/滤网/ECO 传感器，协议上游 hugojm/panasonic-rd-bus，MIT。",
+    "url": "https://github.com/r5e/panasonic-rd-bus-isolated",
+    "tags": [
+      "ESP32",
+      "ESPHome",
+      "Home Assistant",
+      "空调",
+      "光耦隔离"
+    ],
+    "slug": "panasonic-rd-bus-isolated",
+    "summary": "仓 created 2026-12-30T21:38:55Z（窗口内），MIT，C++，0★。build log 性质：总线协议与 ESPHome 组件来自上游 hugojm/panasonic-rd-bus，本仓首次把 Hugo 的隔离设计做出来并实测。photos/both-builds.jpg（封面）面包板+Adafruit Perma-Proto 焊板对照实拍核过（H11L1、RECOM DC-DC、Waveshare ESP32-C3-Zero 机位清晰），另有焊板背面、墙控端子照。自测系统 CS-F50MD1E5+CZ-RD513C 墙控（约 2009 年管道机），12-30 实测：收帧数小时 0 坏帧、HA 发温度/风量/开关命令墙控接受、墙控保持 MASTER 而 ESP32 应答总线时隙 0x81；新增控制器温度、滤网状态修复与 ECO/换气/室内状态传感器（已提上游）。第二位 owner 用 CS-F50DD1E5 复现成功（上游 issue #1）。隔离电路值齐全：桥整流→1kΩ→1N5236B 7.5V 齐纳→H11L1，GPIO4 4.7kΩ 上拉，5V USB 供电。",
+    "images": [
+      "/media/panasonic-rd-bus-isolated/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "selection_panel：XIAO ESP32-S3+移位寄存器做 10-100 键选通面板，Pi 5 点图放音",
+    "channel": "GITHUB",
+    "author": "unger-robotics",
+    "time": "2026-12-30T23:43:13Z",
+    "desc": "洞洞板手搭实体输入面板：XIAO ESP32-S3 用 CD4021B 读键、74HC595 驱十灯，Raspberry Pi 5 跑 aiohttp 网页点图配音频，USB-CDC 115200 文本协议固件/服务端配套发版，v2.6.0 实机原型照+FreeCAD/FEM+德文手册，MIT。",
+    "url": "https://github.com/unger-robotics/selection_panel",
+    "tags": [
+      "ESP32",
+      "树莓派",
+      "移位寄存器",
+      "输入设备"
+    ],
+    "slug": "selection-panel",
+    "summary": "仓 created 2026-12-30T23:43:13Z（窗口内），MIT，C++，0★，v2.6.0 Phase 7 Pi 集成完成。docs/images/panel-xiao-plus.jpg（封面）真机实拍核过：Seeed XIAO ESP32-S3 Plus 插洞洞板、四颗 DIP（2×CD4021B+2×74HC595）、手写 #0/#1 output/input 标记、10 键 10 灯且 LED7 亮。架构：ESP32-S3 200Hz 扫描+消抖+LED PWM，Pi 5 aiohttp+WebSocket 网页媒体服务，按键播图+音频；PRESS 001/LEDCLR 115200 文本协议，固件报 FW 版本与服务端配套更新。docs/handbuch 德文手册，FreeCAD+FEM 结构仿真，panel-demo.jpg 为动画演示帧（README 自述演示动画渲染，实机照片已核）。注意：同作者 embedded_projekt 仓同名 Selection-Panel 用二进制 COBS/CRC16 协议，两边固件不兼容，README 有声明。",
+    "images": [
+      "/media/selection-panel/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "fpga-tetris：纯 Verilog 无 CPU 的 Tetris，Tang Primer 20K 直出 HDMI",
+    "channel": "GITHUB",
+    "author": "dilshan",
+    "time": "2026-12-31T00:00:00Z",
+    "desc": "整个 Tetris 写成纯 Verilog 专用硬件：无软核无固件，碰撞/方块生成/计分/视频时序/文字渲染/HDMI TMDS 编码/音乐音效全是硬件模块，Tang Primer 20K 640×480@60 出图、PT8211 出声、摇杆直插，MIT。",
+    "url": "https://github.com/dilshan/fpga-tetris",
+    "tags": [
+      "FPGA",
+      "Verilog",
+      "游戏机",
+      "HDMI"
+    ],
+    "slug": "fpga-tetris",
+    "summary": "仓 created 2026-12-07T08:01:40Z（窗外老仓），MIT，Verilog，7★，pushed 12-12。Hackaday 2026-12-31T00:00:00Z 报道首见（照 the-bell/a2nespad 先例按报道时间收，channel 记 GITHUB），报道源头是作者博客 jayakody2000lk.blogspot.com「Tetris on Sipeed Tang Primer 20K」。resources/fpga-tetris-720p.jpg（封面）真机实拍核过：SIPEED TANG PRIMER 20K 底板（Gowin GW2AR-18 丝印可见）+彩虹排线接自制摇杆模块+音箱。全部游戏逻辑/碰撞检测/随机方块/计分/视频时序/文字图标渲染/TMDS HDMI 编码/音乐音效均为专用硬件模块，无软核硬核 CPU、无固件、无第三方 IP，仅 Gowin 原语（PLL/分频/LVDS 输出），标准 Gowin EDA 工具链可复现；HDMI 640×480@60，PT8211 DAC 经 3.5mm 出声，摇杆接 J14（resources 有引脚图）。",
+    "images": [
+      "/media/fpga-tetris/cover.jpg"
+    ],
+    "gh": {
+      "stars": 7,
+      "forks": 0,
+      "language": "Verilog",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "mono-lock：STM32F407+ESP8266 联网门锁系统，指纹/RFID/PIN 三认证",
+    "channel": "GITHUB",
+    "author": "za123-lab",
+    "time": "2026-12-31T01:53:29Z",
+    "desc": "教学台架联网门锁：GEC-M4 STM32F407 上键盘 PIN+FPM10A 指纹+RC522 三认证，ESP-01 透传 Node.js 网关走 TLS1.3 双向认证，W25Q128 掉电恢复事件，Electron+Android 双端管理台全开源，开锁输出为教学模拟负载。",
+    "url": "https://github.com/za123-lab/mono-lock",
+    "tags": [
+      "STM32",
+      "ESP8266",
+      "门锁",
+      "指纹",
+      "RFID"
+    ],
+    "slug": "mono-lock",
+    "summary": "仓 created 2026-12-31T01:53:29Z（窗口内），license NOASSERTION，C，0★，create→push 约 14 分钟。docs/assets/hw/20261229-gec-m4-wiring.jpg（封面）真机接线照核过：GEC-M4 黄色台架板（STM32F407ZET6）+杜邦线束+手写 CH340 标签，另有 20261224-gec-m4-front.png。README 自述教学台架定位（「全部开锁输出为教学模拟负载，不用于真实门禁」）。功能：PIN/指纹/RFID 三认证+连续失败锁定+防窥密码+统一状态机与 5 秒模拟开锁窗；人员名册/访客临时码/凭据绑定；ESP-01 透传 Node.js 网关 TLS1.3 双向认证+自定义 v6 应用协议；W25Q128 离线事件掉电恢复；指纹考勤与导出。firmware Keil MDK 工程+主机纯 C 测试，Electron Windows 端+Android 扫码端+零构建网页台全在仓内（845 文件），mock 模式可零硬件跑通。未装真门锁。",
+    "images": [
+      "/media/mono-lock/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "HoloSpin：旋转 LED 全息 3D 显示装置，手势控制开源可复刻",
+    "channel": "X",
+    "author": "zhupingqi",
+    "time": "2026-12-31T02:16:43Z",
+    "desc": "碗形底座+透明罩的旋转 LED 伪全息 3D 显示：LED 板高速旋转成三维影像，支持静态/动画播放与手势控制，22cm 直径桌面装置，Apache-2.0 全开源可复刻，作者直播演示。",
+    "url": "https://github.com/zhupingqi/HoloSpin",
+    "tags": [
+      "全息",
+      "LED",
+      "显示",
+      "手势控制"
+    ],
+    "slug": "holospin",
+    "summary": "仓 created 2026-12-12T08:55:48Z（窗外），Apache-2.0，HTML，2★，pushed 12-24。X @DaYanMyriad 2026-12-31T02:16:43Z 直播推首见（自述怕被 AI 抄，直播展示实物）。images/2.jpg（封面）真机实拍核过：白色碗形底座+透明罩内旋转 LED 板成三维影像，桌面实拍带文字标注（Static & Animation / Free Software / Gesture Control / 3D Display）；images/10.jpg 尺寸图（罩 22cm/高 21cm，PCB 10×8cm）。240 文件全开源。docs/ 含作者收款码（项目本体真机实拍+Apache-2.0 完整开源，照带货推解真仓先例照收，README 未标套件售卖）。注意：仓内所谓全息为旋转 POV 成像，非真三维。",
+    "images": [
+      "/media/holospin/cover.jpg"
+    ],
+    "gh": {
+      "stars": 2,
+      "forks": 0,
+      "language": "HTML",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
   }
 ]
