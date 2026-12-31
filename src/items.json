@@ -9617,4 +9617,123 @@
       ]
     }
   }
+  ,
+  {
+    "title": "bone-conduction-hearing-aid：ESP32 骨传导助听器，给嫌助听器太吵的爷爷自制",
+    "channel": "GITHUB",
+    "author": "processedcereal-byte",
+    "time": "2026-12-31T15:00:56Z",
+    "desc": "爷爷嫌助听器太吵扔了，孙子自己做骨传导的：两颗 INMP441 拾音，ESP32 处理后经两路 MAX98357A 推骨传导振子贴耳后骨头传声，9x15 洞洞板手焊，接线表+三个固件版本（含滤波版）+踩坑记录（时钟线短路、坏功放、振子线老断）全在仓，自曝非医疗器械学生原型。",
+    "url": "https://github.com/processedcereal-byte/bone-conduction-hearing-aid",
+    "tags": [
+      "ESP32",
+      "音频",
+      "DIY",
+      "开源硬件"
+    ],
+    "slug": "bone-conduction-hearing-aid",
+    "summary": "仓 created 2026-12-31T15:00:56Z（窗内，0★，C++，无许可证），images/front.jpg+back.jpg 核过：9x15 玻纤洞洞板真机实拍（ESP32-S3 DevKit+双 MAX98357A 蓝板+双 INMP441+音量电位器，背面手焊飞线接两只骨传导振子），零件表含价目，固件三版本（simple 主用+passthrough 测试+v3 加高低通和噪声门），README 诚实注记硬件亲手焊、草图 AI 协助。",
+    "images": [
+      "/media/bone-conduction-hearing-aid/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "homepage": null,
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "passkeeper：屋顶 V-dipole 气象卫星地面站，AI 挑值得起床的过境",
+    "channel": "GITHUB",
+    "author": "adr1el-m",
+    "time": "2026-12-31T16:50:42Z",
+    "desc": "菲律宾学生宿舍屋顶架 V-dipole+RTL-SDR 收 Meteor M2 气象卫星，12 月三次真实接收（白天 5350 帧/夜间 5398 帧/12-31 部分 1274 帧，真实解码图和信号录音都在仓），配 Fly.io Sprite 上跑的过境规划器：按自家天际线遮挡、历史接收记录和课表挑值得起床的高收益窗口，methods.md 写明方法与局限。",
+    "url": "https://github.com/adr1el-m/passkeeper",
+    "tags": [
+      "射频",
+      "RTL-SDR",
+      "天线",
+      "开源硬件"
+    ],
+    "slug": "passkeeper",
+    "summary": "仓 created 2026-12-31T10:41:00Z（窗外 4.5h，0★，JavaScript，topics: ground-station/rtl-sdr/sgp4 等），X @adr1el_m 2026-12-31T16:50:42Z 回复首见（照小仓 X 首见先例收，time 用首见推文，channel GITHUB）。public/station/mast.webp 核过：天线杆绑屋角真机照（V-dipole 橙色极子+反射板），dipole.webp 特写，三次接收图 day/night/dec31.webp 为真实解码帧（含真实缺口），Replay.html 可离线复现，规划器在 Fly.io Sprite（云）跑、OpenRouter 选窗——硬件是经典 DIY 地面站，软件偏云，summary 照实写明。",
+    "images": [
+      "/media/passkeeper/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "homepage": null,
+      "branch": "main",
+      "topics": [
+        "flyio",
+        "ground-station",
+        "hackmas-2026",
+        "openrouter",
+        "raspberry-pi",
+        "rtl-sdr",
+        "satellite",
+        "sgp4"
+      ]
+    }
+  },
+  {
+    "title": "Kraken42：KiCad+Fusion 从零设计的 6x3+3 分体人体工学键盘",
+    "channel": "GITHUB",
+    "author": "zakuakyt",
+    "time": "2026-12-31T17:21:35Z",
+    "desc": "作者 X 首帖晒单：从零用 KiCad+Fusion 设计的 6x3+3 分体人体工学键盘（corne 布局近似），海锚丝印紫 PCB+分体两半+XIAO 类主控，仓里 KiCad 工程+Gerber+ZMK 固件 UF2（nice_nano_v2）+Fusion CAD+BOM 全套，0★ 新人首发。",
+    "url": "https://github.com/zakuakyt/Kraken42",
+    "tags": [
+      "键盘",
+      "KiCad",
+      "PCB",
+      "蓝牙",
+      "开源硬件"
+    ],
+    "slug": "kraken42",
+    "summary": "仓 created 2025-12-25T05:40:40Z（窗外 6 天，0★，无许可证），X @zakuak_ 2026-12-31T17:21:35Z 首帖晒单首见（照 smalltv-mod/ESP-r34 老仓 X 首见先例收，time 用首见推文，channel GITHUB）。推文 3 图+视频核过：紫 PCB 锚形丝印分体两半+紫键帽+主控模块真机实拍（桌面阴影自然，非渲染）；仓内 pcb/ 左右 KiCad 工程+gerbers.zip、firmware/ ZMK UF2 双手、cad/ f3z、BOM.csv，images/ 是透明底渲染（真机照在推文，封面用推文实拍）。",
+    "images": [
+      "/media/kraken42/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": null,
+      "homepage": null,
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "AlohaMini：开源双臂移动机器人平台，yesotech 拿它做了棵会躲猫的圣诞树",
+    "channel": "GITHUB",
+    "author": "liyiteng",
+    "time": "2026-12-31T18:00:07Z",
+    "desc": "Hackaday 报道首见：yesotech 给圣诞树装上 AlohaMini2 底盘——全向轮+舵机底盘、RPi5 加 5000mAh 供电，DINOv2 认猫、Depth Anything V2 单目深度、RANSAC 找地面、占用栅格规划逃生路线，能召唤也能躲猫；底层 AlohaMini 是开源双臂移动机器人平台（HuggingFace LeRobot 生态，双臂+电动升降，1147★ 146 fork）。",
+    "url": "https://github.com/liyiteng/AlohaMini",
+    "tags": [
+      "机器人",
+      "树莓派",
+      "开源硬件",
+      "AI"
+    ],
+    "slug": "alohamini",
+    "summary": "仓 created 2025-11-03T15:29:56Z（老仓，1147★/146 fork，Apache-2.0，Python），Hackaday 2026-12-31T18:00:07Z 报道首见（照 the-bell/cyw43-fun 老仓报道先例收，time 用报道时间，channel GITHUB）。报道主体 yesotech 圣诞树改造（无独立仓，基于本仓 AlohaMini2 子目录+公开模型），Hackaday 配图 christmas_tree_robot_cat.jpg 是实拍（树上装摄像头+底盘全向轮），仓含 AlohaMini1/2 两代+examples+software。",
+    "images": [
+      "/media/alohamini/cover.jpg"
+    ],
+    "gh": {
+      "stars": 1147,
+      "forks": 146,
+      "language": "Python",
+      "homepage": null,
+      "branch": "main",
+      "topics": []
+    }
+  }
 ]
