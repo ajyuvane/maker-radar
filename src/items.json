@@ -10219,5 +10219,256 @@
         "stemma-qt"
       ]
     }
+  },
+  {
+    "title": "Alien Radar 24G：桌面 24GHz 毫米波雷达，隔门看见移动和距离",
+    "channel": "GITHUB",
+    "author": "adriancubasalvarez",
+    "time": "2027-01-01T08:12:55Z",
+    "desc": "Freenove ESP32-S3 板（带屏）加 LD2410C 24GHz 毫米波模块，指向门就能报告门后有没有人动、距离多远，无需门另一侧放任何东西；带浏览器一键安装器、3D 打印外壳和物理原理通俗讲解，GPL-3.0。",
+    "url": "https://github.com/adriancubasalvarez/alien-radar-24g",
+    "tags": [
+      "ESP32",
+      "毫米波",
+      "雷达",
+      "传感器",
+      "3D打印"
+    ],
+    "slug": "alien-radar-24g",
+    "summary": "仓 created 2027-01-01T08:12:55Z（窗内新仓，0★，GPL-3.0，C++，homepage 安装器页，GitHub esp32 刀 page2 捞起）。docs/img/alien-radar-24g.jpg 核过：白色打印外壳真机照，屏上 STEALTH / 1.5m MOVING 界面，木桌+Velleda 白板背景真实；另有外壳零件铝箔/切割垫加工照。README 自述 built and working，实测两种室内门（木门闭合可探测门后人）。LD2410C 成品模块+Freenove 板，非自研板。PHYSICS.md 讲 FMCW/多普勒原理。",
+    "images": [
+      "/media/alien-radar-24g/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "license": "GPL-3.0",
+      "branch": "main",
+      "homepage": "https://adriancubasalvarez.github.io/alien-radar-24g/",
+      "topics": [
+        "3d-printing",
+        "esp32",
+        "esp32-s3",
+        "ld2410c",
+        "mmwave",
+        "motion-detection",
+        "radar"
+      ]
+    }
+  },
+  {
+    "title": "K230-Vision-Gimbal：庐山派 K230 视觉跟随双轴云台，闭环步进实时追踪",
+    "channel": "GITHUB",
+    "author": "KarlDuncan",
+    "time": "2027-01-01T08:46:14Z",
+    "desc": "庐山派 K230（CanMV 机器视觉）识别目标，ESP32 经 TTL 总线驱动双轴 ZDT_X42S 闭环步进电机实时跟随，支持局域网 Web 控制台手动微调、单圈就近回中与软限位保护；含嵌入式源码、可直接烧录固件、SolidWorks 2022 整机模型、外壳 DXF 与 PCB BOM/网表，MIT。",
+    "url": "https://github.com/KarlDuncan/K230-Vision-Gimbal",
+    "tags": [
+      "机器视觉",
+      "云台",
+      "步进电机",
+      "ESP32",
+      "K230"
+    ],
+    "slug": "k230-vision-gimbal",
+    "summary": "仓 created 2027-01-01T08:46:14Z（窗内新仓，0★，MIT，C++），GitHub esp32 刀 page4 捞起。assets/demo_cover.jpg 核过：白色打印云台真机实拍，屏上目标追踪画面带十字 overlay，杜邦线与工作台真实。README 挂 assets/demo.mp4 完整实拍演示视频。K230 开发板+ZDT_X42S 市售闭环步进，非自研板；软限位/安全激光测试写明。",
+    "images": [
+      "/media/k230-vision-gimbal/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "license": "MIT",
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "蓝牙红外测温：F103 读 MLX90614，F407 收显 OLED，双板分开供电",
+    "channel": "GITHUB",
+    "author": "WolfySpike",
+    "time": "2027-01-01T09:19:41Z",
+    "desc": "发射板 STM32F103C8T6 读 MLX90614 红外测温，滤波后经 HC-05 蓝牙发出；接收板 STM32F407VET6 经 JDY-31 解析并刷新 OLED，测温键按下约 1 秒出数；两板独立供电，探头与显示屏可放不同位置；含 Keil 工程、嘉立创制板文件与 33 秒实物演示视频，MIT。",
+    "url": "https://github.com/WolfySpike/stm32-bluetooth-ir-thermometer",
+    "tags": [
+      "STM32",
+      "红外测温",
+      "蓝牙",
+      "OLED",
+      "自制PCB"
+    ],
+    "slug": "stm32-bluetooth-ir-thermometer",
+    "summary": "仓 created 2027-01-01T09:19:41Z（窗内新仓，1★，MIT，C），GitHub stm32 刀捞起。media/demo.jpg 核过：发射/接收双板实拍（F103 蓝板+传感器模块、F407 板+OLED 屏显 CONNECTED TEMP 23.53 C，中文丝印「蓝牙红外测温」与锂电池在框）；另有同作者声光触摸调光仓。PCB 工程文件/含可编辑工程与制板文件，media/demo.mp4 33 秒演示。",
+    "images": [
+      "/media/stm32-bluetooth-ir-thermometer/cover.jpg"
+    ],
+    "gh": {
+      "stars": 1,
+      "forks": 0,
+      "language": "C",
+      "license": "MIT",
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "乐歌 E3 升降桌四键控制器：触屏换实体键，ESPHome 进 Home Assistant",
+    "channel": "GITHUB",
+    "author": "suqianshi92",
+    "time": "2027-01-01T10:04:49Z",
+    "desc": "给乐歌 E3 升降桌触屏款做的四键实体控制器，ESP32-C3 + ESPHome，OLED 显示高度，离线坐站记忆一键到位，接进 Home Assistant；含自制 PCB、固件与 3D 打印外壳，releases 提供成品文件并上架 MakerWorld，MIT。",
+    "url": "https://github.com/suqianshi92/loctek-desk-controller",
+    "tags": [
+      "ESP32",
+      "ESPHome",
+      "升降桌",
+      "Home Assistant",
+      "3D打印"
+    ],
+    "slug": "loctek-desk-controller",
+    "summary": "仓 created 2027-01-01T10:04:49Z（窗内新仓，0★，MIT，C++），GitHub esp32 刀 page2 捞起。docs/images/installed.jpg 核过：白色打印控制器装在桌下真机照，OLED 屏显 65.2 cm，上升/下降/坐/站四实体键，桌腿桌面在框；inside.jpg 合盖前内部装配照。作者自用动机写明（触屏要唤醒、原屏语音接不进米家易误触）。releases+MakerWorld 双渠道发布。",
+    "images": [
+      "/media/loctek-desk-controller/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "license": "MIT",
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "开源纳米定位台：亚纳米分辨率压电滑台，11 种变体全开放",
+    "channel": "HACKADAY",
+    "author": "Edwin Hwu (Hacks4Science)",
+    "time": "2027-01-01T12:00:56Z",
+    "desc": "Hackaday 报道的开放硬件纳米定位台（Hacks4Science 项目）：亚纳米级分辨率、水平载荷 12 kg、免调节装配、低成本；11 种设计变体，覆盖超高真空兼容、3D 打印与改造商用直线滑轨三类路线，全套文件在 hackaday.io 项目页。",
+    "url": "https://hackaday.com/2027/01/01/nanopositioner-precisely-slides-to-the-right-slides-to-the-left/",
+    "tags": [
+      "科学仪器",
+      "压电",
+      "开放硬件",
+      "定位台",
+      "显微镜"
+    ],
+    "slug": "nanopositioner-open-hardware",
+    "summary": "Hackaday 2027-01-01T12:00:56Z 报道首见（hackaday.io/project/185518，作者 Edwin Hwu / Hacks4Science YouTube 频道），无独立 GitHub 仓，链接用 hackaday.com 文章页（已验 200），time 照 the-bell/AlohaMini 报道时间先例。学术开放硬件精密定位台：摘要自述亚纳米分辨率、12 kg 载荷、adjustment-free、11 变体（UHV 兼容/3D 打印/商用滑轨改造）。照 Matchboxscope 科学仪器先例收，封面用文章 og 图 xyz_nanopositioner.jpg（已缩 1600 q85）。",
+    "images": [
+      "/media/nanopositioner-open-hardware/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "",
+      "license": "",
+      "branch": "",
+      "topics": []
+    }
+  },
+  {
+    "title": "SPIDER ASSIST：ESP32 八舵机四足机器人，BLE 连 Python 桌面上位机",
+    "channel": "GITHUB",
+    "author": "furkannsolmazzx01-design",
+    "time": "2027-01-01T12:52:39Z",
+    "desc": "每条腿髋/胫两关节共 8 颗舵机的四足机器人，ESP32 经 PCA9685 驱动并带 HC-SR04 避障，BLE 与 Python 桌面 GUI 通信控制；含 3D 机械模型、固件与 YouTube 演示视频，MIT。",
+    "url": "https://github.com/furkannsolmazzx01-design/ORUMCEK-ROBOT-SPIDER-ASSIST",
+    "tags": [
+      "机器人",
+      "四足",
+      "ESP32",
+      "舵机",
+      "3D打印"
+    ],
+    "slug": "spider-assist-quadruped",
+    "summary": "仓 created 2027-01-01T12:52:39Z（窗内新仓，0★，MIT，C++，quadruped-robot 等 9 topics），GitHub esp32 刀 page2 捞起。docs/dort_bacak_crop.jpeg 核过：蓝色打印四足整机实拍（8 舵机、洞洞板、电池盒，走线真实不摆拍），dort_bacak1/2/3.jpeg 多角度。土耳其语 README，YouTube demo 挂链。PCA9685+HC-SR04 常规件，3D 打印件自设计。",
+    "images": [
+      "/media/spider-assist-quadruped/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "license": "MIT",
+      "branch": "main",
+      "homepage": "https://www.youtube.com/watch?v=8QM3omB4kXw",
+      "topics": [
+        "3d-printing",
+        "arduino",
+        "bluetooth-low-energy",
+        "embedded-systems",
+        "esp32",
+        "python",
+        "quadruped-robot",
+        "robotics",
+        "spider-robot"
+      ]
+    }
+  },
+  {
+    "title": "InkPanel：桌面墨水屏一体机，日历/天气/相册三面板可切",
+    "channel": "GITHUB",
+    "author": "saudadez21",
+    "time": "2027-01-01T12:56:46Z",
+    "desc": "桌面墨水屏显示设备：ESP-IDF 固件内置水墨风日历、天气与图片三类面板，BOM 零件清单与激光切割外壳齐备，网页 configurator 无硬件也能预览排版；黑色亚克力框+支架成品照在 docs，MIT。",
+    "url": "https://github.com/saudadez21/InkPanel",
+    "tags": [
+      "墨水屏",
+      "显示",
+      "ESP32",
+      "天气",
+      "相框"
+    ],
+    "slug": "inkpanel",
+    "summary": "仓 created 2027-01-01T12:56:46Z（窗内新仓，0★，MIT，C，diy/eink/epaper/esp-idf/esp32 topics），GitHub esp32 刀 page1 捞起。docs/images/inkpanel-calendar.jpg 与 inkpanel-image.jpg 核过：黑亚克力框+支架墨水屏真机照两张（水墨山水日历面板 June 2024、山景图片面板），屏内容与接线真实。hardware/BOM.md 零件清单、laser 外壳、网页 configurator 齐全，照墨水屏显示类先例收。",
+    "images": [
+      "/media/inkpanel/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C",
+      "license": "MIT",
+      "branch": "main",
+      "homepage": "https://saudadez21.github.io/InkPanel/",
+      "topics": [
+        "diy",
+        "eink",
+        "epaper",
+        "esp-idf",
+        "esp32"
+      ]
+    }
+  },
+  {
+    "title": "STM32L431 智能手表：FreeRTOS 多级菜单，心率血氧计步带小恐龙游戏",
+    "channel": "GITHUB",
+    "author": "WYHLXY",
+    "time": "2027-01-01T13:13:03Z",
+    "desc": "STM32L431RCT6 + FreeRTOS 可穿戴终端：0.96 寸 OLED 多级菜单、RTC 时钟、MPU-6050 姿态/计步、MAX30102 心率血氧、小恐龙游戏与秒表久坐提醒，蓝牙 JSON 上报；含完整 Keil MDK 工程、CubeMX .ioc、嘉立创专业版原理图/PCB（.epro）与 64 引脚分配表，无许可证。",
+    "url": "https://github.com/WYHLXY/STM32-SmartWatch",
+    "tags": [
+      "STM32",
+      "智能手表",
+      "FreeRTOS",
+      "MAX30102",
+      "穿戴"
+    ],
+    "slug": "stm32l431-smartwatch",
+    "summary": "仓 created 2027-01-01T13:13:03Z（窗内新仓，1★，无许可证，C），GitHub stm32 刀捞起。docs/images/mainboard.jpg 核过：自制绿色 PCB 真机照（STM32 LQFP、32.768K 晶振、按键、锂电池接线）；prototype/ 十张面包板 OLED 实拍（时间设置/小恐龙/心率/血氧等界面）。⚠️ README 自曝 V1.0 硬件勘误：U1 47 脚 VSS 接 3V3、48 脚 VDD 接 GND（电源脚接反，作者自查写明），照自曝先例照收并写入 summary。无许可证照 0★ 先例照收。",
+    "images": [
+      "/media/stm32l431-smartwatch/cover.jpg"
+    ],
+    "gh": {
+      "stars": 1,
+      "forks": 0,
+      "language": "C",
+      "license": "",
+      "branch": "main",
+      "topics": []
+    }
   }
 ]
