@@ -10089,4 +10089,135 @@
       "topics": []
     }
   }
+  ,
+  {
+    "title": "Matchboxscope：火柴盒大小的 ESP32 显微镜，发过 PLOS ONE",
+    "channel": "GITHUB",
+    "author": "Matchboxscope",
+    "time": "2027-01-01T05:54:22Z",
+    "desc": "ESP32-CAM 加 3D 打印光学支架和 Wi-Fi 成像的火柴盒大小开源显微镜，可观察微流控芯片，元件便宜可复刻；2024 年发过 PLOS ONE 论文，作者称平台正演进为 ESPressoscope，105★。",
+    "url": "https://github.com/Matchboxscope/Matchboxscope",
+    "tags": [
+      "ESP32",
+      "显微镜",
+      "开源硬件",
+      "3D打印",
+      "科学仪器"
+    ],
+    "slug": "matchboxscope",
+    "summary": "仓 created 2022-02-10（老仓 105★/18 fork，C++，pushed 2023-11-25，主分支 master，无明确 license 文件），作者 @Alacritic_Super 2027-01-01T05:54:22Z X 线程首见，自链 GitHub 与 PLOS ONE 论文（10.1371/journal.pone.0306654），照 the-bell/DIY-Sim-Racing-FFB-Pedal 老仓首见先例收，time 用首见推文，channel GITHUB。IMAGES/IMG_20220328_133003.jpg 核过：黑色打印整机+载物台玻璃片+照明臂真机照（HUAWEI CLT-L29 EXIF 2022-03-28），IMAGES/ 共 141 张实拍组图；爆炸图 explosion.jpeg 是 CAD 渲染没当封面。推文称正演进为 ESPressoscope 平台，该仓 404 尚未建，写进 summary。",
+    "images": [
+      "/media/matchboxscope/cover.jpg"
+    ],
+    "gh": {
+      "stars": 105,
+      "forks": 18,
+      "language": "C++",
+      "homepage": "",
+      "branch": "master",
+      "topics": []
+    }
+  },
+  {
+    "title": "Battery-Swapping-EV-Power-Station：RFID 换电站沙盘，电池健康上 ThingSpeak",
+    "channel": "GITHUB",
+    "author": "nikhilkanbarkar",
+    "time": "2027-01-01T06:46:45Z",
+    "desc": "BEC586 课程 mini project：木质换电站盒装 Arduino UNO+RC522 RFID 刷卡授权取换电池，ESP32 上报电池健康数据推 ThingSpeak 看板，配四路灯杆道路沙盘和网页 UI，1★。",
+    "url": "https://github.com/nikhilkanbarkar/Battery-Swapping-EV-Power-Station",
+    "tags": [
+      "ESP32",
+      "Arduino",
+      "RFID",
+      "物联网",
+      "课设"
+    ],
+    "slug": "battery-swapping-ev-power-station",
+    "summary": "仓 created 2027-01-01T06:46:45Z（窗内新仓，1★，无许可证，HTML），GitHub esp32 刀捞起。Prototype/station image.jpeg 核过：教室真机实拍——木质换电站盒（RC522 双绿灯亮+LCD 屏显）、PVC 路灯杆沙盘、玩具车、双笔记本开数据看板；Prototype.jpeg 与 prototype pcb view.jpeg 电路/沙盘组图。无许可证照 0★ 课设先例照收并写明。",
+    "images": [
+      "/media/battery-swapping-ev-power-station/cover.jpg"
+    ],
+    "gh": {
+      "stars": 1,
+      "forks": 0,
+      "language": "HTML",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "MusicSpectrumLight：STM32 音乐频谱灯，84 颗 WS2812 螺旋灯柱",
+    "channel": "GITHUB",
+    "author": "misterjcs",
+    "time": "2027-01-01T07:53:27Z",
+    "desc": "STM32F103C8T6 加 84 颗 WS2812（每圈 6 颗×14 圈螺旋缠绕）和 INMP441 数字麦克风，256 点 FFT 实时频谱，瀑布/单柱/重力球三种灯效随音乐律动，另有常亮/流动氛围模式；单键加 TTP223 触摸操作，参数掉电保存，裸机 C99 PlatformIO，MIT。",
+    "url": "https://github.com/misterjcs/MusicSpectrumLight",
+    "tags": [
+      "STM32",
+      "音频",
+      "WS2812",
+      "频谱",
+      "台灯"
+    ],
+    "slug": "musicspectrumlight",
+    "summary": "仓 created 2027-01-01T07:53:27Z（窗内新仓，0★，MIT，C），GitHub esp32 刀捞起。docs/images/01_dune_lamp_lit.jpg（沙丘纹理灯罩点亮，青紫渐变）与 02_led_column_bare.jpg（裸灯柱白底座走线）核过：真机实拍。README 自述文档由 AI 助手（WorkBuddy）依源码与开发记录整理、经作者审核，硬件方案与实测数据来自作者——写进 summary。同题材库内已有 stm32-music-visualizer（8×8 矩阵）与 stereo-rgb-amp（松木面板功放），本条为螺旋灯柱台灯形态，非同仓回声。",
+    "images": [
+      "/media/musicspectrumlight/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C",
+      "homepage": "",
+      "branch": "main",
+      "topics": [
+        "c",
+        "embedded",
+        "fft",
+        "inmp441",
+        "led",
+        "music-visualizer",
+        "platformio",
+        "spectrum-analyzer",
+        "stm32",
+        "stm32f103",
+        "ws2812"
+      ]
+    }
+  },
+  {
+    "title": "centralina-ambientale：STEMMA QT 免焊空气站，托雷利亚实地在跑",
+    "channel": "GITHUB",
+    "author": "fabiotemporiti",
+    "time": "2027-01-01T08:02:46Z",
+    "desc": "ESP32-S3 Reverse TFT Feather 加五口 STEMMA QT Hub 接 SCD41（CO2）、BME688、PMSA003I（PM2.5）、LTR390（UV）等传感器，全程免焊，3D 打印三件套免螺丝外壳；已在意大利 Torreglia 实地运行，数据进存档页与 Grafana 公开面板，CC BY-SA 4.0。",
+    "url": "https://github.com/fabiotemporiti/centralina-ambientale",
+    "tags": [
+      "ESP32",
+      "传感器",
+      "空气质量",
+      "3D打印",
+      "环境监测"
+    ],
+    "slug": "centralina-ambientale",
+    "summary": "仓 created 2027-01-01T08:02:46Z（窗内新仓，0★，CC BY-SA 4.0，Python/CircuitPython，homepage centralina.temporiti.net），GitHub esp32 刀捞起。immagini/Centralina-01-fronte.jpg 核过：白色打印外壳真机照，正面刻字 Stazione ambientale 与传感器清单（SCD41/BME688/PMSA003I/LTR390），带 LCD 窗与散热栅；02-interno-guscio.jpg 内部照。COTS 板+市售传感器组合非自研板，照 water-shutoff/krups 先例收；Torreglia 实地数据存档页与 Grafana public dashboard 作者已链。",
+    "images": [
+      "/media/centralina-ambientale/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "homepage": "https://centralina.temporiti.net",
+      "branch": "main",
+      "topics": [
+        "air-quality",
+        "circuitpython",
+        "esp32-s3",
+        "openscad",
+        "stemma-qt"
+      ]
+    }
+  }
 ]
