@@ -10470,5 +10470,376 @@
       "branch": "main",
       "topics": []
     }
+  },
+  {
+    "title": "ELCOM 循迹车：ESP32 PID 循迹，约旦全国赛第三名",
+    "channel": "GITHUB",
+    "author": "awsalgharaibeh",
+    "time": "2027-01-01T13:33:31Z",
+    "desc": "约旦 ELCOM/EICoM Line Follower 比赛 第三名（100 JD 奖金支票领奖照在手）：ESP32 PID 循迹车，赛道实拍、三台机器人合影齐全；源码只有 2.8KB 的 line-follower.ino，无许可证。",
+    "url": "https://github.com/awsalgharaibeh/line-follower-robot",
+    "tags": [
+      "循迹车",
+      "小车",
+      "ESP32",
+      "比赛"
+    ],
+    "slug": "lf-robot-elcom",
+    "summary": "X esp32 刀未直接捞到（GitHub esp32 刀 page 捞起）。仓 created 2027-01-01T13:33:31Z 窗内新仓，8 文件薄仓：README+4 图+line-follower/line-follower.ino（2.8KB）。images/lf-robots.jpg 开图核实：三名学生手持三台透明底盘循迹车（Instagram 截图），lf-award.jpg 为 EICoM 颁奖典礼 100 JD 第三名支票合影，均为实拍。desc 写明源码只有单 ino 无许可证。照 12-29 Line-Follower-Robot 3KB ino 先例收。",
+    "images": [
+      "/media/lf-robot-elcom/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "license": null,
+      "branch": "main",
+      "homepage": null,
+      "topics": []
+    }
+  },
+  {
+    "title": "Nikko Wildfang 蓝牙改装：ESP32 接管 27MHz 四驱玩具卡车",
+    "channel": "GITHUB",
+    "author": "hacki11",
+    "time": "2027-01-01T14:50:53Z",
+    "desc": "老 Nikko Wildfang 四驱玩具蓝牙化：ESP32-WROOM-32E 洞洞板吃原车 2061D 解码器，GPIO4 经分压+10µF 耦合进 pin 8 发信号，MP1584EN 出 5V 共地，GPIO21 原位补配对键；README 写明要摘掉原 RF 耦合电容防 EMI 误动作，PlatformIO 固件+BT Classic，MIT。",
+    "url": "https://github.com/hacki11/nikko-wildfang-esp32",
+    "tags": [
+      "遥控改装",
+      "玩具",
+      "ESP32",
+      "蓝牙"
+    ],
+    "slug": "nikko-wildfang",
+    "summary": "GitHub esp32 刀 b2 捞起。docs/images 5 jpg 全开图核实：wildfang-chassis.jpg 打开的车壳照（洞洞板+原绿板+木地板实拍），esp32-retrofit-board.jpg 近拍 ESP32-WROOM-32E+MP1584 模块丝印清晰。README 硬件细节（分压/耦合/EMI 拆电容指引）自洽，MIT。照 12-28 KaraZajac/Beowulf 拆机改装先例收。",
+    "images": [
+      "/media/nikko-wildfang/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "license": "MIT",
+      "branch": "main",
+      "homepage": null,
+      "topics": []
+    }
+  },
+  {
+    "title": "LidarBot：RPLIDAR C1 建图小车，ESP32 微ROS 桥到 ROS 2",
+    "channel": "GITHUB",
+    "author": "franciszekM-tech",
+    "time": "2027-01-01T16:03:12Z",
+    "desc": "200mm 打印圆盘小车：ESP32 跑 micro-ROS，RPLIDAR C1 串口经 WiFi TCP 桥给笔记本 ROS 2 Jazzy，SLAM Toolbox 边跑边建图，Nav2 点哪去哪，编码器 3840 线 50Hz PI 闭环，OTA 带回滚；实拍+demo 视频在仓，无许可证。",
+    "url": "https://github.com/franciszekM-tech/esp32-lidar-robot",
+    "tags": [
+      "激光雷达",
+      "SLAM",
+      "ROS",
+      "ESP32",
+      "小车"
+    ],
+    "slug": "esp32-lidar-robot",
+    "summary": "GitHub esp32 刀 page1 捞起。13 文件薄仓但内容齐：lidarbot_photo.jpg 开图核实（橙白打印小车+顶置 RPLIDAR，旁边笔记本 tmux teleop 真终端，木桌+卷尺实拍），lidarbot_inside.jpg 开盖照，另有 lidarbot_demo.mp4。源码 robot_microros_v3_2.ino+ROS2 launch/urdf 齐全。README 校准细节（轮距修正、1s 无指令停车）自洽。无许可证 0★ 照课设先例收。",
+    "images": [
+      "/media/esp32-lidar-robot/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "license": null,
+      "branch": "main",
+      "homepage": null,
+      "topics": []
+    }
+  },
+  {
+    "title": "线材秤直连 Spoolman：放上线轴自动称重记库存",
+    "channel": "GITHUB",
+    "author": "lycson",
+    "time": "2027-01-01T16:36:20Z",
+    "desc": "3D 打印双色壳线材秤：E32R35T 3.5 寸 ESP32 触屏+HX711 5kg 传感器+PN532 读 NFC 标签，认出线轴称重后自动把剩余克数写进 Spoolman，网络断了本地缓存补传，未知标签当场分配新线轴，网页 OTA，英/德双语；基于 e2mars82/Filament-Waage 改造，MIT。",
+    "url": "https://github.com/lycson/filament-scale-spoolman",
+    "tags": [
+      "3D打印",
+      "线材秤",
+      "NFC",
+      "ESP32",
+      "开源硬件"
+    ],
+    "slug": "filament-scale-spoolman",
+    "summary": "GitHub esp32 刀 page1 捞起。docs/bilder/waage.jpg 开图核实：白+黄双色打印成品，屏显 Filament Scale/Rolle auflegen/TARA WIEGEN 真机照，UI 截图与固件版本 v6.7 对应。README 接线表（PN532 IO32/IO25、HX711）自洽，德语 docs 详实。基于 e2mars82 Filament-Waage（非库内条目）写明，MIT，照社区固件衍生先例收。",
+    "images": [
+      "/media/filament-scale-spoolman/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "license": "MIT",
+      "branch": "main",
+      "homepage": null,
+      "topics": []
+    }
+  },
+  {
+    "title": "三星 WindFree 多联机本地控制：ESP32-H2 上 F1/F2 总线进 Thread",
+    "channel": "GITHUB",
+    "author": "riemerio",
+    "time": "2027-01-01T16:54:27Z",
+    "desc": "三星 12 月起 SmartThings API 收费后的本地替代：每台室外机一块 ESP32-H2+M5Stack ATOMIC RS485 挂 F1/F2 总线，Thread 进 Home Assistant 免云；顺带读出云端没有的整机功率/kWh/外机温度/故障码，功率对比独立电表偏低 2-7%；三内机系统在跑，运行时长尚以小时计，MIT。",
+    "url": "https://github.com/riemerio/samsung-windfree-ac-esp32",
+    "tags": [
+      "空调",
+      "Home Assistant",
+      "Thread",
+      "ESP32",
+      "RS485"
+    ],
+    "slug": "samsung-windfree",
+    "summary": "GitHub esp32 刀 page1 捞起。docs/img/photo-h2-wires.jpg 开图核实：WAN-277 蓝色子板杜邦线连接近拍实拍（photo-h2-pins/photo-12v-connector/photo-rs485-base 同系列）。README 动机真实（2026-12-15 SmartThings 收费公告链接）、两台已验证型号、listen-only→全功能两段刷机流程、230V 警告齐全，MIT。照智能家居总线改装先例收。",
+    "images": [
+      "/media/samsung-windfree/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "license": "MIT",
+      "branch": "main",
+      "homepage": null,
+      "topics": [
+        "esp32",
+        "esphome",
+        "home-assistant",
+        "samsung",
+        "smart-home",
+        "threading",
+        "windfree"
+      ]
+    }
+  },
+  {
+    "title": "Dispatch：2012 年树莓派 1B 驱动小票打印机管家",
+    "channel": "GITHUB",
+    "author": "Emiliobot",
+    "time": "2027-01-01T17:07:25Z",
+    "desc": "小票打印机当家：老 Raspberry Pi 1 Model B + Bixolon ESC/POS 打印机，早上打晨报（天气/日历/待办），恶劣天气自动出单，全家留言、购物清单按货架排序、还能打涂色页；纯标准库 Python 加 Pillow/dateutil，自带网页面板 dispatch.local，32 位 Lite 系统实测，MIT。",
+    "url": "https://github.com/Emiliobot/dispatch",
+    "tags": [
+      "树莓派",
+      "打印机",
+      "Home Assistant",
+      "智能家居"
+    ],
+    "slug": "dispatch-printer",
+    "summary": "GitHub esp32 刀 page1 捞起。images/photo-base.jpg 开图核实：DISPATCH 字样打印底座实拍（photo-front.jpg README 引用，coder 下载后需开图复核再入库）。README 明写只在 Pi 1 Model B 32 位+SRP-350plusIII 实测、首次启动 15 分钟、iCal 密钥安全提示，语气老实细节自洽。旧设备改造+打印外设，照 scope 类先例收。",
+    "images": [
+      "/media/dispatch-printer/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "license": "MIT",
+      "branch": "main",
+      "homepage": null,
+      "topics": []
+    }
+  },
+  {
+    "title": "燃气 pellet 炉仪表盘：ESP32 光耦隔离接 Micronova I023 串口",
+    "channel": "GITHUB",
+    "author": "FabrizioSalis",
+    "time": "2027-01-01T17:34:51Z",
+    "desc": "为排查 NO FIRE 故障做的炉控仪表盘：ESP32 经两片 PC817 光耦接 Krone Boiler12 的 Micronova I023_5 板 CN13 串口（1200 8N2 半双工，读回显要丢弃），网页显示状态/水温/风速/清灰等并可控功率温度、改参数、清保养灯；只在自家一台炉上验证，写操作自担风险，MIT。",
+    "url": "https://github.com/FabrizioSalis/caldaia-micronova",
+    "tags": [
+      "供暖",
+      "串口",
+      "逆向",
+      "ESP32",
+      "Home Assistant"
+    ],
+    "slug": "caldaia-micronova",
+    "summary": "GitHub esp32 刀 page1 捞起。docs/img/scheda-micronova-I023_5.jpg 开图核实：Micronova COD.1023_5 绿板（继电器+变压器+JTAG）工作台实拍。README 协议表（读 RAM/EEPROM/写/校验和公式）、内存映射 0x21 状态机、光耦隔离图齐全，Born from NO FIRE 故障叙事真实。写明仅单炉验证+安全警告。照 hvac/协议逆向先例收。",
+    "images": [
+      "/media/caldaia-micronova/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "license": "MIT",
+      "branch": "main",
+      "homepage": null,
+      "topics": []
+    }
+  },
+  {
+    "title": "手焊 buck 太阳能 MPPT：安大略冬天实测 2.3 倍于直连",
+    "channel": "GITHUB",
+    "author": "Hussain-Hussaini",
+    "time": "2027-01-01T18:04:36Z",
+    "desc": "自焊 buck 转换器（双 IRFZ44N+IR2104 自举驱动 31kHz）+ Arduino 扰动观察法 MPPT，双 INA219 采两边电压电流；安大略冬天户外连续三天对比直连充电，进 6V 电池功率 2.1-2.5 倍、效率 93-94%、真实板最大点跟踪偏差 1% 内；反灌/限流/欠压保护逐项写了测试方法，无许可证。",
+    "url": "https://github.com/Hussain-Hussaini/solar-mppt-charger",
+    "tags": [
+      "太阳能",
+      "MPPT",
+      "电源",
+      "Arduino"
+    ],
+    "slug": "solar-mppt-charger",
+    "summary": "GitHub esp32 刀 page1 捞起。photos/01_setup_overview.jpg 开图核实：ELEGOO Uno+两块洞洞板（采样板+驱动板）室外纸板台架实拍（2133×1600 需缩 1600 q85 入库）。README 数据克制（区间不写死单值）、保护项附「怎么测的」列，images/fig1-4 是实测曲线图。无许可证 0★ 课设向照 12-29 wheatstone 先例收。",
+    "images": [
+      "/media/solar-mppt-charger/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "license": null,
+      "branch": "main",
+      "homepage": null,
+      "topics": []
+    }
+  },
+  {
+    "title": "自动驾驶 G 轨火车：每节车厢 ESP32，轨道下 RFID 认路",
+    "channel": "GITHUB",
+    "author": "Verstreubulator",
+    "time": "2027-01-01T18:26:47Z",
+    "desc": "G 轨花园火车全自架：轨道不带电，6S 锂电上车，轨下 125kHz RFID 卡定位，反电动势闭环稳速（0.7-2ft/s 内 20 读 19 次 ±2%），脱轨/卡死/失联自动停（23 次脱轨 18 次自检到），ESP-NOW 控车厢灯，充电交 Home Assistant 把关；自绘三块板 KiCad 在仓，室内一圈 5780 圈 24.5 英里跑了一周，无许可证。",
+    "url": "https://github.com/Verstreubulator/self-driving-g-scale-train",
+    "tags": [
+      "火车",
+      "RFID",
+      "Home Assistant",
+      "ESP32",
+      "RC"
+    ],
+    "slug": "g-scale-train",
+    "summary": "GitHub raspberry 刀 page1 捞起。docs/images/photo-train.jpg（README hero）与 photo-inside-25.jpg 开图核实：G 规蒸汽机车真车+开壳电板照（电池组+洞洞板 ESP32 实拍），13 张 photo-*.jpg 同系列。硬件三块自绘板 schematic 在 hardware/，README 自写 built with Claude+博客 6677line.blogspot 佐证，未测项（过流/雨天/坡道）逐条列明。无许可证，照 pocketmage 型大工程先例收。",
+    "images": [
+      "/media/g-scale-train/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "license": null,
+      "branch": "main",
+      "homepage": null,
+      "topics": [
+        "esp-now",
+        "esp32",
+        "esphome",
+        "g-scale",
+        "garden-railway",
+        "home-assistant",
+        "kicad",
+        "model-railroad",
+        "motor-control",
+        "rfid"
+      ]
+    }
+  },
+  {
+    "title": "焊丝送料器：烙铁一碰就出丝，双通道 ESP32-S2",
+    "channel": "GITHUB",
+    "author": "memo85tr",
+    "time": "2027-01-01T18:28:39Z",
+    "desc": "桌面双通道焊丝送料盒（0.75/1mm 各一）：烙铁头碰丝即送料、拿开停并回抽 2mm，ESP32-S2+DRV8833+双 N20 编码器电机+1.3 寸 OLED； prototypes 实拍在仓，WIP 写明长时焊接与 mm 标定未做、钢齿轮与电机 GND 短路是已知坑，土语文档，无许可证。",
+    "url": "https://github.com/memo85tr/lehim-besleyici",
+    "tags": [
+      "焊接",
+      "3D打印",
+      "ESP32",
+      "工具"
+    ],
+    "slug": "lehim-besleyici",
+    "summary": "GitHub esp32 刀 page1 捞起。resimler/kutu_ic.jpg 开图核实：打印盒内部双白色机构+OLED 屏显 0.75/1mm/60%/Besliyor 真机照（kutu_on.jpg 整盒照为封面，coder 需复核）。README Durum 段诚实列已试/未试/已知问题（齿轮短路 610mV 漏电流阈值 300mV）。WIP 但机构+固件+实拍齐，照 WIP 写明先例（hantek2xx2）收。",
+    "images": [
+      "/media/lehim-besleyici/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "license": null,
+      "branch": "main",
+      "homepage": null,
+      "topics": []
+    }
+  },
+  {
+    "title": "STM32N6 离线文生像素画：NPU 上 0.195 秒一张",
+    "channel": "GITHUB",
+    "author": "thomasfchrr",
+    "time": "2027-01-01T19:05:27Z",
+    "desc": "无云无 Linux：4.4M 参数扩散 transformer 跑在 STM32N6570-DK 的 NPU+M55 上，输入 \"red potion bottle\" 纯噪声去到 16×16 像素画，8 步 195ms/张（首版 3.49s，18 倍优化过程单独成文），板端与 PC 量化参考差异 1-3.4% 可用工具复核；模型为 AnticPan mini-pixel-art 的移植，MIT。",
+    "url": "https://github.com/thomasfchrr/stm32n6-text-to-pixel-art",
+    "tags": [
+      "STM32",
+      "NPU",
+      "AI",
+      "显示"
+    ],
+    "slug": "stm32n6-pixel-art",
+    "summary": "GitHub stm32 刀 page1 捞起。docs/board.gif 转帧开图核实：N6 评估板真机照（LCD 显 silver sword 像素画+生成参数 UI，板上 MBI8608/CE/FCC 丝印清晰），board_vs_pc.png 三行对照图。README 逐项给实测数字（24.0ms/步、NPU/CPU 并行时长）、verify_board.py 复核工具、模型出处写明。照 12-31 prompt-shelf 外模型移植先例（STM32 侧）收，MIT。",
+    "images": [
+      "/media/stm32n6-pixel-art/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C",
+      "license": "MIT",
+      "branch": "main",
+      "homepage": null,
+      "topics": [
+        "cortex-m55",
+        "diffusion-model",
+        "edge-ai",
+        "embedded",
+        "npu",
+        "pixel-art",
+        "stm32",
+        "stm32n6",
+        "text-to-image",
+        "tinyml"
+      ]
+    }
+  },
+  {
+    "title": "示波器模拟钟：Pico 2W XY 模式画时钟，WiFi 对时",
+    "channel": "GITHUB",
+    "author": "wyolum",
+    "time": "2027-01-01T20:10:24Z",
+    "desc": "Raspberry Pi Pico 2W 双 GP 脚经两级 220Ω+100nF RC 滤波进示波器 X/Y，画模拟钟面加指针，WiFi 取时后插上示波器自身 USB 口就能独立跑；Rigol DS1054Z 实拍+屏捕全在仓，零件只要 4 电阻 4 电容，uf2 直接拖拽烧录，MIT。",
+    "url": "https://github.com/wyolum/scope-clock",
+    "tags": [
+      "示波器",
+      "时钟",
+      "Pico",
+      "显示"
+    ],
+    "slug": "scope-clock",
+    "summary": "GitHub pico 刀 page1 捞起。images/2026-12-31_scope_clock_photo.jpg 开图核实：Rigol DS1054Z X-Y 模式真机照（屏上钟面+时针分针，频率 102Hz 读数与固件一致），scope png 屏捕 2026-12-31 日期戳与 created 对齐。wyolum 为圣地亚哥真实创客空间。零件表/接线表/分步烧录齐全，MIT，照桌钟显示类先例收。",
+    "images": [
+      "/media/scope-clock/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "license": "MIT",
+      "branch": "main",
+      "homepage": null,
+      "topics": []
+    }
   }
 ]
