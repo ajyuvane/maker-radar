@@ -9736,4 +9736,357 @@
       "topics": []
     }
   }
+  ,
+  {
+    "title": "scr-dogrultucu：Arduino Nano 控四颗 SCR 的可控整流器，24V 交流拧到 0.5-21V 直流",
+    "channel": "GITHUB",
+    "author": "Enes-Alver",
+    "time": "2026-12-31T18:16:44Z",
+    "desc": "土耳其作者的四可控硅全桥整流器：LM393 过零检测+Timer1 0.5µs 分辨率移相，触发可以在 MOC3023 光耦和手绕 EE16 脉冲变压器之间一键切换，100Ω 负载 0.5-21V 可调；KiCad 原理图+PCB，敷铜板 toner transfer 自己腐蚀，示波器实测图在仓。",
+    "url": "https://github.com/Enes-Alver/scr-dogrultucu",
+    "tags": [
+      "电源",
+      "Arduino",
+      "KiCad",
+      "自制PCB",
+      "示波器"
+    ],
+    "slug": "scr-dogrultucu",
+    "summary": "仓 created 2026-12-31T18:16:44Z（窗内新仓，0★，无许可证，C++），GitHub esp32 刀窗内捞起。gorseller/kart.jpg 核过：敷铜板 Nano+双脉冲变压器+SCR+电位器通电实拍（红灯亮），osiloskop.jpg 是波形实测。同作者 Enes-Alver 的 bms-3s-esp32 已收（2026-12-29），作品线一致。",
+    "images": [
+      "/media/scr-dogrultucu/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "homepage": null,
+      "branch": "main",
+      "topics": [
+        "arduino",
+        "kicad",
+        "power-electronics",
+        "proteus",
+        "thyristor"
+      ]
+    }
+  },
+  {
+    "title": "Projet-S9：六轮巡线自卸机器人，摄像头循线+LiDAR 停障，ISTY 课设真车",
+    "channel": "GITHUB",
+    "author": "Goldofox",
+    "time": "2026-12-31T19:00:55Z",
+    "desc": "法国 ISTY 2026 届课设：6 轮底盘循白线走（摄像头视觉循线），LiDAR 前方停障，到位后舵机推后斗卸货；Raspberry Pi 5 主控+ROS 2，仓里真车照+赛道视频+CV 检测帧，学生 Yassine Salmi 与 Abdessamad Moussi Bouchama。",
+    "url": "https://github.com/Goldofox/Projet-S9",
+    "tags": [
+      "机器人",
+      "树莓派",
+      "LiDAR",
+      "视觉",
+      "课设"
+    ],
+    "slug": "projet-s9",
+    "summary": "仓 created 2026-12-31T19:00:55Z（窗内新仓，0★，MIT，Python），GitHub rpi 刀捞起。images/robot.jpg 核过：六轮真车俯拍（蓝色打印货斗+舵机推杆+Pi 5+蓝色 LiDAR+前视摄像头，实验室地板白线），detection-*.jpg 是真车 CV 输出叠帧。实拍+源码齐，收。",
+    "images": [
+      "/media/projet-s9/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "TinyASR-Mosaico：Telegram 语音识别模型塞进 15 美元的 ESP32-S31，离线跑",
+    "channel": "GITHUB",
+    "author": "Brisk4t",
+    "time": "2026-12-31T20:40:33Z",
+    "desc": "把 Telegram 的 TinyASR 语音模型裁剪优化到 ESP-Mosaico 开发板的 ESP32-S31（32MB RAM/16MB Flash）上完全离线跑，C+Espressif+RISC-V+MLIR 工具链，Apache-2.0；作者在 X 上回 Durov 演示，封面真机照是屏显 TinyASR Loading the model 97% 的 Pixel 6 实拍。",
+    "url": "https://github.com/Brisk4t/TinyASR-Mosaico",
+    "tags": [
+      "语音",
+      "AI",
+      "ESP32",
+      "离线",
+      "固件"
+    ],
+    "slug": "tinyasr-mosaico",
+    "summary": "仓 created 2026-12-31T20:40:33Z（窗内新仓，0★，Apache-2.0，C），X @Brisk4t 20:48:56Z 自发首见（回 @durov 演示 on-device ASR）。images/TinyASR Mosaico Cover.jpg 核过：EXIF Google Pixel 6 真机照，Mosaico 板屏上 TinyASR 圆环加载中，旁边 rotary encoder 模块。109 文件源码在仓。",
+    "images": [
+      "/media/tinyasr-mosaico/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C",
+      "homepage": "",
+      "branch": "main",
+      "topics": [
+        "esp-mosaico",
+        "esp32",
+        "esp32-s31",
+        "tinyasr",
+        "tinyasr-ai",
+        "tinyasr-ai-telegram"
+      ]
+    }
+  },
+  {
+    "title": "casa-grind-sensor：贴条纸码+小相机，自动记咖啡磨豆机的每档刻度",
+    "channel": "GITHUB",
+    "author": "akagane-no-mori",
+    "time": "2026-12-31T20:40:44Z",
+    "desc": "手调磨豆机没有电子记忆？给 Option-O Lagom Casa 磨豆机刻度环贴一条打印纸码，M5Stack AtomS3R-CAM 在旁边支架上看图读档位，自动跟 Decent 咖啡机的每杯浓缩记在一起；不钻孔不接线，读数取同帧内纸码与基准线差值，镜头被碰歪也不漂。",
+    "url": "https://github.com/akagane-no-mori/casa-grind-sensor",
+    "tags": [
+      "相机",
+      "ESP32",
+      "M5Stack",
+      "自动化",
+      "咖啡"
+    ],
+    "slug": "casa-grind-sensor",
+    "summary": "仓 created 2026-12-31T20:40:44Z（窗内新仓，0★，MIT，C++），GitHub esp32 刀捞起。docs/images/ 核过 5 张 jpg 全实拍：setup.jpg 磨豆机+纸码+AtomS3R-CAM 夹持支架同框，casa_with_tape.jpg 纸码贴装特写，rear_check/rear_camera 装机背面。camera_8_9_10.png 是相机真帧。",
+    "images": [
+      "/media/casa-grind-sensor/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "homepage": null,
+      "branch": "main",
+      "topics": [
+        "coffee",
+        "esp32",
+        "espresso",
+        "m5stack"
+      ]
+    }
+  },
+  {
+    "title": "scan-station：扫描仪自带四按键变纸库入口，Pi Zero 2 直灌 Paperless",
+    "channel": "GITHUB",
+    "author": "xelemorf",
+    "time": "2026-12-31T20:46:18Z",
+    "desc": "CanoScan LiDE 200 + Raspberry Pi Zero 2 WH + Waveshare 2.13 寸墨水屏做成独立扫描站：不接电脑，扫描仪自己的四个实体键变成 COPY/SCAN/PDF/E-MAIL 四种动作直灌 Paperless-ngx，充电宝供电随放随用；墨水屏实时显示 Scanner: Online READY 和每个键的走向。",
+    "url": "https://github.com/xelemorf/scan-station",
+    "tags": [
+      "树莓派",
+      "墨水屏",
+      "扫描",
+      "Paperless",
+      "自制"
+    ],
+    "slug": "scan-station",
+    "summary": "仓 created 2026-12-31T20:46:18Z（窗内新仓，1★，自定义许可证 NOASSERTION，Python），GitHub rpi 刀捞起。docs/hardware/scan-station.jpg 核过：真机俯拍，CanoScan 机身贴四键标签+二维码，Pi Zero WH+墨水屏 HAT 屏显 Scanner: Online / READY / 四键映射，USB 线+磁环在拍，非渲染。scanbd+systemd 方案在仓。",
+    "images": [
+      "/media/scan-station/cover.jpg"
+    ],
+    "gh": {
+      "stars": 1,
+      "forks": 0,
+      "language": "Python",
+      "homepage": null,
+      "branch": "main",
+      "topics": [
+        "archiving",
+        "canon",
+        "canoscan",
+        "diy",
+        "document-management",
+        "document-scanner",
+        "e-paper",
+        "lide-200",
+        "paperless-ngx",
+        "pdf",
+        "raspberry-pi",
+        "raspberry-pi-zero-2-wh",
+        "raspberrypi-scanner",
+        "sane",
+        "scan",
+        "scan-station",
+        "scanbd",
+        "scanner",
+        "smart-scanner",
+        "waveshare"
+      ]
+    }
+  },
+  {
+    "title": "claude-code-smalltv：SmallTV 桌面屏显 Claude Code 模型/上下文/花费，免刷机",
+    "channel": "GITHUB",
+    "author": "csanmarting",
+    "time": "2026-12-31T20:57:58Z",
+    "desc": "GeekMagic SmallTV PRO 当 Claude Code 状态屏：当前模型、effort 档位、上下文用量、token 总数和估算花费，换模型/换会话自动跟着变；用官方原厂固件不动硬件，本机 Python 读 Claude Code 会话文件走局域网推送，Ultracode/max 有动画环，MIT。",
+    "url": "https://github.com/csanmarting/claude-code-smalltv",
+    "tags": [
+      "显示",
+      "ESP32",
+      "桌面",
+      "监控",
+      "Claude"
+    ],
+    "slug": "claude-code-smalltv",
+    "summary": "仓 created 2026-12-31T20:57:58Z（窗内新仓，0★，MIT，Python），GitHub esp32 刀捞起。docs/smalltv.jpg 核过：黄色打印壳 SmallTV PRO 真机照，屏上 MYTHOS 5.2 / ULTRACODE / 234k-1.0M / 23% / 20.1M tok / US$15 与方案一致。同族 GeekMagic 固件仓 smalltv-mod 已收（2026-12-31），本条走原厂固件+伴生服务，不重复。",
+    "images": [
+      "/media/claude-code-smalltv/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "homepage": null,
+      "branch": "main",
+      "topics": [
+        "claude-code",
+        "esp32",
+        "geekmagic",
+        "smalltv"
+      ]
+    }
+  },
+  {
+    "title": "timemachinewwvb：ESP32+AD9833 本地重播 WWVB 时码，电波钟 76cm 外照收",
+    "channel": "GITHUB",
+    "author": "chiamaslab",
+    "time": "2026-12-31T21:56:45Z",
+    "desc": "室内收不到 WWVB 电波？ESP32 编 UTC、控制 AD9833 出 60kHz 载波幅度调制，经小线圈天线把时码\"播\"给旁边的电波钟；V1 台架已建：La Crosse WT-8005U-B 两种测试设置都收下，最远 76.2cm（30 英寸）成功，重复性/全屋覆盖/100ms 显示精度仍开放，V2 便携版只是提案。",
+    "url": "https://github.com/chiamaslab/TimeMachineWWVB",
+    "tags": [
+      "ESP32",
+      "时钟",
+      "射频",
+      "实验",
+      "台架"
+    ],
+    "slug": "timemachinewwvb",
+    "summary": "仓 created 2026-12-31T21:56:45Z（窗内新仓，0★，无许可证，HTML 文档站），GitHub esp32 刀捞起。docs/bench/dds-breadboard.jpg 核过：面包板微距真拍（电阻电容走线自然，ESP32 板 EN 丝印入镜），carrier.jpg 载波实测。台架实验性质照 BaroBumper 先例收，summary 写明未装壳、覆盖范围待复测。同作者 cruise-control/Shop32 本班判跳（全捕获图/渲染 0 实拍）。",
+    "images": [
+      "/media/timemachinewwvb/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "homepage": null,
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "DIY-Sim-Racing-FFB-Pedal：伺服+滚珠丝杠+称重单元的力回馈赛车踏板",
+    "channel": "GITHUB",
+    "author": "ChrGri",
+    "time": "2026-12-31T22:04:01Z",
+    "desc": "老牌开源力回馈踏板（2023 年建仓，657★）：iSV57 闭环伺服推滚珠丝杠直线导轨，踏板力经称重单元回读，ESP32-S3 出力，SimHub 插件里调 ABS/TC 等效果；文档自报单车成本 250-400 欧并直言\"这是一台机器人，请装急停\"，PCB+接线+调参全套在仓。",
+    "url": "https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal",
+    "tags": [
+      "赛车模拟",
+      "力反馈",
+      "ESP32",
+      "SimHub",
+      "3D打印"
+    ],
+    "slug": "diy-sim-racing-ffb-pedal",
+    "summary": "仓 created 2023-04-27（老仓 2.5 年，657★，自定义许可证 NOASSERTION），X @JeremyCMorgan 2026-12-31T22:04:01Z 推荐首见（照 jcorp-nomad/musedive-iphone 老仓 X 首见先例收，time 用推文时间，channel GITHUB）。Images/Build_1.jpg 核过：铝型材+伺服+丝杠+称重单元台架真拍（带 PSU 入镜），Wiring/Esp32_V3/PCB_assembled.jpg 板级实拍。与已收 TahaF-1 方向盘（2026-12-29）同好不同件。",
+    "images": [
+      "/media/diy-sim-racing-ffb-pedal/cover.jpg"
+    ],
+    "gh": {
+      "stars": 657,
+      "forks": 63,
+      "language": "Jupyter Notebook",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "stereo-rgb-amp：TDA2050 双声道功放+RP2040 控七段 RGB 频谱，松木面板",
+    "channel": "GITHUB",
+    "author": "deqnaleksandrov-dot",
+    "time": "2027-01-01T01:15:08Z",
+    "desc": "两声道 TDA2050 功放，音频通路全程模拟（输入选择到喇叭不过数字），RP2040-Zero 只管控制和显示：七条弧形灯带跟七个频段起舞，OLED 显示，前面板是手刨松木；KiCad 板+FreeCAD 装配+外壳切割清单+固件全套，MIT，仓里有真机试机视频。",
+    "url": "https://github.com/deqnaleksandrov-dot/STEREO_RGB_AMP",
+    "tags": [
+      "音频",
+      "功放",
+      "RP2040",
+      "RGB",
+      "KiCad"
+    ],
+    "slug": "stereo-rgb-amp",
+    "summary": "仓 created 2027-01-01T01:15:08Z（窗内新仓，0★，MIT，C++），GitHub kicad 刀捞起。images/build/bench-test.jpg 核过：台架真拍（两块紫板+环形变压器+OLED 环境），board-mounting.jpg 装配实拍。images/renders/ 的 GIF 是 CAD 渲染（未当封面）。",
+    "images": [
+      "/media/stereo-rgb-amp/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "homepage": null,
+      "branch": "main",
+      "topics": []
+    }
+  },
+  {
+    "title": "esp32-usb-to-airprint：一块 ESP32-S3 给 USB 老打印机加 AirPrint/AirScan",
+    "channel": "GITHUB",
+    "author": "ngxson",
+    "time": "2027-01-01T01:19:45Z",
+    "desc": "USB-only 老打印机插上 ESP32-S3 板进 Wi-Fi，就是 AirPrint/AirScan 打印机：iPhone/iPad/Mac 免驱动直打，Android 走 Mopria，扫描从浏览器/访达/板上按钮都能起，手机上有 web app；作者逐机型真机验证驱动并公开兼容列表（佳能/兄弟/惠普等），MIT。",
+    "url": "https://github.com/ngxson/esp32-usb-to-airprint",
+    "tags": [
+      "ESP32",
+      "打印机",
+      "USB",
+      "固件",
+      "开源硬件"
+    ],
+    "slug": "esp32-usb-to-airprint",
+    "summary": "仓 created 2026-10-26（老仓 412★/46 fork，MIT，C），X @Zyy_Chi 2027-01-01T01:19:45Z 中文推荐推首见（照 musedive-iphone/ESP-r34-Clock 带货解仓先例收，time 用首见推文，channel GITHUB）。docs/IMG_3537.jpeg 核过：手持黑色自研板真拍（ESP32-S3-WROOM+双 USB-C+LED 亮），IMG_35xx 系列 iPhone 实拍组图+iPhone 打印实测截图。作者 ngxson 是 llama.cpp 已知开发者。",
+    "images": [
+      "/media/esp32-usb-to-airprint/cover.jpg"
+    ],
+    "gh": {
+      "stars": 412,
+      "forks": 97,
+      "language": "C",
+      "homepage": "",
+      "branch": "master",
+      "topics": []
+    }
+  },
+  {
+    "title": "wearable-obstacle-guidance-sys：8x8 ToF+双触觉反馈的穿戴避障原型",
+    "channel": "GITHUB",
+    "author": "first-order-coder",
+    "time": "2027-01-01T01:46:29Z",
+    "desc": "里加技术大学本科毕设（进行中）：VL53L5CX 8x8 ToF 测前方区域+左右各一颗 VL53L1X 补盲区，ESP32 本地判定障碍方位，左/右/中分别触发对应侧 DRV2605L 震动马达，MAX98357A 加语音提示；载板设计+实验评估在仓。",
+    "url": "https://github.com/first-order-coder/wearable-obstacle-guidance-sys",
+    "tags": [
+      "穿戴",
+      "ToF",
+      "ESP32",
+      "PCB",
+      "无障碍"
+    ],
+    "slug": "wearable-obstacle-guidance-sys",
+    "summary": "仓 created 2027-01-01T01:46:29Z（窗内新仓，0★，无许可证，C++），GitHub esp32 刀捞起。docs/images/02_PCB_3149.jpg 核过：绿色载板真机照（ESP32-WROOM-32E+VL53L5CX-SATEL+两颗 VL53L1X+双 DRV2605L+MAX98357A+DC-DC），03_Harness_3218.jpg 线束实拍。README 自标 thesis in progress，写进 summary。",
+    "images": [
+      "/media/wearable-obstacle-guidance-sys/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "homepage": "",
+      "branch": "main",
+      "topics": []
+    }
+  }
 ]
