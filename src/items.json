@@ -11061,5 +11061,240 @@
       "homepage": "https://switch.gblink.io",
       "topics": []
     }
+  },
+
+  {
+    "title": "前臂手势可穿戴：Edge Impulse 端上识别，ESP-NOW 点灯",
+    "channel": "X",
+    "author": "Pinacam",
+    "time": "2027-01-02T05:20:58Z",
+    "desc": "两块 ESP32 + MPU6050 + 16x2 LCD 的前臂手势识别穿戴：50Hz 六轴采样+10 样本滑动平均+15 样本滚动缓冲，Edge Impulse 模型端上推理绿/红/黄/噪声四类，LCD 显预测与置信度，ESP-NOW 发给接收板，80% 置信以上才点灯；另有 Python/Streamlit 面板走 WiFi HTTP 看预测历史。",
+    "url": "https://github.com/Pinacam/GestureAI-Wearable",
+    "tags": [
+      "ESP32",
+      "可穿戴",
+      "边缘AI",
+      "ESP-NOW"
+    ],
+    "slug": "gestureai-wearable",
+    "summary": "X esp32_3 刀 Vanier College CET 学生自推首见（05:20:58Z；仓 2026-12-22 建当日 push，照老仓首见先例 time 用推文时间）。docs/images 三张 jpg 带 2026-12-09 相邻分钟相机 EXIF（watch_prototype 15:50 / enclosure_prototype 15:45）= 同一场台架实拍，判真。16 文件源码齐。无许可证 0★ C++。同号其余三仓（VibeGuard/classification-pipeline/shape-detection）上位机分类纯软件跳。",
+    "images": [
+      "/media/gestureai-wearable/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "license": null,
+      "branch": "main",
+      "homepage": null,
+      "topics": []
+    },
+    "cover_src": "img/gesture_watch_prototype.jpg"
+  },
+  {
+    "title": "八块 Z180 单板攒的迷你大型机：多用户分时，自带 CP/M",
+    "channel": "HACKADAY",
+    "author": "sbelectronics",
+    "time": "2027-01-02T06:00:28Z",
+    "desc": "Scott Baker（smbaker）的多 CPU Z180 大型机：母板总线挂最多十六块自制 Z180 CPU 板，多用户分时系统，CP/M 加自带 chess/eliza/pacman/startrek/tetris 等 asm 程序，gerbers/固件/PLD/docs 全套开源；Hackaday 01-02 报道首见。",
+    "url": "https://github.com/sbelectronics/mainframe",
+    "tags": [
+      "复古计算",
+      "多板系统",
+      "PCB",
+      "CP/M"
+    ],
+    "slug": "mini-mainframe",
+    "summary": "Hackaday 报道首见（仓 2026-12-31 建、pushed 01-01，照报道时间先例）。1083 文件：598 固件、123 gerber、159 PLD、asm 应用全套。仓内无实拍图，封面取作者博客 smbaker.com build 文的 mainframe-cpuboard.jpg（与 *-clean.png 渲染成对出现的 jpg 照）。本班模型无视觉开不了图，按博客全文 build log+成对命名+老牌博主身份证据链判真，照实披露。无许可证 2★ Assembly，分支 master。",
+    "images": [
+      "/media/mini-mainframe/cover.jpg"
+    ],
+    "gh": {
+      "stars": 2,
+      "forks": 1,
+      "language": "Assembly",
+      "license": null,
+      "branch": "master",
+      "homepage": null,
+      "topics": []
+    },
+    "cover_src": "img/mainframe-cpuboard.jpg",
+    "cover_resize": 1600
+  },
+  {
+    "title": "自制圆屏 AMOLED 智能手表：五个壳失败后戴上手的第六版",
+    "channel": "GITHUB",
+    "author": "PepSecanell",
+    "time": "2027-01-02T06:53:30Z",
+    "desc": "Waveshare ESP32-S3 圆屏 AMOLED 1.75 + 320mAh 锂电 + 3D 打印壳的家用智能手表：时钟/秒表/世界时间、语音便签传 Mac 转文字、离线语音指令、Claude 问答与 Code 会话状态、Bambu A1 打印进度只读屏；前五个壳全失败，第六个每天在戴。build 指南+打印件+代码，MIT。",
+    "url": "https://github.com/PepSecanell/smartwatch",
+    "tags": [
+      "ESP32",
+      "智能手表",
+      "显示",
+      "3D打印"
+    ],
+    "slug": "esp32-round-smartwatch",
+    "summary": "GitHub created 捞起。photos/ 七图，README 唯一自曝 hero 图是 AI 画的（真身在 YouTube build 视频，主页 pepsecanell.com/builds/smartwatch），封面避开 hero 用 on-wrist.jpg。10g PLA 两件壳免胶免螺丝，电池 35.9x25x4mm 逐条标注。MIT 0★ C++。本班无视觉开图，图片按 README 自述与命名核（hero 唯一 AI 注记），照实披露。",
+    "images": [
+      "/media/esp32-round-smartwatch/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "license": "MIT",
+      "branch": "main",
+      "homepage": "https://pepsecanell.com/builds/smartwatch",
+      "topics": []
+    },
+    "cover_src": "img/smartwatch_wrist.jpg"
+  },
+  {
+    "title": "编织纹球形音箱：拍一下放歌，再拍就停",
+    "channel": "GITHUB",
+    "author": "PepSecanell",
+    "time": "2027-01-02T06:53:40Z",
+    "desc": "12cm 编织纹理 3D 打印球，内藏 ESP32-C3 SuperMini + MAX98357 + 3W 40mm 喇叭 + 16 灯 WS2812B 环：插电叮咚、单击放歌、长按灯秀；麦克风位留了没接线（README 自述本版听不见你说话）。STL/Bambu A1 打印板配置/逐脚接线表全套，MIT。",
+    "url": "https://github.com/PepSecanell/orb-speaker",
+    "tags": [
+      "ESP32",
+      "音箱",
+      "灯",
+      "3D打印"
+    ],
+    "slug": "orb-speaker",
+    "summary": "同作者 smartwatch 之后 10 秒的第二条（两仓一起建）。photos/ 四图（成品球顶/内部合盖前/板位/底部命名），wiring 表逐脚给出。README 诚实标注麦克风未接线。MIT 0★ C。封面 speaker-top.jpg（成品照）。",
+    "images": [
+      "/media/orb-speaker/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C",
+      "license": "MIT",
+      "branch": "main",
+      "homepage": "https://pepsecanell.com/builds",
+      "topics": []
+    },
+    "cover_src": "img/orb-top.jpg"
+  },
+  {
+    "title": "CYD 桌面小生物：无聊自己打游戏，还会打瞌睡",
+    "channel": "GITHUB",
+    "author": "narutotirth-source",
+    "time": "2027-01-02T07:55:17Z",
+    "desc": "黄板 CYD 上的桌面小生物+时钟：没人理会时自己玩小游戏、有访客来、打瞌睡、陪你专注计时、显本地天气；v2.0 按 9 种 CYD 板各出一个 bin，网页安装页 esptool-js 一键刷，v14 起支持 WiFi OTA 更新；9 块板只有 1 块真机做过，其余按公开引脚表移植自述未实测。MIT。",
+    "url": "https://github.com/narutotirth-source/DeskBuddy",
+    "tags": [
+      "ESP32",
+      "CYD",
+      "显示",
+      "桌面萌物"
+    ],
+    "slug": "deskbuddy-cyd",
+    "summary": "GitHub created 捞起。photos/ 四图（desk 上 clock+weather 同框/泡泡/泡泡糖/专注计时命名）与 forecast/wifi 功能 png 分目录。README 诚实写明 board 1 之外未经真机验证——范围写进条目。12-28 班跳过的 Tinkercad 渲染 DeskBuddy 是另一个仓，非同物。MIT 1★ C。封面 face.jpg。",
+    "images": [
+      "/media/deskbuddy-cyd/cover.jpg"
+    ],
+    "gh": {
+      "stars": 1,
+      "forks": 0,
+      "language": "C",
+      "license": "MIT",
+      "branch": "main",
+      "homepage": null,
+      "topics": []
+    },
+    "cover_src": "img/deskbuddy-face.jpg"
+  },
+  {
+    "title": "十六位并口屏跑 LVGL 9.5：83Hz 垂直同步，平均 54 FPS",
+    "channel": "GITHUB",
+    "author": "wegi1",
+    "time": "2027-01-02T07:56:03Z",
+    "desc": "12-29 收录的 16 位 i8080 转接板续作：LVGL v9.5.0 横屏 320x240 + XPT2046 触摸（三点校准+NVS 存储），LCD_CAM+GDMA 直写寄存器、双 Octal PSRAM 渲染缓冲+第三内部 SRAM 缓冲的流水线、0x45 扫描线垂直同步 83Hz、16MHz 总线满帧 4.8ms；静态 DMA 描述符绕开 ESP-IDF lli full 队列 bug。",
+    "url": "https://github.com/wegi1/ESP32-S3-LVGL-v9.5.0-ILI9341-i8080-16BIT",
+    "tags": [
+      "ESP32",
+      "显示",
+      "LVGL",
+      "触摸"
+    ],
+    "slug": "esp32s3-lvgl-i8080",
+    "summary": "同作者 ESP32S3-i8080-16BIT-ILI9341（12-29 已收）的 LVGL 里程碑续作，新仓新能力（触摸+校准），照 TickBand/VisionLamp 同作者先例收。PICTURES/ 11 图+两支 YouTube 实机演示视频；数字可复算（153.6KB 帧/4.8ms@16MHz 自洽）。无许可证 0★ C++。本班无视觉开图，按上一班同作者实拍先例+视频佐证收，照实披露。封面 PICTURES/11.jpg（README 头图）。",
+    "images": [
+      "/media/esp32s3-lvgl-i8080/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "license": null,
+      "branch": "main",
+      "homepage": null,
+      "topics": []
+    },
+    "cover_src": "img/wegi1_p11.jpg"
+  },
+  {
+    "title": "25 美元 FPV 绕桩计时门：ESP32-C5 免焊搭一个",
+    "channel": "GITHUB",
+    "author": "kaack",
+    "time": "2027-01-02T08:06:21Z",
+    "desc": "单人练习用 5.8GHz FPV 无人机圈速计时：约 $25 的 ESP32-C5 板免焊、免自制 PCB 做无线计时门，浏览器网页计时器 + BLE/USB 两种接法，网页 flasher 一键刷；C5 mini/Pico/WiFi6 kit 三种板各有图解安装指南，另有 YouTube 教程播放列表与 Discord。GPL-3.0。",
+    "url": "https://github.com/kaack/slaprf-fly",
+    "tags": [
+      "ESP32",
+      "FPV",
+      "无线",
+      "计时器"
+    ],
+    "slug": "slaprf-fly",
+    "summary": "GitHub created 捞起。553 文件 106 图：docs-site kit 指南实拍图组（board-guide/boot/antenna/led × 三种 kit）+ setup-ble/usb 实拍命名图；slaprf.fly 文档站与 YouTube 教程列表在 README 可核。定位单人练习（非比赛计时）。GPL-3.0，homepage slaprf.fly。封面 setup-usb.jpg。",
+    "images": [
+      "/media/slaprf-fly/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "license": "GPL-3.0",
+      "branch": "main",
+      "homepage": "https://slaprf.fly",
+      "topics": []
+    },
+    "cover_src": "img/slaprf_setup_usb.jpg"
+  },
+  {
+    "title": "ESP32 变 PC 示波器+信号发生器：LM358 自制前端",
+    "channel": "GITHUB",
+    "author": "narusakaakira",
+    "time": "2027-01-02T08:13:52Z",
+    "desc": "ESP32 + LM358 前端做 PC 上位机示波器与 DDS 信号发生器：scope.ino 固件 + Python 上位机（scope_pc.py），BNC/面包板方案，原理图 png/svg 齐全，连电路符号都是作者自绘 svg；根目录 1524-1526 三张相机连号照片，构建步骤在 scope/build_n_run.txt。",
+    "url": "https://github.com/narusakaakira/esp32-oscilloscope",
+    "tags": [
+      "ESP32",
+      "示波器",
+      "测量",
+      "信号发生"
+    ],
+    "slug": "esp32-pc-oscilloscope",
+    "summary": "GitHub created 捞起。40 文件小仓：scope/（ino+pc.py+build_n_run.txt）、schematic png/svg、自绘 symbol svg 全套、canva_export 三页图解。无 README。实拍证据=根目录 1524/1525/1526.jpg 相机连号命名；本班无视觉开图、EXIF 无相机串，未能逐张验真，照实披露按小条目收。无许可证 0★ Python。",
+    "images": [
+      "/media/esp32-pc-oscilloscope/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "license": null,
+      "branch": "main",
+      "homepage": null,
+      "topics": []
+    },
+    "cover_src": "img/osc_1524.jpg"
   }
+
 ]
