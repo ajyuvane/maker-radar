@@ -10841,5 +10841,225 @@
       "homepage": null,
       "topics": []
     }
+  },
+  {
+    "title": "薄荷盒恐龙掌机：Pico+SH1106 跑自制 Chrome Dino",
+    "channel": "GITHUB",
+    "author": "wangjmryan",
+    "time": "2027-01-01T20:39:14Z",
+    "desc": "Raspberry Pi Pico 装进薄荷糖铁盒，SH1106 OLED 上跑 C++ 自写的 Chrome Dino 类跑酷：跳/蹲两键、逐渐加速、300 分后出鸟（矮的跳高的蹲），可选舵机当速度表；接线表和两个显示坑（132 列内存噪声、黄蓝分色带截断精灵）都写进 README。",
+    "url": "https://github.com/wangjmryan/cyberdeck",
+    "tags": [
+      "Pico",
+      "游戏机",
+      "掌机",
+      "显示"
+    ],
+    "slug": "cyberdeck",
+    "summary": "GitHub raspberry 刀 page1 捞起。images/cyberdeck.webp 开图核实：铁盒里 Pico 面包板+OLED 真机照，屏上 HI 00021 00013 与恐龙游戏跑分对得上，杜邦线手里握持实拍。PRISM Collective cyberdeck 工作坊产物，仓仅 5 文件但接线表+显示调试记录完整，照 3KB ino 小仓先例收。",
+    "images": [
+      "/media/cyberdeck/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "license": null,
+      "branch": "main",
+      "homepage": null,
+      "topics": []
+    }
+  },
+  {
+    "title": "麦克纳姆轮铲斗车：Pi 5 串流+ESP32-P4 驱轮控铲",
+    "channel": "GITHUB",
+    "author": "nichouzixiang",
+    "time": "2027-01-01T21:53:48Z",
+    "desc": "Pi 5 串前摄画面并转发指令，ESP32-P4 驱四个麦克纳姆轮加双镜像舵机铲斗，Windows 笔记本连它自组 Wi-Fi 开；直行中转向内轮降 65% PWM，控制链路与摄像头分连接、延迟升高自动降帧率，断线丢输入必须手动重新使能。",
+    "url": "https://github.com/nichouzixiang/mecanum-rover-loader",
+    "tags": [
+      "树莓派",
+      "ESP32",
+      "机器人",
+      "RC"
+    ],
+    "slug": "mecanum-rover-loader",
+    "summary": "GitHub raspberry 刀捞起。docs/rover.jpg 开图核实：白桌台面真车（Pi 摄像头排线、HC-SR04、黄黑麦克纳姆轮、舵机铲斗挡板，接线散乱但整机装配完成真拍照）。README 写明 60 秒台架验证 756 心跳/中位 RTT 10.2ms 且该测试电机断电——验证范围照实写进本条。无许可证 0★。",
+    "images": [
+      "/media/mecanum-rover-loader/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "license": null,
+      "branch": "main",
+      "homepage": null,
+      "topics": []
+    }
+  },
+  {
+    "title": "开源方向盘盘体固件：SimWheelESP32 蓝牙/USB 双模",
+    "channel": "GITHUB",
+    "author": "afpineda",
+    "time": "2027-01-01T22:03:44Z",
+    "desc": "2022 年老仓 165★：ESP32 当无线方向盘盘体，BLE 或 USB HID 直连 PC，离合拨片、旋钮编码器、按钮矩阵、换挡、换挡灯全在固件层，文档站带各板接线、Teabox 铁盒自制盘体教程与全套实拍。",
+    "url": "https://github.com/afpineda/OpenSourceSimWheelESP32",
+    "tags": [
+      "ESP32",
+      "蓝牙",
+      "游戏外设",
+      "模拟赛车"
+    ],
+    "slug": "simwheel-esp32",
+    "summary": "X esp32_s2 刀 @JeremyCMorgan 推荐首见（2022-05 老仓 GitHub created 查询捞不到，照 DIY-Sim-Racing-FFB-Pedal 老仓首见先例，time 用推文时间）。doc/hardware/pictures/Teabox_inside.png 开图核实：铁盒盘体内部拨动开关+排线+螺纹嵌件真机照；ChargingCableFemale.jpg 同为实拍。EUPL-1.2，15 fork，文档站 afpineda.github.io。",
+    "images": [
+      "/media/simwheel-esp32/cover.jpg"
+    ],
+    "gh": {
+      "stars": 165,
+      "forks": 15,
+      "language": "C++",
+      "license": "EUPL-1.2",
+      "branch": "main",
+      "homepage": "https://afpineda.github.io/OpenSourceSimWheelESP32/",
+      "topics": [
+        "bluetooth-le",
+        "bluetooth-low-energy",
+        "esp32-arduino",
+        "hardware-designs",
+        "pcb-design",
+        "simracing",
+        "steering-wheel",
+        "usb-hid"
+      ]
+    }
+  },
+  {
+    "title": "帘门本地网关：ESP32+LoRa 直控 Somfy io/Velux 不走云",
+    "channel": "GITHUB",
+    "author": "sisram-fr",
+    "time": "2027-01-01T22:12:17Z",
+    "desc": "ESP32 加 SX1276 868MHz（Heltec V2/LilyGo T3 系列）本地收发 io-homecontrol，直控 Somfy 帘和 Velux 屋顶窗，网页界面+Home Assistant MQTT discovery，无云无账号断网可用；配对要用原厂遥控器，12-24 建仓 17★。",
+    "url": "https://github.com/sisram-fr/haven-io",
+    "tags": [
+      "ESP32",
+      "LoRa",
+      "Home Assistant",
+      "智能家居",
+      "逆向"
+    ],
+    "slug": "haven-io",
+    "summary": "X esp32_s3 刀 @kaimi_local 推荐首见（12-24 建仓，照老仓首见先例 time 用推文时间）。docs/en/modules/ROOT/images/haven-io-lilygo-t3.jpg 开图核实：T3 板装透明盒+868MHz 天线，OLED 屏显 Haven-io 界面（Tel:commander/Volet Salon/192.168.1.43）真机照。Apache-2.0，文档站四语言+CI+Sonar 门禁，develop 分支只收 PR。io-homecontrol 是加密协议，本项目免 TaHoma 网关本地直控。",
+    "images": [
+      "/media/haven-io/cover.jpg"
+    ],
+    "gh": {
+      "stars": 17,
+      "forks": 1,
+      "language": "C++",
+      "license": "Apache-2.0",
+      "branch": "develop",
+      "homepage": "https://sisram-fr.github.io/haven-io/",
+      "topics": [
+        "esp32",
+        "home-assistant",
+        "home-automation",
+        "io-homecontrol",
+        "lora",
+        "mqtt",
+        "platformio",
+        "preact",
+        "smart-home",
+        "somfy",
+        "sx1276",
+        "velux"
+      ]
+    }
+  },
+  {
+    "title": "3D 打印无刷遥控车：46 件真跑，FlySky 或手机控",
+    "channel": "GITHUB",
+    "author": "AYUSH-pro-grammer",
+    "time": "2027-01-01T22:28:07Z",
+    "desc": "395mm 打印车架 46 件 10 板约 24 小时 418g 料，A2212 1000KV 经 6:1 打印齿驱后轮，MG995 转向，3S 2200mAh 供电，FlySky FS-i6 或手机开；只有前进（松电滑停）写明，行驶 GIF 是水泥地真车实跑。",
+    "url": "https://github.com/AYUSH-pro-grammer/r300g-rc-car",
+    "tags": [
+      "3D打印",
+      "RC",
+      "ESP32",
+      "Arduino",
+      "无刷电机"
+    ],
+    "slug": "r300g-rc-car",
+    "summary": "GitHub esp32 刀捞起。images/all-parts.jpg 开图核实：木桌零件平铺真照（FlySky 遥控/HiLetgo 40A ESC/Uno/打印轮壳底盘）+driving.gif 抽帧见水泥地真车行驶；仓内 images/r300g.jpg 是 CAD 渲染没当封面。两位印度学生建，成本表 ₹11,300 带遥控/₹6,600 手机控，七节 PDF 分步教程+全零件图纸。无许可证 0★。",
+    "images": [
+      "/media/r300g-rc-car/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 1,
+      "language": "C++",
+      "license": null,
+      "branch": "main",
+      "homepage": "https://www.ayushpro1428.tech/blog/r300g",
+      "topics": []
+    }
+  },
+  {
+    "title": "无线抢答器：大红圆钮 ESP-NOW 组网，按按下时刻判先",
+    "channel": "GITHUB",
+    "author": "vortex314",
+    "time": "2027-01-02T00:17:40Z",
+    "desc": "便宜大圆顶抢答钮拆芯换 ESP32，与 CYD 触屏主机 ESP-NOW 组网免路由器；判先不看谁的包先到、看板间时钟同步后的按下时刻，0.3ms 间隔两次按压全排对；主机固件已在真 CYD 屏上验证，配对+整轮流程用两块 dev 板跑通。",
+    "url": "https://github.com/vortex314/quizmaster",
+    "tags": [
+      "ESP32",
+      "CYD",
+      "显示",
+      "游戏外设"
+    ],
+    "slug": "quizmaster",
+    "summary": "GitHub esp32 刀捞起。button-unit-open.webp + console-esp32-2432s028-front.webp 开图核实：大圆钮拆壳露 FLX0667 板真照+CYD 黄板真机照。README 自述真 dome 钮电池供电与两块以上按钮还没测——范围写明。时钟同步判先设计细节在 DESIGN.md，无许可证 0★。",
+    "images": [
+      "/media/quizmaster/cover.jpg"
+    ],
+    "gh": {
+      "stars": 0,
+      "forks": 0,
+      "language": "C++",
+      "license": null,
+      "branch": "main",
+      "homepage": null,
+      "topics": []
+    }
+  },
+  {
+    "title": "GBA 连 Switch：ESP32 冒充本机无线，宝可梦跨机交换对战",
+    "channel": "GITHUB",
+    "author": "GB-Link",
+    "time": "2027-01-02T01:24:26Z",
+    "desc": "ESP32 板加 GB 连线接头的 DIY 加密狗：GBA 真机/网页模拟器/PC 版宝可梦经它进 Switch NSO 的交换中心与对战馆（FRLG/Emerald 直连，Ruby/Sapphire 无无线版走网页桥），3DS 一二代同理，还能经 Celio 互联网联机；2026-09 建仓 52★ AGPL。",
+    "url": "https://github.com/GB-Link/GB-Link-Switch-3DS",
+    "tags": [
+      "ESP32",
+      "复古游戏",
+      "无线",
+      "宝可梦"
+    ],
+    "slug": "gblink-switch-3ds",
+    "summary": "X esp32_s6 刀 @mmamumamm 日文推首见（2026-09 建仓，照老仓首见先例 time 用推文时间）。images/ESP32DIY.jpg + gblinkplusESP32trade.jpg 开图核实：Seeed ESP32C3 SuperMini 焊 GB 连线接头白桌真照+紫 GBA 对 Switch 宝可梦对战屏同框真照（加密狗绿灯亮、两侧队伍画面吻合）。AGPL-3.0，homepage switch.gblink.io，676 文件含网页端模拟器。",
+    "images": [
+      "/media/gblink-switch-3ds/cover.jpg"
+    ],
+    "gh": {
+      "stars": 52,
+      "forks": 13,
+      "language": "JavaScript",
+      "license": "AGPL-3.0",
+      "branch": "main",
+      "homepage": "https://switch.gblink.io",
+      "topics": []
+    }
   }
 ]
